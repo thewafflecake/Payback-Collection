@@ -1929,7 +1929,7 @@ impl Default for Config {
         Self {
             language: Language::default(),
             ldplayer_console: String::new(),
-            game_resolution: 1280,
+            game_resolution: 1366,
             game_fullscreen: true,
             versions: Vec::new(),
             selected_version: 0,
@@ -1996,6 +1996,9 @@ impl Config {
             .ok()
             .and_then(|bytes| serde_json::from_slice(&bytes).ok())
             .unwrap_or_default();
+        if !matches!(config.game_resolution, 1366 | 1600 | 1920 | 2560) {
+            config.game_resolution = 1366;
+        }
         if config.update_page == "https://apkpure.com/" {
             config.update_page = APKPURE_PAGE.into();
             config.update_format = "xapk".into();
@@ -2880,7 +2883,7 @@ impl LauncherApp {
                             self.config.game_resolution * 9 / 16
                         ))
                         .show_ui(ui, |ui| {
-                            for width in [960, 1280, 1600, 1920] {
+                            for width in [1366, 1600, 1920, 2560] {
                                 ui.selectable_value(
                                     &mut self.config.game_resolution,
                                     width,

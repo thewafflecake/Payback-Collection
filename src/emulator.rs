@@ -590,8 +590,8 @@ impl GameEmulator {
         if is_starting {
             target.use_system_cursor()?;
             let width = match config.game_resolution {
-                960 | 1280 | 1600 | 1920 => config.game_resolution,
-                _ => 1280,
+                1366 | 1600 | 1920 | 2560 => config.game_resolution,
+                _ => 1366,
             };
             let resolution = format!(
                 "{width},{},{}",
