@@ -1,0 +1,18 @@
+/target/
+/dist/*.exe
+/Payback 2.exe
+/outputs/*
+!/outputs/.gitkeep
+*.apk
+*.xapk
+*.apkm
+*.aab
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example
+*.log
+*.dmp
+*.tmp
+*.payback-backup

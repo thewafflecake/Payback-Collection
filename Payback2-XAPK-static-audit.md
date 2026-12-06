@@ -1,0 +1,1763 @@
+# Payback 2 XAPK: ?>;=K9 AB0B8G5A:89 0C48B
+
+- $09;: Payback+2+-+The+Battle+Sandbox_2.106.18_APKPure.xapk
+-  07<5@: 183,601,908 109B
+- SHA-256 XAPK: dc2b071137548c6fac5a34a64611bac08737bc2dc95f42ce2ece5385ea0d312e
+- 3@>2K5 D09;K =5 70?CA:0;8AL 8 =5 <>48D8F8@>20;8AL.
+
+## 5B040==K5 XAPK
+    {
+      "xapk_version": 2,
+      "package_name": "net.apex_designs.payback2",
+      "name": "Payback 2",
+      "version_code": "185",
+      "version_name": "2.106.18",
+      "min_sdk_version": "32",
+      "target_sdk_version": "36",
+      "permissions": [
+        "android.permission.VIBRATE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_AUDIO",
+        "com.android.vending.BILLING",
+        "com.android.vending.CHECK_LICENSE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.READ_BASIC_PHONE_STATE",
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.ACCESS_ADSERVICES_TOPICS",
+        "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+        "android.permission.FOREGROUND_SERVICE",
+        "com.amazon.privacypass.ATTEST",
+        "net.apex_designs.payback2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      ],
+      "split_configs": [
+        "config.arm64_v8a",
+        "config.en",
+        "config.hdpi"
+      ],
+      "total_size": 183600041,
+      "icon": "icon.png",
+      "split_apks": [
+        {
+          "file": "net.apex_designs.payback2.apk",
+          "id": "base"
+        },
+        {
+          "file": "config.arm64_v8a.apk",
+          "id": "config.arm64_v8a"
+        },
+        {
+          "file": "config.en.apk",
+          "id": "config.en"
+        },
+        {
+          "file": "config.hdpi.apk",
+          "id": "config.hdpi"
+        }
+      ]
+    }
+
+## =5H=85 70?8A8
+- net.apex_designs.payback2.apk | 141,837,936 bytes
+- config.arm64_v8a.apk | 41,657,334 bytes
+- config.en.apk | 37,074 bytes
+- config.hdpi.apk | 67,697 bytes
+- manifest.json | 1,150 bytes
+
+## net.apex_designs.payback2.apk
+- APK SHA-256: d3d460539a682a38f90ee8df8b2fcb3e2690a994598d58dc5b1a3aa5483ed6fe
+- ZIP CRC: OK
+- =CB@5==8E D09;>2: 1472
+-  0AH8@5=8O: .ama=514, .xml=356, .png=129, .amct=103, .glsl=76, .version=51, .pak=48, .dat=41, [no ext]=32, .properties=31, .proto=20, .cmap=12, .zones=12, .js=10, .kotlin_builtins=8, .dex=5, .html=3, .svg=3, .webp=3, .css=2, .gz=2, .arsc=1, .bin=1, .binarypb=1, .ini=1, .json=1, .m4a=1, .mp4=1, .prof=1, .profm=1, .textproto=1, .txt=1
+- >@=8: assets=853, res=493, META-INF=59, google=10, src=10, kotlin=8, com=2, okhttp3=2, AndroidManifest.xml=1, DebugProbesKt.bin=1, ads-mobile-sdk.properties=1, age-signals.properties=1, billing.properties=1, classes.dex=1, classes2.dex=1, classes3.dex=1, classes4.dex=1, classes5.dex=1, core-common.properties=1, cronet-api.properties=1
+- !B0=40@B=K5 Unity/Unreal/Godot engine paths: not found
+- @C?=59H85 D09;K:
+  classes3.dex | 8,065,264
+  classes.dex | 7,560,920
+  assets/Data/Additional/TexGroupApparelOpaqueSpecNormal_0_hq.amct | 5,099,940
+  assets/Data/Maps/MapTextures/Opaque_SpecNorm_1_hq.amct | 4,520,367
+  assets/Data/Maps/MapTextures/Opaque_SpecNorm_0_hq.amct | 4,391,539
+  assets/Data/Maps/MapTextures/Opaque_SpecNorm_2_hq.amct | 4,158,400
+  res/raw/intro.mp4 | 3,845,533
+  assets/Data/Maps/MapTextures/Opaque_SpecNorm_3_hq.amct | 3,764,936
+  assets/Data/Additional/TexGroupObjOpaqueSpecNormal_0_hq.amct | 3,675,249
+  classes2.dex | 3,248,452
+  assets/Data/Additional/TexGroupObjOpaqueSpecNormal_1_hq.amct | 2,686,678
+  assets/Data/Additional/TexGroupAlpha_0_hq.amct | 2,620,275
+- DEX byte markers (may come from SDKs): classes.dex:unityplayeractivity, classes2.dex:unityplayeractivity, classes2.dex:libunity.so, classes2.dex:net/apex_designs/payback2, classes2.dex:paybackactivity, classes3.dex:cocos2dx, classes3.dex:net/apex_designs/payback2, classes3.dex:paybackactivity, classes4.dex:net/apex_designs/payback2, classes4.dex:paybackactivity
+
+## config.arm64_v8a.apk
+- APK SHA-256: 4581def2b93c0e9a4a1cdc61c46dab1346ee43861bf434fda628fd911975f921
+- ZIP CRC: OK
+- =CB@5==8E D09;>2: 13
+-  0AH8@5=8O: .so=11, .xml=1, [no ext]=1
+- >@=8: lib=11, AndroidManifest.xml=1, stamp-cert-sha256=1
+- !B0=40@B=K5 Unity/Unreal/Godot engine paths: not found
+- @C?=59H85 D09;K:
+  lib/arm64-v8a/libpayback2.so | 38,439,216
+  lib/arm64-v8a/libapplovin-native-crash-reporter.so | 843,152
+  lib/arm64-v8a/libpairipcore.so | 608,192
+  lib/arm64-v8a/libunitycoherencenative.so | 514,424
+  lib/arm64-v8a/libtt_ugen_layout.so | 440,672
+  lib/arm64-v8a/libnms.so | 342,232
+  lib/arm64-v8a/libapminsightb.so | 124,352
+  lib/arm64-v8a/libapminsighta.so | 102,256
+  lib/arm64-v8a/libpglarmor.so | 68,776
+  lib/arm64-v8a/libbuffer_pgl.so | 9,000
+  lib/arm64-v8a/libfile_lock_pgl.so | 6,312
+  AndroidManifest.xml | 1,188
+### Native ELF: lib/arm64-v8a/libapminsighta.so
+- Size=102,256; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libc.so, libm.so, libdl.so
+- Selected undefined imports: pthread_mutex_lock, pthread_mutex_unlock, pthread_exit, __android_log_print, pthread_condattr_init, pthread_cond_init, pthread_key_create, pthread_cond_signal, pthread_cond_timedwait, pthread_create, pthread_cond_wait, pthread_attr_init, pthread_attr_setdetachstate, pthread_self, pthread_getattr_np, pthread_sigmask, pthread_rwlock_unlock, pthread_rwlock_rdlock, pthread_rwlock_wrlock
+- Representative strings: JNI_OnLoad
+### Native ELF: lib/arm64-v8a/libapminsightb.so
+- Size=124,352; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libc.so, libm.so, libdl.so
+- Selected undefined imports: __android_log_print, pthread_rwlock_unlock, pthread_rwlock_rdlock, pthread_rwlock_wrlock
+- Representative strings: 
+### Native ELF: lib/arm64-v8a/libapplovin-native-crash-reporter.so
+- Size=843,152; class=2; machine=AArch64
+- DT_NEEDED: libandroid.so, liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: __android_log_print, pthread_mutex_lock, pthread_mutex_trylock, pthread_mutex_unlock, pthread_cond_broadcast, pthread_cond_wait, pthread_equal, pthread_mutex_destroy, pthread_mutex_init, pthread_mutexattr_destroy, pthread_mutexattr_init, pthread_mutexattr_settype, pthread_self, pthread_cond_signal, pthread_cond_timedwait, pthread_getspecific, pthread_setspecific, pthread_cond_destroy, pthread_detach, pthread_join, pthread_key_create, android_set_abort_message, pthread_key_delete, pthread_once, pthread_rwlock_rdlock, pthread_rwlock_unlock, pthread_rwlock_wrlock
+- Representative strings: 
+### Native ELF: lib/arm64-v8a/libbuffer_pgl.so
+- Size=9,000; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: __android_log_print
+- Representative strings: 
+### Native ELF: lib/arm64-v8a/libfile_lock_pgl.so
+- Size=6,312; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: __android_log_print
+- Representative strings: 
+### Native ELF: lib/arm64-v8a/libnms.so
+- Size=342,232; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: pthread_self, clock_gettime, pthread_mutex_lock, pthread_mutex_unlock
+- Representative strings: JNI_OnLoad
+### Native ELF: lib/arm64-v8a/libpairipcore.so
+- Size=608,192; class=2; machine=AArch64
+- DT_NEEDED: libdl.so, libc.so, libm.so, liblog.so
+- Selected undefined imports: pthread_mutex_unlock, pthread_cond_signal, clock_gettime, pthread_once, pthread_getspecific, pthread_setspecific, pthread_join, pthread_create, pthread_rwlock_wrlock, pthread_key_delete, android_set_abort_message, pthread_cond_timedwait, pthread_cond_wait, pthread_detach, pthread_mutex_lock, pthread_rwlock_unlock, pthread_mutex_destroy, pthread_key_create, pthread_rwlock_rdlock, pthread_cond_broadcast, pthread_mutex_trylock, pthread_cond_destroy
+- ASCII marker counts: mono=1, fmod=2
+- Representative strings: fmodf; fmod; JNI_OnLoad
+### Native ELF: lib/arm64-v8a/libpayback2.so
+- Size=38,439,216; class=2; machine=AArch64
+- DT_NEEDED: libpairipcore.so, libandroid.so, libEGL.so, libGLESv2.so, libOpenSLES.so, libdl.so, liblog.so, libz.so, libc.so, libm.so
+- Selected undefined imports: eglMakeCurrent, eglDestroyContext, eglDestroySurface, eglTerminate, glClearColor, glClear, eglSwapBuffers, eglQuerySurface, glCheckFramebufferStatus, glViewport, __android_log_print, SL_IID_ANDROIDSIMPLEBUFFERQUEUE, AAssetManager_open, AAsset_getLength, AAsset_read, AAsset_close, AAsset_getRemainingLength, eglGetDisplay, eglInitialize, eglChooseConfig, eglGetConfigAttrib, ANativeWindow_setBuffersGeometry, eglCreateWindowSurface, eglCreateContext, glGenTextures, glBindTexture, glTexParameterf, glTexParameteri, glTexImage2D, glCreateShader, glShaderSource, glCompileShader, glGetShaderiv, glGetShaderInfoLog, glUseProgram, glUniformMatrix4fv, glCreateProgram, glAttachShader, glLinkProgram, glGetProgramiv, glGetUniformLocation, glGetProgramInfoLog, glGetIntegerv, glGetAttribLocation, glGenBuffers, glEnable, glDisable, glBindFramebuffer, glGetString, glGenFramebuffers, glGenRenderbuffers, glBindRenderbuffer, glRenderbufferStorage, glFramebufferRenderbuffer, glFramebufferTexture2D, glBindBuffer, glBufferData, glEnableVertexAttribArray, glVertexAttribPointer, glUniform3f, glUniform1f, glActiveTexture, glUniform1i, glBlendFunc, glDepthMask, glDrawArrays, glDisableVertexAttribArray, glBufferSubData, glDeleteBuffers, glDrawElements
+- ASCII marker counts: fmod=1, crn=5, payback=23, apex=22, opensles=2
+- Representative strings: libOpenSLES.so; libpayback2.so; JNI_OnLoad; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1CloudSaveComplete; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetMergedData; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetPercentComplete; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetPlayingTimeMS; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetScreenshot; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetScreenshotHeight; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1GetScreenshotWidth; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1MergeData; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1OnlinePermissionDenied; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1OnlinePermissionGranted; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1OnlinePermissionNotRequired; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1SetChatAgeState; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1SetPhotonAuth; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1SetRoundedCorner; Java_net_apex_1designs_payback2_PaybackActivity_GAME_1SetStableInsets; SL_IID_ENGINE; fmodf; slCreateEngine; libOpenSLES.so; libpayback2.so; Payback.ini
+### Native ELF: lib/arm64-v8a/libpglarmor.so
+- Size=68,776; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libz.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: none matched
+- Representative strings: 
+### Native ELF: lib/arm64-v8a/libtt_ugen_layout.so
+- Size=440,672; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: __android_log_vprint, __android_log_print, pthread_mutex_lock, pthread_cond_wait, pthread_mutex_unlock, pthread_cond_broadcast, android_set_abort_message, pthread_setspecific, pthread_key_create, pthread_getspecific, pthread_once, pthread_key_delete, pthread_rwlock_wrlock, pthread_rwlock_unlock, pthread_rwlock_rdlock
+- ASCII marker counts: fmod=1
+- Representative strings: fmod; JNI_OnLoad
+### Native ELF: lib/arm64-v8a/libunitycoherencenative.so
+- Size=514,424; class=2; machine=AArch64
+- DT_NEEDED: liblog.so, libm.so, libdl.so, libc.so
+- Selected undefined imports: __android_log_vprint, pthread_attr_destroy, pthread_self, pthread_mutex_init, pthread_mutex_destroy, pthread_mutex_lock, pthread_mutex_unlock, pthread_cond_destroy, pthread_cond_wait, pthread_cond_signal, pthread_cond_broadcast, pthread_rwlock_rdlock, pthread_rwlock_wrlock, pthread_rwlock_unlock, pthread_getattr_np, pthread_attr_getstack, pthread_attr_getguardsize, clock_gettime, pthread_equal, pthread_getspecific, pthread_setspecific, pthread_key_create, android_set_abort_message, pthread_once, pthread_key_delete
+- ASCII marker counts: unity=31, mono=1
+- Representative strings: unity_coherence_library_init; JNI_OnLoad; Library: engine vtable rejected (already set); engine_version; EngineBridge::get_current_scene_name: hit; unity_coherence_library_init: requested_version=%u exceeds library api version=%u; proceeding; unity_main; get_versions_payload: api=%u data=%u engine=%u ads=%u coh_sup=%u eng_sup=%u ads_sup=%u; failed to create wamr engine/store; EngineBridge::get_current_scene_name called; Library: engine vtable registered; engine_registered; engine; EngineBridge::get_current_scene_name: miss
+
+## config.en.apk
+- APK SHA-256: 12a7d770a2d853c5f0730246ec56ceb2386d03a88658f22d470dd90efde18a20
+- ZIP CRC: OK
+- =CB@5==8E D09;>2: 3
+-  0AH8@5=8O: .arsc=1, .xml=1, [no ext]=1
+- >@=8: AndroidManifest.xml=1, resources.arsc=1, stamp-cert-sha256=1
+- !B0=40@B=K5 Unity/Unreal/Godot engine paths: not found
+- @C?=59H85 D09;K:
+  resources.arsc | 27,356
+  AndroidManifest.xml | 1,156
+  stamp-cert-sha256 | 32
+
+## config.hdpi.apk
+- APK SHA-256: f94df7224eb4eaacf1bfe2bc2b2c95eca83b3ef5dea8e3c3ffd99b57e32e47f7
+- ZIP CRC: OK
+- =CB@5==8E D09;>2: 62
+-  0AH8@5=8O: .png=47, .xml=13, .arsc=1, [no ext]=1
+- >@=8: res=59, AndroidManifest.xml=1, resources.arsc=1, stamp-cert-sha256=1
+- !B0=40@B=K5 Unity/Unreal/Godot engine paths: not found
+- @C?=59H85 D09;K:
+  res/drawable-hdpi-v4/ic_launcher.png | 11,374
+  resources.arsc | 9,568
+  res/drawable-anydpi-v21/pob_privacy_icon.xml | 2,540
+  res/drawable-anydpi-v21/pob_ic_volume_off_black_16dp.xml | 1,288
+  res/drawable-anydpi-v21/pob_ad_icon.xml | 1,280
+  res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png | 1,243
+  res/drawable-anydpi-v21/pob_ic_volume_up_black_16dp.xml | 1,228
+  res/drawable-anydpi-v21/pob_ad_info_icon.xml | 1,208
+  AndroidManifest.xml | 1,188
+  res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png | 1,098
+  res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png | 1,096
+  res/drawable-anydpi-v21/pob_ic_volume_off_black_24dp.xml | 984
+
+## Full inventory: every file inside every APK
+Each entry was read and SHA-256 hashed.
+- net.apex_designs.payback2.apk!/AndroidManifest.xml | 45,308 bytes | ca862c61201df00902477eb1b3518ba80b13ca520b3ca06981567a2d159fe800
+- net.apex_designs.payback2.apk!/DebugProbesKt.bin | 1,733 bytes | cd3da36122413f84be484c77cde4a77729f9e8f81a285408d073300c8385ca3a
+- net.apex_designs.payback2.apk!/META-INF/androidx/annotation/annotation/LICENSE.txt | 10,175 bytes | 809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0
+- net.apex_designs.payback2.apk!/META-INF/androidx.activity_activity-ktx.version | 6 bytes | 249182a01164b81a5f7af87e5c5cdbd3344a80a7a66dfca624cecfb1501b2420
+- net.apex_designs.payback2.apk!/META-INF/androidx.activity_activity.version | 6 bytes | 249182a01164b81a5f7af87e5c5cdbd3344a80a7a66dfca624cecfb1501b2420
+- net.apex_designs.payback2.apk!/META-INF/androidx.annotation_annotation-experimental.version | 6 bytes | dfe7d71b3f428eb73ed853f8fded65e2986896e21d69f45ebf06bb623b450e14
+- net.apex_designs.payback2.apk!/META-INF/androidx.appcompat_appcompat-resources.version | 6 bytes | 6430a242e9486093ef6f71d9086d48f61ba102f0d2fb0f5b95334c6007a46db3
+- net.apex_designs.payback2.apk!/META-INF/androidx.appcompat_appcompat.version | 6 bytes | 6430a242e9486093ef6f71d9086d48f61ba102f0d2fb0f5b95334c6007a46db3
+- net.apex_designs.payback2.apk!/META-INF/androidx.arch.core_core-runtime.version | 67 bytes | 1b7c606370188534dac5561fba2b2988093829697fce9e6e8832e9291d24ed00
+- net.apex_designs.payback2.apk!/META-INF/androidx.browser_browser.version | 6 bytes | 3eb1ef94b5890ca727158b106142685c8733b0ace5bcb4cf3f0ac14f9f0643f4
+- net.apex_designs.payback2.apk!/META-INF/androidx.cardview_cardview.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.core_core-ktx.version | 7 bytes | d5b1f46669d1cff3be556b1656732c8777ad8ad3f3d05459cfb11dadb1f17d19
+- net.apex_designs.payback2.apk!/META-INF/androidx.core_core.version | 7 bytes | d5b1f46669d1cff3be556b1656732c8777ad8ad3f3d05459cfb11dadb1f17d19
+- net.apex_designs.payback2.apk!/META-INF/androidx.cursoradapter_cursoradapter.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.customview_customview.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.datastore_datastore.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.drawerlayout_drawerlayout.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.emoji2_emoji2-views-helper.version | 6 bytes | 1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d
+- net.apex_designs.payback2.apk!/META-INF/androidx.emoji2_emoji2.version | 6 bytes | 1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d
+- net.apex_designs.payback2.apk!/META-INF/androidx.exifinterface_exifinterface.version | 6 bytes | f4eaae07c72dd003028a4583ee93e5146e4fb2e5ba80566d3e79d73edd39ee36
+- net.apex_designs.payback2.apk!/META-INF/androidx.fragment_fragment.version | 6 bytes | f4eaae07c72dd003028a4583ee93e5146e4fb2e5ba80566d3e79d73edd39ee36
+- net.apex_designs.payback2.apk!/META-INF/androidx.interpolator_interpolator.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.javascriptengine_javascriptengine.version | 6 bytes | cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-livedata-core.version | 78 bytes | 474006d0cc8100f8dfc68d9269f233a347c29eb4a36d859c20a4953aa41d4dfc
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-livedata.version | 73 bytes | 8fb16c24c98902ba99917588dbfd038df0d9bf8693c9256e2ba9952c78b44b33
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-process.version | 72 bytes | ade1aef8b090839ec122c696be949dd1633ccbac22bcb1a0f895bacde74f66fd
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version | 76 bytes | d48640b14ad33aac1db0b35c5d14aa7947543b7c2829019a6360d0c01546a2eb
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-runtime.version | 72 bytes | 4257cccbba3f7aea521a40937d1bfdd5949f5f3e1ed689c402a4f2977109030b
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-service.version | 72 bytes | 7f6fa137a5c28f6911408a6fa6d73cb1db86b1813ac4895bfec6029326b283f0
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version | 78 bytes | 02f2e9cb451318a9c495a3d04fede9483a87475b03374e250c3ddf79a7c88bbf
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.version | 85 bytes | 421fc63528b574159fbab9883b3767b85c6f073415e4f58a166acd93706db90c
+- net.apex_designs.payback2.apk!/META-INF/androidx.lifecycle_lifecycle-viewmodel.version | 74 bytes | 405e9f0f83651ca097dac96b53a9d149a9b6f1c890d232e1f3e86bc03fcc62b1
+- net.apex_designs.payback2.apk!/META-INF/androidx.loader_loader.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.preference_preference.version | 6 bytes | cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989
+- net.apex_designs.payback2.apk!/META-INF/androidx.profileinstaller_profileinstaller.version | 6 bytes | 64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663
+- net.apex_designs.payback2.apk!/META-INF/androidx.recyclerview_recyclerview.version | 6 bytes | 6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea
+- net.apex_designs.payback2.apk!/META-INF/androidx.room_room-runtime.version | 6 bytes | f56c797a25f16ade37ae22d56124b085d6bc58d05cc9f73d2075f474c170204b
+- net.apex_designs.payback2.apk!/META-INF/androidx.savedstate_savedstate-ktx.version | 6 bytes | 6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea
+- net.apex_designs.payback2.apk!/META-INF/androidx.savedstate_savedstate.version | 6 bytes | 6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea
+- net.apex_designs.payback2.apk!/META-INF/androidx.sqlite_sqlite-framework.version | 6 bytes | c89b87c262e9d5ffd20e73aac74a1772adcc9f5a21682cc33adcf5086e5fef5c
+- net.apex_designs.payback2.apk!/META-INF/androidx.sqlite_sqlite.version | 6 bytes | c89b87c262e9d5ffd20e73aac74a1772adcc9f5a21682cc33adcf5086e5fef5c
+- net.apex_designs.payback2.apk!/META-INF/androidx.startup_startup-runtime.version | 6 bytes | cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989
+- net.apex_designs.payback2.apk!/META-INF/androidx.tracing_tracing.version | 6 bytes | 1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d
+- net.apex_designs.payback2.apk!/META-INF/androidx.vectordrawable_vectordrawable-animated.version | 6 bytes | 1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8
+- net.apex_designs.payback2.apk!/META-INF/androidx.vectordrawable_vectordrawable.version | 6 bytes | 1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8
+- net.apex_designs.payback2.apk!/META-INF/androidx.versionedparcelable_versionedparcelable.version | 6 bytes | cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989
+- net.apex_designs.payback2.apk!/META-INF/androidx.viewpager_viewpager.version | 6 bytes | 59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03
+- net.apex_designs.payback2.apk!/META-INF/androidx.webkit_webkit.version | 7 bytes | b1529c94047dde76b6f72d4c16618daae5a7b89be3b36604513c1ec4c5a24b8d
+- net.apex_designs.payback2.apk!/META-INF/androidx.work_work-runtime-ktx.version | 6 bytes | 362148d7721ad4a1bb64981ff8d604ef7f4d22267ea8845042f54f90940f24fd
+- net.apex_designs.payback2.apk!/META-INF/androidx.work_work-runtime.version | 6 bytes | 362148d7721ad4a1bb64981ff8d604ef7f4d22267ea8845042f54f90940f24fd
+- net.apex_designs.payback2.apk!/META-INF/com/android/build/gradle/app-metadata.properties | 56 bytes | 92f4c30c9759bb3d1dcd5fc0d2a63bda145328d2821d10da833afcc6e9e3de8b
+- net.apex_designs.payback2.apk!/META-INF/com/pangle/global/pag-sdk/verification.properties | 134 bytes | 48909f9a7f0652cee0e239937bae6dcaeb0a9f7d4059efa0700ebb3f6b914c3a
+- net.apex_designs.payback2.apk!/META-INF/com/unity3d/ads-mediation/adquality-sdk/verification.properties | 148 bytes | 3ec11d2b413ae188321e865d58fa86083c9c78eb2159e6d151a805bc65750bae
+- net.apex_designs.payback2.apk!/META-INF/com/unity3d/ads-mediation/mediation-sdk/verification.properties | 148 bytes | 5baba25c3f77fa76972edb345b5711522061fd6f872370814c70e32b99d434ba
+- net.apex_designs.payback2.apk!/META-INF/kotlinx_coroutines_android.version | 6 bytes | 34d597db43ca53b2fd72ccbdd1af7a0fe238c2c0b8321dad8f43a1613143fc62
+- net.apex_designs.payback2.apk!/META-INF/kotlinx_coroutines_core.version | 6 bytes | 34d597db43ca53b2fd72ccbdd1af7a0fe238c2c0b8321dad8f43a1613143fc62
+- net.apex_designs.payback2.apk!/META-INF/kotlinx_coroutines_guava.version | 6 bytes | 34d597db43ca53b2fd72ccbdd1af7a0fe238c2c0b8321dad8f43a1613143fc62
+- net.apex_designs.payback2.apk!/META-INF/services/g9 | 3 bytes | 5898f568c02e0dd9e705f62893dafd8da3b5c6c609e4225afb5b32af563478d8
+- net.apex_designs.payback2.apk!/META-INF/services/mu | 3 bytes | 5194b3d5bd216afaf571b7685887c24f2b3a819acdc5ff2ad3662a0087d4ee2c
+- net.apex_designs.payback2.apk!/META-INF/version-control-info.textproto | 46 bytes | 38d377afa76b6364e5bf551cf4ffec1a881a46102a0047f523fbf148e0df6928
+- net.apex_designs.payback2.apk!/ads-mobile-sdk.properties | 64 bytes | 60cd1b48138da4f7d9d6da1740641dce51e4ce3965ed00d2a65cdcd5c6789c26
+- net.apex_designs.payback2.apk!/age-signals.properties | 58 bytes | d7f7596ea371781fc09088a4ccdd3da31e033409d7d8a634dd23e5d4e5bdab18
+- net.apex_designs.payback2.apk!/assets/1FP5wsicroYLoJas | 165,023 bytes | 2e1f0b1e99f47007f789029534ca1e0c5173e573b62ff3e67087278256a54e2f
+- net.apex_designs.payback2.apk!/assets/6UyRI9vb3f7CzYEA | 168,938 bytes | c05b6a9e43f87a93e036da8d21035c87c14532572ee2dd6a5f491435086acaf2
+- net.apex_designs.payback2.apk!/assets/97RFS5AUU8lXyROD | 166,520 bytes | e82b5e400d1fe1fd1565204c24cfdfa3c654cef5a74508e94cef9a270cdd85d4
+- net.apex_designs.payback2.apk!/assets/98OMchvrsdJFSIXb | 159,633 bytes | 46d35a99f5c49da0d2f89930da7048178a6afa886f56834007e8760201f092ca
+- net.apex_designs.payback2.apk!/assets/AcjWFqVurkQK1jBn | 160,729 bytes | 7d6bcdba5b9d296d8e80fc793848f8abfc5efd37e783080b96eabf0e0cfac69f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Large_High.amct | 494,992 bytes | fcedcd98d9927f55a6bb04b02dfda05c1cf714499ae4db410436eee85318ca99
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Large_High.dat | 5,204 bytes | 5f31f23c142768fc99552f766c41b858a8d5f562df244264ebd396b5a7f44949
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Large_Low.amct | 181,393 bytes | 1b4d567d8e6264e789f708851163ef8fe44c54ca17b3462d485af2ffe386b578
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Large_Low.dat | 5,204 bytes | 968f57b49d95e7a5925706043252c27dcb2947293470714c1cd2e1a688ca5b28
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Small_High.amct | 478,530 bytes | 2a10e31c3b9998de890ca2698d318b0183244bcd50151a6c8a2e8feed905d684
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Small_High.dat | 5,204 bytes | d0a8e4ec38fc583ded3cc9ea26d4e839df81ef5e1814f1d998a5d49627ee4398
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Small_Low.amct | 173,091 bytes | f3079a58cc1e2dc76b720abb651e2cb974edfaeebd01b836c7774a4fe44dbe59
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Glyphs/FE_Small_Low.dat | 5,204 bytes | d6c45fdfdb40311d68b24783b671f3ad7dd4b5fc4302851c1fb0d21f4c25f0a8
+- net.apex_designs.payback2.apk!/assets/Data/Additional/MapRoute.dat | 50,780 bytes | 9b1c51f699e4f5af3fb1f8a2753e211fd8634d3ad2137b75215b778030ea05af
+- net.apex_designs.payback2.apk!/assets/Data/Additional/MapRouteData.dat | 78,057 bytes | 47d8a584719cf9d6cc46f17b91a18a7a247f00b65637bb9565d8931dea007f35
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjBillboards.amct | 244,619 bytes | df1bad334c391f62d983d2cfe4c11fa1c086be99a1c24a3f537356b8a2467fa9
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterAnimFemale.dat | 67,214 bytes | d636078ef11bea3dff4664413d045b5f72896110da2b9da3247f83788237e944
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterAnimMale.dat | 65,164 bytes | 9ac75a95dc5678723f2cbe4e04ae63f92e10fdce81ab362e19475ae0d0f9266f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleDiffuse.amct | 44,241 bytes | 1abe6f3507a7877a131dea0a4baf6be049c35d72315087a15e4ddf8b25136c8e
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleDiffuse_hq.amct | 86,129 bytes | 0db0936a68566a22b8f03dad0ff7d00a86feb76f98a928a4cc30f06b07840bd0
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleNormalBase.amct | 202,479 bytes | 8a97b4e4f454400df6db1246343d07f7ce6cc2f08f3f098fc1734d94ffb66028
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleNormalBase_hq.amct | 413,288 bytes | 1685fc1c67bbc5d671c774de8f8142460e421417b64d9b3c7f97249d72e35581
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleNormalDiff.amct | 118,253 bytes | 1ef5f82fa02a7a4b78005197d1a34183c37ef26c12baed98b9dbfca06c20c994
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleNormalDiff_hq.amct | 250,138 bytes | e5fa13f621c066aa3bac480c27d366f32bb7112e60714b1f05842ae3bb166025
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleSpecMask.amct | 35,722 bytes | f579dd102aceb445dfd53b62b5e3b1ac0e08c4d44a3b5aff6f1b62bf634ede93
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterFemaleSpecMask_hq.amct | 82,070 bytes | dd91ebe965e1c09c301ce41b999402962bfc555d65796a04f0c8f698ce76461d
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleDiffuse.amct | 46,862 bytes | 0e73357c99e632e359c3bdfdb3e5087bec7f1375b3c0b223271ff7d4f7cc4b4f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleDiffuse_hq.amct | 91,181 bytes | 3d7f2463dccba74e798898ce6048541f9449a26046b98aff30f1801c0830efef
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleNormalBase.amct | 197,659 bytes | 283baa224772be5473feff488866368ef01098cd35cfac9edb580e95423cab93
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleNormalBase_hq.amct | 391,404 bytes | eb4e60d7cd46883b1ffa0428600c0fe02b154e4da70cfbd290e781f345bcffe0
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleNormalDiff.amct | 76,383 bytes | b5e091e310cd0963a15e5ebd6ddf96072642d4701b2ffe9ad239c167768a7ae5
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleNormalDiff_hq.amct | 161,417 bytes | f3dc424de7b4bbd75c1398c62da7521fc56c6d85100a65319c878db5141602cd
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleSpecMask.amct | 35,975 bytes | c3e723184f020a097e0c95066f5b0933386f53a33cba475f3ccc71cabdc7d511
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjCharacterMaleSpecMask_hq.amct | 80,148 bytes | 8d82b2aa2b1db8cccae6e751467607e2c24a159bf32636bcfa03dafc317fa25b
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeDiffuse.amct | 5,063 bytes | f04ab304d51b3d5b5e490c165d16ff95df3530d29a2f1ed5f1c75406537c3d10
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeDiffuse_hq.amct | 10,896 bytes | 65f5a3322a151ad161fc0725307afdb3e25e9fa38ab858f501e0261401fa2fe2
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeNormal.amct | 2,683 bytes | 1634a2c17a2bf7aeb069a7025f6bb93cd11635460cef11e38647298671e035f5
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeNormal_hq.amct | 4,427 bytes | f97db5510f52f8a9e83dae0efcd5528380420962251ac7ec5fc39a6d3dac5b82
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeSpecMask.amct | 4,016 bytes | 0a273da1a82c2dee727bdea54e24fff14aaa46d9c8828c45c3aa9bf20255aaf4
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjEyeSpecMask_hq.amct | 6,005 bytes | 07ee278f0cd2fef7e5efe7b0fa9c833ed78d44870bca8cf0a88af91a3d508ff9
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjHullEdgeData.dat | 1,363 bytes | ed8fa02d25bad257022877eb3800a5f58251f4f70b9ed27c3b5e08b309ad0054
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjHullTriData.dat | 1,937 bytes | 13940c0fa442cdd94afe0b2695c29b8c95b9ba7af382c88f2473fb5883b85416
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjHullVertData.dat | 8,373 bytes | eebb7f23cb8790e9b2014ffb07a94ab039cbd5ce9a83821d33e2aa811bcbe076
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjLightingDiffData.dat | 139,806 bytes | afc3613898ac4444af1a1c953eec8710ef5735b38d834ed811df14c80098d815
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjMorphData.dat | 1,421,682 bytes | 0112c9b30e8a6b1346ef365a8cf318ba394d4c92454018508f750e8bea8bd430
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjNewVertData.dat | 872,161 bytes | 65f7aacc68810ed5690554f1506cc70712c2071526ea89ace0d99ae706400c3d
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjSkinnedTriData.dat | 171,167 bytes | a5e26bf2193d41b3605c1b15525be3e8319eeaa345324fc5662d5386d5ec9707
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjSkinnedVertData.dat | 1,253,344 bytes | f9fdf141ca9488df3f209f7b93888bc5bbaea7d8bef93a58fb69037c09f144a1
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureAutoturret.dat | 434 bytes | 9580dbfa85b66dc8b999118409e55106d1960da97f519dd5b02f7c6652b72a93
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureDecor.dat | 493 bytes | 52fe8c3b07a87ba7017b26d81a41b2c1064e7f5b89e4389eec485ca57c887390
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureHelicopterBlades.dat | 429 bytes | f4288227de4c129a8c7a4e849ca926b5aa19840f4b44f5ec6975df1e4018b0c3
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructurePerson.dat | 556 bytes | 5c061f2b620c38d5d26df91970d0a66384a233d59655881154412c6ef18197cc
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructurePerson_legs.dat | 424 bytes | 111759ee821347c8be66dfce872a129146113a06f9197cbe9e02a5f6cfc5ddb4
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructurePerson_torso.dat | 392 bytes | 6b772dbfc716b797a4944053a4702d8cd634804d465b6d9c49a5a9ffef5b2aa0
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructurePerson_torso_knife.dat | 455 bytes | 54a116b008984cdcf975fdd282ea1058e7ea6e0253bbda5f821188b9f3affe40
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructurePieces.dat | 5,136 bytes | 885ad47e59346dbf29087cdb83830d802b1f313b07ddfea5cfbd5441f5335ac9
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureScenery.dat | 3,732 bytes | 9e3d705daf23d5d025a4fc556e24eeab4b22b65fb194aad6d5b9395e86a21579
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureSkinned.dat | 16,218 bytes | 373f8fadedae14f85e341c22d39e5c9c08b7d070ddb99dee406ffdb847c2a518
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureTrafficLights.dat | 317 bytes | 6cf9fc66426ebc80420e89d2b49bd07bc53a928b81cfe1e6d1319200a4267863
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureVehicle.dat | 6,576 bytes | 48b06fed478b640b5e99c72e75fc9dfd719eb0529348d180254fb7fb469dd187
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureWeapon.dat | 520 bytes | c6e276bd836b13d4de728ef0c82acf10485000e47d918c35ed89f61563a58369
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjStructureWheel.dat | 301 bytes | b05cf0581f00db09f94a07d5b7cbb4a9374dc05a662b2e5aafbd248ab5193aa1
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjTriData.dat | 179,357 bytes | c15b53c9597c8577c581003f32928f014d1da47904240018cc33fb68186b1cbc
+- net.apex_designs.payback2.apk!/assets/Data/Additional/ObjVertData.dat | 80,327 bytes | b3a8ad61423191964d521447ec6b82ffee47b69c12fabeb70f8088ec9586f858
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Particle/Additive.amct | 9,345 bytes | a6fdf82987e61d47ae545785d24162ffe4d0e7969786d5cf9cb6dc95242c0007
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Particle/Alpha.amct | 49,726 bytes | 79a6abf4e8f66429cc728df1e653b6167e9b1dea7bf370581592143ee3f739f6
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Phrases_data.dat | 123,718 bytes | a9ada3acafaa94bcd12bd7be5ef74d75fce43a8781970f28e029800266cfd566
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Phrases_level.dat | 3,785 bytes | 6c2bb9e5603101c5a316520e9e16fc5b4c7e2f74c97d8dc0f420839563fb8705
+- net.apex_designs.payback2.apk!/assets/Data/Additional/Phrases_main.dat | 13,347 bytes | 8d89a9050150645fb588d809f30ab5898ff66c031b4fb68fa9b469e8fc97af28
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SkinBaseHullEdgeData.dat | 40 bytes | 6b63a532c98c1b760da3b1dbce6066f6effe1a8d82d4afd4ae92e72d1a57975c
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SkinBaseHullTriData.dat | 48 bytes | 23fabd511088f2a1cadca8206926250d415ec49b7a998b71db9d589c38ba38a4
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SkinBaseHullVertData.dat | 49 bytes | 2d893961c9eec42593e548e0a210a2e9972d6e82847d9ae0432512c4af40217b
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SkinDetail.amct | 15,508 bytes | 6b3af4ff0714020e554bc2df9446df0ea14832aadf2039b0d5867d6e4b10ba4e
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SkinDetail_hq.amct | 38,575 bytes | 20980d66f24d91ad1d65382cda05c2e9556936e318f13881d001cfca9503a0d7
+- net.apex_designs.payback2.apk!/assets/Data/Additional/SoundData.dat | 1,302,159 bytes | 2b0bd1a0fceb01b9ab4573f5b694903e8c19d6e3516c4067b28165b6036f35ab
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupAlpha_0.amct | 662,634 bytes | 88c578578cb42b0230ee7ee46a9b072d83296eacf473b348121cb2159781eaac
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupAlpha_0_hq.amct | 2,620,275 bytes | 001760b6da1a2dcc12e25361cd4f91da86dad758b516ba0fed73e8ba4496146b
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueDiffuse_0.amct | 388,814 bytes | dbba117c81f8e20b812fb704860bd64ae147e9078df63c269b1c5fa6476b62a6
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueDiffuse_0_hq.amct | 839,705 bytes | a2ca00ffeb5d248b686aa0ba9ed708fe14a30d5e0891b9f922ff71cf0b64d7a0
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueDiffuse_1.amct | 95,305 bytes | 3ea174a360c3b5462b1d16d7fa54de8377e2c8fd3f4ca280a1b3c187905c7eeb
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueDiffuse_1_hq.amct | 170,039 bytes | 837d70d5ac72f5ba395963e018f7ff46c04c684d9cf37f71e95dfe7133d2e376
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueMaskMetal_0.amct | 570,424 bytes | e7a6799cf568d19d46eb114f71942795d4b99ec68c075efc4d144a0c19526dd0
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueMaskMetal_0_hq.amct | 1,297,104 bytes | 8a6f8f49c8784bbf2b56c414815c0cb8c1d3ad17e91fd495a343b76825213519
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueMaskMetal_1.amct | 152,113 bytes | 25d88cc76a984d9014c5ac6a1345b2a0bd9d70db414a7ef26d6819ad34d0bf9c
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueMaskMetal_1_hq.amct | 335,890 bytes | 8bfafd99545f03309b9e615907ccda2272b4b5184d82bea3c70c2514ced04cbc
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueSpecNormal_0.amct | 1,815,134 bytes | 1bfbac452ecf072a86fdf866fae14cbae2372ebf4b7bb052fbe4246cdcdc4cea
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueSpecNormal_0_hq.amct | 5,099,940 bytes | ac88f2668fd5fb4a70df843dc80eadb64bc27cd8586b318987bb572867e52a1d
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueSpecNormal_1.amct | 509,022 bytes | fa4357f54c965658ca3cd347492bc474913893fb5b4765e0973116bc24873337
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupApparelOpaqueSpecNormal_1_hq.amct | 1,412,875 bytes | 3c71a05c2b0b259c4e916f116385a5f30d20478c23ca5cf15b2666647438daa1
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueDiffuse_0.amct | 547,213 bytes | f26f91fa4b01b52955981df9771f5905d87e582082f48576f4f40d1905cd0a1f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueDiffuse_0_hq.amct | 1,171,682 bytes | a8b4e0fe101c5ae4bdd0d9e4aa599bdf214bc689d04f9b6afe228c2884b9673d
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueDiffuse_1.amct | 383,149 bytes | 4cc3581e7f197994c456d140027b12d03c258326567f98e8372df960b1cdc4d1
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueDiffuse_1_hq.amct | 851,606 bytes | 1f1eda931d14702dc3b8631241f7996f6f440abbe1f40ed218efcb8afc577ef2
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueMaskMetal_0.amct | 326,380 bytes | 07373e5e8d27a4cc1ff03423b5aaa324c6ff574b69425761fe64549f8227fbe5
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueMaskMetal_0_hq.amct | 584,914 bytes | 55054f5028e30aaf358ed4a78a1b05318f50c97e310ef55d7233477dc162dcb8
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueMaskMetal_1.amct | 161,279 bytes | 30fdc21701e00ee7e8ee8ed4419cd461db430907a76813bc715148442a9814df
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueMaskMetal_1_hq.amct | 266,806 bytes | 27165f8ea491b3fff10ac93468a5f7f3ed1623404097964a0ea955b8eadf08f5
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueSpecNormal_0.amct | 1,498,058 bytes | 39bdd9178086bf4debb7fecbbd46183b9df48f1ad05a64ccc431a8830bcb45dd
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueSpecNormal_0_hq.amct | 3,675,249 bytes | 1e62c275a01508d3b73a37df6e3ad3dbc2081ca28f2d6d15667279501d879e59
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueSpecNormal_1.amct | 1,064,254 bytes | 98792610cda94058d001d6d96ebd9b8d881c9bf9e795079a704aeea590e2845c
+- net.apex_designs.payback2.apk!/assets/Data/Additional/TexGroupObjOpaqueSpecNormal_1_hq.amct | 2,686,678 bytes | 4f24bff1b66dcb1fa7d8d484ce41659b7c2f85174011d861e54c2fba0bc3575f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/burnt_diff.amct | 72,900 bytes | 25fc0773d9aad3786d0e482b58f84b0d9719de1355066b6d708284772f100f5a
+- net.apex_designs.payback2.apk!/assets/Data/Additional/burnt_norm.amct | 159,507 bytes | 22d2e5f3134a756677f3c6e5ac6b8119a2c81667c69ecb4c8fa86fc45b1a2c0c
+- net.apex_designs.payback2.apk!/assets/Data/Additional/burnt_spec.amct | 112,705 bytes | 027e80e0fecab04431366e6867abcfbc289175990e51b4b25f4bcdef52c9fc7d
+- net.apex_designs.payback2.apk!/assets/Data/Additional/camera_dirt.amct | 41,673 bytes | c0da930a2b5f6001661d0ea103c8e294ecab9dc50288694d9df51f1bf54965d2
+- net.apex_designs.payback2.apk!/assets/Data/Additional/charPresets.dat | 2,064 bytes | c32a184d947d61ff51a530bb650da59f145138c08887b87de0923b38fea4e1a5
+- net.apex_designs.payback2.apk!/assets/Data/Additional/crt.amct | 335 bytes | 4f4b5f698d4aa2e5e5572af4d5ea5383942e973091d380b4c933759e0bdffd6f
+- net.apex_designs.payback2.apk!/assets/Data/Additional/earth.amct | 152,842 bytes | 79b5a11d647e1d78b86786d84c6083fcdd9280b01a18e869d939fc852404a618
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_day.amct | 568,508 bytes | ee23384e460d8d4ed70cd5026912bfbd157a643e40b60c8ea882a45566e9f4fc
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_dusk.amct | 555,096 bytes | 54469ceb24023a61f636db06e0817d9305b0e37d1c88cb05adecf26cf3e6ba13
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_full_day.webp | 158,622 bytes | 3a7ed2d08758e25d45cf7282ca2cad44dc2f1ef5b939f8f98412cc1184540ec7
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_full_dusk.webp | 100,698 bytes | 9e5602afca442e5f5915023a29cd3c6dce7475bc77474791206189ce74142c2b
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_full_night.webp | 604,848 bytes | dd4a5346908bd7f5b080a3f022521025e2960fff502a07799ce775df4000b096
+- net.apex_designs.payback2.apk!/assets/Data/Additional/skydome_night.amct | 404,221 bytes | d62ca0a376f1adcd6324f9340f1ba511c3523d234e31a3d309589ba113c5d614
+- net.apex_designs.payback2.apk!/assets/Data/Additional/water.amct | 108,269 bytes | 3bae8a23d59c6fdecc8a8ac26e29f2c534e3f04a7bd0210a4d638924163b5ef9
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.amct | 37,580 bytes | 8988231747d499ff7b3f2b98aa47ca04b8cf4568f8f0360308af9fddab64ac55
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.cmap | 14,756 bytes | 1587e91708c6be0134ef2de2fdc1c5853ca468eb8b76b0590a929538623759bc
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.env.pak | 623,007 bytes | ddd7d32abfea48a3cfa6892348630b98a8930fd14033ac5734cea0928d01d629
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.ref.pak | 190,360 bytes | b2350fca4c95eea5bd288b897e36ae7c5b463f857eebb16e362aa70b45420fd4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.rem.pak | 254,659 bytes | d7aeae03f5820342c35c204bec732b96c64b064db9ff2252dd18c63495ec19ef
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.vis.pak | 476,257 bytes | 4dcc002d70bae9b0b6bf656ec3999bfba62006968b80ce228a01effd7c601726
+- net.apex_designs.payback2.apk!/assets/Data/Maps/0.zones | 784 bytes | 07aee925f29387bfeee76d97afea184c3d2981be97f31c2d5226c44333e45448
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.amct | 37,863 bytes | 6cf98a0255a6c83ac06b7cfdf79069a0dee15413bcbd8f009a334e5a0e0db5a7
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.cmap | 15,334 bytes | 139c643d926f3ff8e9a050a1f3d7714d14ca2d644c39d85ccbe1341320a813ca
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.env.pak | 467,888 bytes | 555a234d1486c736923a9958c40487fe659a73dca42beb3b7b1325a421cbd2b0
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.ref.pak | 205,814 bytes | 139df11475e9ebe913bee17a98d58baa481c2a562eb81e4645c28c9a21dcc315
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.rem.pak | 254,394 bytes | 8a56d6f8b9ca48379f8c909f753225b85a6e162c5ae8f2855435d4e8711b85b3
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.vis.pak | 1,147,076 bytes | 00347c7953200e1b4cca50251795c5dd3f9a74be07bdd55c2691c5d469bc9c86
+- net.apex_designs.payback2.apk!/assets/Data/Maps/1.zones | 714 bytes | 7c16b7f695d905e9d09586b154755114c3400e140eafd7dc8c223b2821d0da8b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.amct | 23,657 bytes | 7a0466462b21dff007b334a86d86fd9168029c9b2c915866d33bc58c2ad81ef7
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.cmap | 8,848 bytes | 54e5515e30a2905d0a36cd8f632c95a337e22f29a3aae5b833238c17e005e11f
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.env.pak | 308,825 bytes | 1f7b44ac30609e8b8961d0d43be84df50e4c5ea03f7763fe5fa650f7d98b4948
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.ref.pak | 84,340 bytes | d5f7949995b07d500746a248cece5d72a7eecbaa02379340d4dbe5c83eb868a1
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.rem.pak | 165,188 bytes | aa09b92df067ca9aa3963aedee2aaae1a5f99c824bbc2ad887d164c0f9f574f0
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.vis.pak | 204,029 bytes | c1329861b3abbbac657a64624c12c7562ea4d12d2a9837d63e11969ecd5399e6
+- net.apex_designs.payback2.apk!/assets/Data/Maps/10.zones | 724 bytes | 45726aff2cc278446835222a0c8d8cc9beb4afe73b821bcc20d793619a1750f6
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.amct | 37,355 bytes | 4f57f4e82b6882494e70fab56382910d05edb924ad78fe2bcc6f5fc6c6a3dd00
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.cmap | 18,629 bytes | e2ce17567130b1f0d6ce1715281c850b4f9d3597f0ef906ab74bb796bd34d4b3
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.env.pak | 609,145 bytes | 3eb35c6341f0cd330f5fe6bf8a6504240ff49a6a95de4b879ba5de035185dd7b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.ref.pak | 149,418 bytes | 47bef2f17c1e7f9ceb35e897e8d519ce85b5b55439aadc65139e149ef04fed3a
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.rem.pak | 237,008 bytes | 72a62931125062527c3d048514dbe016e53bf00654341d1c2605cc4e81dd0501
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.vis.pak | 499,619 bytes | 2323c5293f99fed22637af11dbafc3a14d1361964009164cef5ca4afd6c76f6b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/11.zones | 774 bytes | dc691f483e52d29ec68cc69782ca16038917567253e8df3c958ba3ebe682fd04
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.amct | 46,673 bytes | d0a73b998375fab340a14f38083089c54a615b11ebb4e602852456b41a3b5284
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.cmap | 36,742 bytes | 2684bfcb3df7e5471406aa6478fc8c8d9b0395c8a6c4671453a797e46ae17850
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.env.pak | 1,007,700 bytes | 5edb0872fce91712db755ef75c23088fc51b529a04ef3f552200a77d22a2e33e
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.ref.pak | 224,846 bytes | 64724d37df9f85bb8527c6cf208bcdc492d823141ba51caaff991229d799dab0
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.rem.pak | 414,876 bytes | 6b24141724dc5b7bb6d5b1723c367469741213935b83eae40cc3b0cad8191eef
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.vis.pak | 961,300 bytes | 4e7b0810da61d03a1dec52f43340e460d6add8f705dee345658f9dfca0b01162
+- net.apex_designs.payback2.apk!/assets/Data/Maps/2.zones | 704 bytes | 877af4d65a6f30a3a2e247d99ddce7441419997dc15b58537a0647db91b353da
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.amct | 37,351 bytes | 77d6b96f253edbc04078a703b960cee278d1998f19c94aa1e99f4bc18d1bb752
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.cmap | 24,531 bytes | c94ef6225330466f230f95cd20495f57ba8ce0fc73eec635c12fe6fc5253399d
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.env.pak | 695,464 bytes | a287fe32031d9726a60979b25cd7efafa48b046f615faf49cdbeb6e7822016d7
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.ref.pak | 269,883 bytes | cc6ca1c5967ae7767558c55461678cdd2854ab3df34aa2487fb862bc865926e9
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.rem.pak | 159,984 bytes | 73e6d9b8f2829b73ac64036f7d3b8f7118ce17d5ab8ff7c0e3af6d7cc99fd638
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.vis.pak | 1,125,735 bytes | 2fb1a55ab078fd8f8a6d4f4d79a738599ae4502214d17a4cb6d1ea07ecf33572
+- net.apex_designs.payback2.apk!/assets/Data/Maps/3.zones | 734 bytes | 6beed1ec493143fa2e6d5defd5119398b02ae82e7eb6e3aa174421a360a5e074
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.amct | 39,579 bytes | 76012889d8b666233b51c36b6d66d50bd4495fe3eb4fe7687d5248048db9aa6a
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.cmap | 16,272 bytes | 9cb6ad54e297897d65c4c383eb66b85db15ec00e18d90258ba226fa6fa82f70e
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.env.pak | 530,434 bytes | 4894d3c5e837ffd827c8fe9affc5f736d2f5732de40d7ba800be426050ce9bd2
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.ref.pak | 216,413 bytes | 6c0a5c99cff127a8b2056a53957cfc006fef5052e82f200309e15666b3b6fd53
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.rem.pak | 125,991 bytes | 0c3552e95fc0e495a767ca8f19ecc902adcc8e681110f93e90c116bc4b8cdfec
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.vis.pak | 936,887 bytes | 91dbec9ddbef55595b0d5db491c71a8b6437aa2e6dc1cba0bd1340e22a655e62
+- net.apex_designs.payback2.apk!/assets/Data/Maps/4.zones | 834 bytes | 389cd9ff36d4037863c4ee102da87256c20665c590156cfafd897555f4f4ad81
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.amct | 31,935 bytes | 0a88df3e3d45523655f3d2c1f0608db1ad7d65fd8a566207ec30f1ccde284062
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.cmap | 8,775 bytes | 79cbae1f7993857acd9d41536b18119360f1f7589043a68bb78ff3a320677d61
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.env.pak | 302,065 bytes | 978220345548fe52fe35696b25f1c890a9d18ffe715eda60979c4b16bb4234f8
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.ref.pak | 95,883 bytes | 59d3d0bc3c88364bc4e26090f2b93ed0cae79a9affe32124aeb5d1a7eadae293
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.rem.pak | 117,652 bytes | 55ac79733d88d382aaa88362bffc43810dff69fc076790f360acfc8cb503f429
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.vis.pak | 217,581 bytes | 961fdbcbaa3a0d8ddd0bb215758c440eebdeae07ab0d26c19de0e80e789987f4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/5.zones | 864 bytes | ee948dde76b34250dd84c3454e90ce1e3ce4b79eaf0267cf54e3eab579f8f0f8
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.amct | 42,881 bytes | b762422e59a986eb36e3870bb44af5eaf3ef00485dd30a8a1537f99941b9eb5f
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.cmap | 19,545 bytes | 1be573acaef25b9ec4057b369145cbfd8a44dc89f236c6be81cb5e1bf5acfd34
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.env.pak | 666,982 bytes | bb87ae00dd38c9c1c2fb343c9e9d9c236d9259b859e9194e14a1d20ffaeaa89d
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.ref.pak | 235,713 bytes | bffaf4519ead98c9b311fa5ca32a4ff88d86cb28b6177aa9e0d1c27ce5cae70b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.rem.pak | 186,235 bytes | e54d633cf8b70d5778cf958060626506040ad5e8acba3692eb7851992428d6a0
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.vis.pak | 1,025,210 bytes | 67317742c8d66bb9e97d6eeb0f2d6455b9bd2964daae02e0959153c2c74693b3
+- net.apex_designs.payback2.apk!/assets/Data/Maps/6.zones | 764 bytes | 51cb214de90d6aa9e270d51f53bbca698be1801fbfd50374d9184d28bd6f3177
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.amct | 43,120 bytes | 6103519765242ed158888b1e6b209189378e3f7623f6f972ff9e8d430f3e6a89
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.cmap | 21,707 bytes | c7bda480a88ab530f389cf6860583c469aad057c39c46a821d14b87de7e7ea69
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.env.pak | 790,635 bytes | 83f7a353288a725cc9b903ada2a8cfd50e015d5cbfabecab31ebd057ff2e08de
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.ref.pak | 193,209 bytes | 3043c374a269a7b58884c2c2d5dcf88685e56ecc8eeb747680cac63b8e4d8111
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.rem.pak | 368,631 bytes | 0dc58d0905e31d5023ddb0395bb9597ce4fb37adb08113db4b74b1f273d5f5bd
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.vis.pak | 443,037 bytes | 70f7f4d895a0a8d8c6e840a44c6778be94de4c4f8af51ce68279531a1b0d793f
+- net.apex_designs.payback2.apk!/assets/Data/Maps/7.zones | 674 bytes | f5671b927c9beef9e7105a66ba7ce9c371f348c7c4d71967bd3130fad5a6045f
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.amct | 39,296 bytes | 2077c6b7cc47748f9ca0146d41ca71ab06917710e69b04e43ed240209d1be7a8
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.cmap | 21,431 bytes | e8bbac814031b3ee33ed972839a4acdf05ff20be0884ca532d76e886d4e6f1ae
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.env.pak | 707,768 bytes | eac51f0580e4cc78ff80c94244da65461aff8818c478ad71064d22eede7eef6a
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.ref.pak | 172,413 bytes | d1647b9bc7de0ab053867e7a917bb093db499ab0d97cf4229af4ec85fc500c6e
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.rem.pak | 325,556 bytes | 86d731b1076a26fdffeb4412070bdc0f741b52fd1e1d9e70c0490109cf271cff
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.vis.pak | 281,127 bytes | 47cccb73a10c8f5dec6b3906602ff0fd9a601ae6556916e89fd85d1f6e20c04c
+- net.apex_designs.payback2.apk!/assets/Data/Maps/8.zones | 814 bytes | bb663e0746b8a80670e804c36ccb89c3bf6caa153ab2ebff8cee32d762012469
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.amct | 35,993 bytes | f1a70985450306dd72cd75b7fd34412c9dc86d5badb50aa354492b21f74b30a2
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.cmap | 18,766 bytes | dbeeea3d1be193be90fc905287f8f1f5cc37466f48f54d0e2bb8601e20159011
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.env.pak | 729,064 bytes | 7922fc28e65e3a893b8abcdb3545d02d0e641ba84c45cf2d6995ab79ceedfef4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.ref.pak | 252,184 bytes | 7e3f88ecfa17bf4c5bdbd92d83fa9de7061d16465d4c7454d5ad0015c96f8828
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.rem.pak | 109,855 bytes | c6ea59677626cbdf4f09aa1fd1406ed97a21768eaa17edb868dc5b67efb86e26
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.vis.pak | 927,014 bytes | 5165ec19d0bfe728c873032d4e39e408445395e59ea11b4a8e77dc4bbb9ce0ef
+- net.apex_designs.payback2.apk!/assets/Data/Maps/9.zones | 764 bytes | 7b9de223e80cd9d7a351fad7e49d747f2b6d1830dacfc494792ba6a9014322f4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Alpha_Diff_0.amct | 562,510 bytes | b0f207830391c4d352f274f4ded8750ddfe1cc354c7dfb18373bdfcc68c45305
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Alpha_Diff_0_hq.amct | 1,855,940 bytes | 90b4a894d51334c428ae0864febfb86a336e3136a5b9039385f566129a4acec7
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Alpha_SpecNorm_0.amct | 536,524 bytes | 618e493acb6156c47a1e11dd78eb8dd457e3ef75836948aebd225c9486e9d651
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Alpha_SpecNorm_0_hq.amct | 1,493,644 bytes | 9100c77b4db34568bc3362387457b86e8c10dc7c5fe2e5212b809b3899401fcb
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Info.dat | 1,492 bytes | 1739f47b44c71c635516794f7ae069f2bdcc94fa07c338a4173ba20868f74669
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_0.amct | 827,775 bytes | 036aaa68edbc7d167e4f2342d408035d62d43b4582479c46e35dadf9c5c8edcf
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_0_hq.amct | 2,274,695 bytes | a8586b63a58ee3e0321b5b740cb71c71d894b0aa59153f995fc3dbb7efcebc42
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_1.amct | 908,198 bytes | afb783b74e0a619dec1dd5156891e6847b212cb06eba985ca2990fa9393de4f4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_1_hq.amct | 2,431,302 bytes | 29af8cf6d1b9af996d3a7291cfce4d3484b2952fbcc5d257d228497f44f80e03
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_2.amct | 901,007 bytes | 30f38aa92401ccb61febc203dfea4399247f610e4e08a3ad77e16e291aac238b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_2_hq.amct | 2,411,368 bytes | cb2949e607ec29d2d2c3aa521b0738c99f734f63c39156358c032b71543676c4
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_3.amct | 873,881 bytes | 629f86f1607d87e129c5ec9343d4c5ae3412688e62441ce3dd53692e1e35adb2
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_3_hq.amct | 2,326,516 bytes | dbd97424b1a5897fcb63c1c1f27f368603c294b26d5db45ab864503240c92c72
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_4.amct | 794,951 bytes | 3a057f2b848fe07198b29c1f7ad3ef0eadbfe6b2447d55babfe5a37a75ec9ef6
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_Diff_5.amct | 112,121 bytes | b34b33b3f4792012d8e69bd6a5ce94ae9a598e46a6f66cfc280f26188a25f9f8
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_0.amct | 1,549,153 bytes | c416252e0dc5419a74b254c19f24964e0ffca126800d15acada85266bc61b1be
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_0_hq.amct | 4,391,539 bytes | a96557a6dfa19dc94b4c7c5e4f9ef57b6bf3f383ad559670ab3a3602624c442e
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_1.amct | 1,610,941 bytes | ab6daeb1eaae679b0bb4cefb0c95925d1b2e99a1ba350a4f96ac26c59fac25c3
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_1_hq.amct | 4,520,367 bytes | 6109635df63ab6094c092405f3a8a568e76ccc7bdb6eb95a8e2734b756094bed
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_2.amct | 1,468,684 bytes | 1df63070c4a094084a68847da242e1f7c9c81dfeae15716c63eafe4797714412
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_2_hq.amct | 4,158,400 bytes | 7bb0a6082d2440dbcee3ca3f1c0bf0f4b22f676a0945b2532c3b510d496c9b4b
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_3.amct | 1,352,039 bytes | cddefe17f380ae46c4c1f55e679b4ca31fbd0ec454080d24fc570de4f79fbb1a
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_3_hq.amct | 3,764,936 bytes | f4e15a6a828a7e27d8f3c9e571c6f78caa3a69b4b637accd42855df588293dc9
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_4.amct | 1,436,369 bytes | df92913d429a7bb0e079c0a48f6c03ee8b73f30887ae995e8fadd773fed21467
+- net.apex_designs.payback2.apk!/assets/Data/Maps/MapTextures/Opaque_SpecNorm_5.amct | 186,317 bytes | f8cd8461f97d175df964e6e421528db2b9fe5caf750c22520b766a7030ea2cc0
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/AlphaObj_Fragment.glsl | 278 bytes | 49dcf958fdb5e282a201632c7459efc76db624a55088beee6643380871f54134
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/AlphaObj_Vertex.glsl | 2,318 bytes | c4b134784587ebeb566b1a93e7114fa90a0325b0b4e3f5c9a31812781954cf64
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicBurntObj_Fragment.glsl | 5,575 bytes | 7c62eac42a733afda41c47f1c7e46ac3929ae7c9d0a685a3ba46962c8fa0c4e5
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicBurntObj_Vertex.glsl | 2,410 bytes | fae64bfd7aef987a689267ca04ea0b46590c80e514795674e0fe4bcde4b27b10
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvAlphaTestDistant_Fragment.glsl | 787 bytes | c44c96910cb3606e06cab69ca7a85c3cb934b23d213f1ebea708f211a068a509
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvAlphaTestDistant_Vertex.glsl | 1,909 bytes | 637e8a97b8d21b8f7b697e1ebef893a7fb5eac3950cfb3b69deb929b05de5a97
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvAlphaTest_Fragment.glsl | 1,257 bytes | 079db622354c401a73380ad696cb62246468c91364c1d395e26f53475a880c22
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvAlphaTest_Vertex.glsl | 2,579 bytes | bd5fbb32bdd86a65bca80aa60e5196b167131b9e70cee7fae40c78f0cfcb2db6
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvDistant_Fragment.glsl | 716 bytes | 08bfb095f27e4d5df910ae616f551c35e35cd19496d6bec4a2398e96f044493e
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnvDistant_Vertex.glsl | 1,977 bytes | 28f6e68751f47e2b6c30189dbf47b8741050e6d591036c7c956d741adbcc11e6
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnv_Fragment.glsl | 996 bytes | 5e01b429556c52349e74130b70067062046a0eac94fe2f5885b964d4c7a3f4da
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicEnv_Vertex.glsl | 2,637 bytes | 5df15aec52e88d1e1fdaa80c35ad413c108fecb5dd8fda4995d67dc122332f04
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicNewObj_Fragment.glsl | 2,127 bytes | d13018f6e26d11d17434ccad33c34e5c3f7470a45f6e25ba91343d3793b5dca3
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicNewObj_Vertex.glsl | 2,426 bytes | 102f149931797c73af31b3a401e98ab50c5368da816d9bf677852b0ef83b400f
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicNewTranslucentObj_Fragment.glsl | 90 bytes | 070718f6148120480c9e4845450e2eb3081d6197610587aece220762a85dea25
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicNewTranslucentObj_Vertex.glsl | 977 bytes | 0e13afbb1f37f57f7bb405ea3bf435e115b674f3d93f665fc6a02be9ae41b89a
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedBurntObj_Fragment.glsl | 4,441 bytes | cea73c719313d48e9906a41af0c0759ed815d510a1ff23b6c63537f2e2a60bf5
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedBurntObj_Vertex.glsl | 4,611 bytes | 308c4114781d30d7d6d980978ff89bc361b676413d7637700daba8c36b4ff833
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedObj_Fragment.glsl | 907 bytes | 05314ff895dece3bf27b6d56e09ee672eca29d67ccd0f0011f688d032ca3ae79
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedObj_Vertex.glsl | 12,183 bytes | 96e7f9574920dd7356c962936c49f0202355426ec708317063000df52c842f49
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedRecolourHairObj_Fragment.glsl | 3,482 bytes | 389503a025205ed38447cd81838daed6895e61d4705d737ac8e67f5d1551d33a
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedRecolourHairObj_Vertex.glsl | 5,391 bytes | b7061f71314d76d7f64665e2a8c6e64d08091a41e12401e2d15fb5febcd099e5
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedRecolourObj_Fragment.glsl | 747 bytes | 1d656d6d2864ac92b4cebdc8b216a3c547199acc4df5a0a26dff9854a77e0208
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicSkinnedRecolourObj_Vertex.glsl | 8,635 bytes | f5c2a136b82fd7ac5e327137789ff02eb8d4ac5d190a227fe66a15d75d11884f
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicWater_Fragment.glsl | 4,342 bytes | 7d1548b4a809b407c0f1bdbd5eef7bec31745e7c5197af15cce9b02923516504
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BasicWater_Vertex.glsl | 2,762 bytes | 1a17e8aa71ccd383536f4370e51850efb3853451dd07cfb37147ddb78a705dff
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Billboard_Fragment.glsl | 510 bytes | 0bf7a0cb96c063fc2e55d581550d9a51cc01ede40a9821e5b9ceb572d3468104
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Billboard_Vertex.glsl | 605 bytes | 6c2b8601c64b957fdca6afabc4d84c38b68a2a09c777832318f7be640dd8924c
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BurntObj_Fragment.glsl | 5,113 bytes | 670d8338b592fc82375bddb4dc4631b8916869c612361a68e422fc117881436d
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/BurntObj_Vertex.glsl | 2,059 bytes | cb905d93cb55980825ec21a1ec025c622805990318282c1c1219524d48897c9e
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FoliageObj_Fragment.glsl | 496 bytes | 1e9a017ed8d780ae8d703491f06d94b22f6c8df0563081f2bab796e880997d5b
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FoliageObj_Vertex.glsl | 1,812 bytes | b9b654c1720a15c46bd3b997fe9d9fa815e992f43add5158937257adfb2dfa8d
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvAlphaTest_Fragment.glsl | 10,991 bytes | e2cff8b68a98c1d364c13b40303e3eca98d94125f8c81f47c0f5ea8322b9715f
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvAlphaTest_Vertex.glsl | 2,109 bytes | 3d42ff48259a83bf785e357e90a9058751a4f85a4d14b6d514dcd53b0ba8a0c0
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvDistantAlphaTest_Fragment.glsl | 5,366 bytes | 714c3f1537ea691ec345f39a3d28aea558453d4c3ace53436c73f227bf718720
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvDistantAlphaTest_Vertex.glsl | 1,866 bytes | eba5da76e5822f00f86d6a44fb76216877e6a6b0f05606b7cbba72d47af491b1
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvDistant_Fragment.glsl | 6,228 bytes | 1baf2c44330bee4b73f03c5708648d9b5f5bd8c1e397df88af2abe208f0d118e
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnvDistant_Vertex.glsl | 1,870 bytes | c77e5bd1678ee272d853a9c5f76dcf034343002c42120e0048c0d170d80a72cc
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnv_Fragment.glsl | 6,670 bytes | b42d18ac33fcdb418b285053b9248ae0f5bc0070479bd560b0a1262a9fbf2fc3
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/FullEnv_Vertex.glsl | 2,040 bytes | 046673b63320fe8fc17b7d7bf9b9e2af2b00bbb2b61f339da49f2e2746fb7c98
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/GlobeObj_Fragment.glsl | 1,107 bytes | f8c77bc215d81def655c2b43b13dc6cae2d2705a693a28d77b107cb6f8f7ef4d
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/GlobeObj_Vertex.glsl | 1,392 bytes | a280f1adae963892d2a038b8c757958859cde5501f31f537c302f91ad7b73615
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Glyph_Fragment.glsl | 182 bytes | 3ff368d72ad176e789737e6c01fff656bda5ef8cf830fae2013e78cc6cd023b4
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Glyph_Vertex.glsl | 326 bytes | 23bb1b3c1aac7c313de109e50e7bd39e9a20dc100c20f8e50733ed5415193b2d
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/GoldenGlobeObj_Fragment.glsl | 1,056 bytes | 6d31be5fc618624c8871c6cb4bb6cd02664f890ee2536d9231494de299428004
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/GoldenGlobeObj_Vertex.glsl | 1,157 bytes | f8610e8d137c2b5cd2206fdc169cea247d3ca770b15e696d6c8c5286e7d6a4c7
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/NewObj_Fragment.glsl | 6,385 bytes | 1782f1889b6eb5072c62235ba408fcf694bab97ebe81acc72c343b9243f18b89
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/NewObj_Vertex.glsl | 1,758 bytes | d93da0a4e5a3ec04d199b95d8df13c4d5cefa52b0aad2e2b8e72db31cc3adf2f
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/NewTranslucentObj_Fragment.glsl | 1,109 bytes | 3ab0c6d1238ba57a0e3b0291d7f96e824b6c404c57284490fe5afa5c55f93e8a
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/NewTranslucentObj_Vertex.glsl | 2,208 bytes | 8ab8b4c771e56fffec6fc0c3a64a59d89c8acf510d4315571a219122e6c42e92
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleAdd_Fragment.glsl | 192 bytes | e44eae087b55bbfa8fdd4f7d82895266699d8f74b5bdbd2cd225f040f5c43420
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleAdd_Vertex.glsl | 563 bytes | 4c66723cae984dffbbd0a8f536c5dc55af6540bc494e869337682fb6b8b9f368
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleAlpha_Fragment.glsl | 184 bytes | 735f8b4e4b5a3aa27357c576f42265512ac92e69ed204840028b5d799f1aa9fb
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleAlpha_Vertex.glsl | 597 bytes | a5094908a3389fe730a87a3d7469877f86144228ff31db96eeedba59d2643308
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleDistort_Fragment.glsl | 617 bytes | 7dcf9b8a89a4c630a8b5aa9ca3a26620b4ea964b44889c33d2a96a5c676b52ba
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/ParticleDistort_Vertex.glsl | 456 bytes | 11b09e008f807a9f79dfa9e826f188dfaa5c4e0a29e6e18fff834f27100e45a3
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/PostProcessMenu_Fragment.glsl | 1,406 bytes | 07e4d563862dcf18cccdae723d42eb0e02ee6ee9e7c82f25d44f19c1247a2b71
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/PostProcessMenu_Vertex.glsl | 756 bytes | 041b8122e0329c3ca1e935638cc0cb3558af0e03d52010680a297b3604b9c048
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/PostProcess_Fragment.glsl | 836 bytes | e96d9a0fd86c7fadd5b52400f3791a6ad5707d445b2087671b5d1fb28d424cfb
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/PostProcess_Vertex.glsl | 582 bytes | d7acbbf20e834b8048fd63ef01f834e924a88a49cb450597dbdcfd1ed1334f70
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedBurntObj_Fragment.glsl | 5,092 bytes | cde45c3e145faf1a2be5ecab8e8f761b829fc9cd9c5c01742a06c59b535c9e35
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedBurntObj_Vertex.glsl | 3,563 bytes | 5e0c54ea4da7501f907017a54bb85d7a7df807ecf8bcf19c92d11bc8c80821fa
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedEyeObj_Fragment.glsl | 8,509 bytes | c2ddf17653c365754855409970d37c40093bdb4a71a752c88ea2be3f812a3ccf
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedEyeObj_Vertex.glsl | 7,173 bytes | a89dce02b3edb651408157cdd67d4591e98dd8c241f1cf5421d22871075991b9
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedObj_Fragment.glsl | 11,291 bytes | 4ab0ae566efdf1f60b7d8e5efe178943b228bbb3c8da2fb2cc3fbba069baefb3
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedObj_Vertex.glsl | 8,377 bytes | 11007a10996ba95be3452442b79030b0dbdd608b6ab2ba9b63bbca14d1f790d2
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedRecolourHairObj_Fragment.glsl | 4,303 bytes | 68537dad03ad4928e8a344b48e6ac05bc9d46ccc6f2b1d8660509c72b5998ae9
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedRecolourHairObj_Vertex.glsl | 4,569 bytes | bfdf76f53230356b3d746dde2fdd2cea91cabf97ef8d0f4f552bd45bbe638bf1
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedRecolourObj_Fragment.glsl | 9,891 bytes | d407df2aa50c6423f9a7db30a318e453431ff865f444666a83ea4d9f00ae0c16
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/SkinnedRecolourObj_Vertex.glsl | 5,512 bytes | bd6cdf7dad74c0bef593546521542623c82d351a89869b84b0f49e04757cf4c3
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Skydome_Fragment.glsl | 201 bytes | 2979653d24639f5a4c99b60cbfedbbd786226cb3780a6f53c6f919bd66ca0fad
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Skydome_Vertex.glsl | 315 bytes | 6a84666a7414c9d1517494818725d77c783aa5cac3d204ed700a7d192e80dfc7
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/WaterDistant_Fragment.glsl | 4,502 bytes | 0454c2b60edd0abd6b318817447d2710257ce7467e91e74ba2c8be31fdd19c48
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/WaterDistant_Vertex.glsl | 2,764 bytes | 792b8e583177895e74d6885fd8b4a2f9995ea05562111c6116c140858d013ee8
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Water_Fragment.glsl | 5,142 bytes | 2bbba1c62b5e291b9b08e6ef90112c871cf234b8d2fcd7afc0bedbdaed5841d5
+- net.apex_designs.payback2.apk!/assets/Data/Shaders/Water_Vertex.glsl | 2,649 bytes | 9d70b9f594d19dd485547da0738c52775a5826c9bc3e466ad13b3ecb755b757e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-0.wav.ama | 8,376 bytes | 2aeb56ca9400025c6e9f7ade943c44e4c656c1e8af490cdcfaa2e18cb6631712
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-1.wav.ama | 888 bytes | 439cd1ad008bafa41f544bee191b88866ec8c476745bac88ffe91a4376d61c2e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-10.wav.ama | 4,492 bytes | b954b4480bed4d8d5c1a9f2691f4773dbc6df022184a1e5b9d253e4754938fdc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-100.wav.ama | 2,928 bytes | 961abffe42d64ceaf8d099cee84548bc022aa6c569084fe8229587249ab8f3cd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-101.wav.ama | 4,620 bytes | 0f18df139544099112fac275b9fbddef4295eb51933c8f484e02512eb40b241b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-102.wav.ama | 5,348 bytes | fc945fe47fff4d26a05c13cebfb05500dc6a68fbed0390b90ee432b09ea4dd36
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-103.wav.ama | 6,048 bytes | fe8f55b35218ed8581d90b415765605111f73aeba799190434eb5566ce49445d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-104.wav.ama | 4,036 bytes | 1dfb65f95d120bd90584bff3ee14b370f1d7145bdd080e9ebaacb98b3163bb08
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-105.wav.ama | 6,016 bytes | c4fbd1e888fdef60d483b658884bf35cd83fbe89221c28cbfb4c19ea51af01f2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-107.wav.ama | 3,068 bytes | 770b5c13dbd66079f73467aeb28f247ffd3280c8367e46569b1f71d76c139e28
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-108.wav.ama | 3,440 bytes | 035e6ac302706e58466ae0f2d54882226cf6f03a045f4941d54a28027d8d0379
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-109.wav.ama | 4,648 bytes | af56a59e87400d7b0d85661640067c436c001761b8c4089e0ccd4ea36e51f95e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-11.wav.ama | 6,772 bytes | 4f238b7eb2a475d50835838eb4264980d115a8145098d74c32638c506e705ce7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-110.wav.ama | 3,244 bytes | 8b7242eb16b6eac190793cf2d8800b4d29b721b4745444d498b831c1affff5bb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-111.wav.ama | 4,648 bytes | d7d376bc7530af87cf3faf0059ea7f42480074b7802f74c4712058fd7e20b0f6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-112.wav.ama | 4,272 bytes | 460ee5b73f551f6460b5764f90f9cd904d3326166b5cdc3ae21efe81fc97c408
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-113.wav.ama | 8,916 bytes | a9e5c1b242456e0010686a49bb90d84f431751fea8cfb3ca5d834982c481ba41
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-114.wav.ama | 7,808 bytes | c4810b47097aa713a3e3435c5cbe66d30a059ad1a9fe8905f83c6180d4c78a5c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-115.wav.ama | 3,132 bytes | c8194b564eaf0f33048bba8c0dd20862be652fc53c5d4a951c9857da6777026f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-116.wav.ama | 3,888 bytes | 636f9fd19794dcb39725da1e8a04aef6317ae769367fddd5c31a632f1a3e858e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-117.wav.ama | 4,648 bytes | a5fadb1f515f286aae7943a9a6df7a92b9f373d9f76390a322f86d2771dd4eec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-118.wav.ama | 3,392 bytes | ea8c932bd35c5d98d25381aa2772965492fab521bcd20b05ca1a70f20cd5cfd7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-119.wav.ama | 9,600 bytes | d6d2317e03066cbc6b45d3c6623f0459e8fe128eddfd47985b50a73a562ee6eb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-12.wav.ama | 1,252 bytes | 4b21b5d000a57eccac3187c203e750705d82e02d8df211a834dcd5dcc5d7e57b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-120.wav.ama | 2,464 bytes | cf7338ae28ceeea7134783780e0afff3bfa3e61cc6ab0a52043eccc2a4d1d6ff
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-121.wav.ama | 2,804 bytes | 38caf064de7c2eda03e9858828f3637b69a3c3d1b504497fabe1215ba33e7736
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-122.wav.ama | 7,328 bytes | 742b953d6a75a4f20315e68776bfae8f0ff6e38880acd15910e94f692726f511
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-123.wav.ama | 5,480 bytes | 6125afa740f64bb128d61c6a7af05512ec7700d3745569df60f10ccc42fdccc5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-13.wav.ama | 3,648 bytes | 08fc8542dfe1d7252ad3694e27a1f174b4f823731fa2201722c86b979e61cc8c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-14.wav.ama | 1,812 bytes | 59e111b19b776e058edcff471606e50b115effd7167483458c3cbaf90b3caf55
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-15.wav.ama | 8,148 bytes | 316ecfff13752cbb11f2e30cf633255ee8b5d25df0993fc1add62aa730822c6e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-16.wav.ama | 5,904 bytes | a38f3adc91ca64b7bc3e305dd5107b73db0b19464a20a5b9d7a2b7fc1c9a93dc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-17.wav.ama | 2,420 bytes | c1acd56a07d181723bf8008c2b19bdbfd428ad39c7dae5cdc363e3c51727a55a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-18.wav.ama | 2,884 bytes | 4a9ce37db5fe284beff043f5d942c89d0a8a6b2ae9f830f10044055d3680f388
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-19.wav.ama | 1,828 bytes | 3ac35b068df45011a46b07ccbf203e5c9aef7fe755812926c7881b4fb8090f37
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2.wav.ama | 3,236 bytes | 1af2b7c4bcfcc5480cd0a2796e8ab65b56a4b83e02fdd83bb671ae9866b71db7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-20.wav.ama | 4,648 bytes | cf91aa243f1e681652f2d725503cbab01a36cbddf2b392ffecc734bffc2bc228
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-21.wav.ama | 10,464 bytes | d336aa26c67b8a5ca8f6a9df64d1dee598d7c14626ee221c467fad83dc19dd16
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2150.wav.ama | 4,232 bytes | 1d23cbf6e9e291fead142d2ba9b856340391a7a51b36ad70f27bb935f5a47126
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2151.wav.ama | 4,560 bytes | 9b53e152cbef5f53c014f7c0b8d07849476ab345d463fb653d1506907a18565e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2152.wav.ama | 3,312 bytes | a631501f63c63a045fbf9f644bc9b5a7c45b756887b0c411912be236944f1a65
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2153.wav.ama | 2,804 bytes | e0bc6670aae28d8e6e005057ce912270592703cce33a3411b58916fa8df957f7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2154.wav.ama | 3,792 bytes | 53748ee44b553d5eca0d6014bf5345b8cabeb72527df3f48c9af404a12a4f884
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2155.wav.ama | 3,504 bytes | a903c1acdb63b2640c22293ec45e812f8d2ff229e529979dce8aba4e1fd646c8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2156.wav.ama | 2,532 bytes | cd416ef60eb621474beab233742fc34b4397eac5ab0ad8a6b5b15ceb25bcf75d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2157.wav.ama | 3,564 bytes | 221becc00e5436d055ac3148b0c76c725baca07e5d9ff6f543468492d7265cb5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-2158.wav.ama | 3,632 bytes | 7eca1a8526de7216298886faa7f79d9acb746923584566bd778ee47c46ffe58c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-22.wav.ama | 4,792 bytes | f1fc4209e83dee90433055ccc05a685a1ae635f24cdcb8222f9e27237c5b4fe6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-23.wav.ama | 3,556 bytes | 1f45991572846fef01e7c5881d1df801a792bb4bb1838669c8455a51cd6acb13
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-24.wav.ama | 7,216 bytes | b093fcc8ed65487244bfac98bc3ac3af0ba86812e5b52a62490a54a6e66c21e4
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-25.wav.ama | 6,952 bytes | 0dd27bf617654fd10aeebff7d8705842cf24ff1bae69d1aae94540e74cc401aa
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-26.wav.ama | 2,972 bytes | b2af1b92ed141dd25786bf02dd77633437c69f9a7830137c5b9f1a21ae13838a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-27.wav.ama | 5,684 bytes | 5fd940e2ba1e2ef3cae063f79fde40b3777d294de17925fbbffbd055e08921aa
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-28.wav.ama | 8,064 bytes | 8dd61cb7a4e5d07eee4d94b690db634f1e7bb278e48e91ef02929d8a061122e2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-29.wav.ama | 1,456 bytes | bac7346de396416cf035de374c4666e32f1b78eeb5069a3d09d69c4e776d2044
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-3.wav.ama | 7,004 bytes | 18549d1e568b310fd9f3d45591aee53d1bab285c720072d268f163fb471c00f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-30.wav.ama | 1,196 bytes | 09f815f084c84d8460646ba74772aa3b1e7768215136f33c31fe1c065b6c9730
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-31.wav.ama | 4,776 bytes | 3afab12ac9d95c9a7761770e262257c8650f16d107a78d3e4c58c7221e169e02
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-32.wav.ama | 3,892 bytes | c8d8d1b61e8f5748454c9bbe4b6622d53149befe91456c6423a4ba3e4b877ee6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-33.wav.ama | 5,700 bytes | 6642748fe20ea28947e86904bf745b716e99319b891bc5ddd2dc6090a14868e5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-34.wav.ama | 5,404 bytes | 6889e8bdbe7b0847d84182cd80cf8a49571e628b59d79a1a5cc1ea59f76f678a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-35.wav.ama | 3,372 bytes | c2667a2a4fb67f9246682e5da22c514ba0b2be3c79d355954ec08ad8e4676fd1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-36.wav.ama | 5,604 bytes | c26882d7fd3f3a593ad422a7ebc0e81e9eff782b79f015e361f0cbc00e2f30ff
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-37.wav.ama | 7,584 bytes | 93fb5c9388bfe5b13a622a0dbc4724cc3f200131b2102d84bfaa5b5722084a44
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-38.wav.ama | 3,684 bytes | 8d60c7370b62111b7f780bc03e1019a0058416b9853ed0307f36e6205fde993b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-39.wav.ama | 15,684 bytes | 8b5cbcdfd4fd2a22e50f95a698f74ec9f77366fb524336f0565978f2513e3668
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-4.wav.ama | 3,708 bytes | da14ac896f5bfad8d4b24fd24bb65375162ebe318d003d1f14e686c843809c58
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-40.wav.ama | 4,172 bytes | 68e5c99b256d8ac04bc7ccfc2fc11571047712de70e5d136da8917d50643a1f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-41.wav.ama | 4,404 bytes | 7905cf476a145d3f40b95d414b5d9d3decf0932284477b3ccd74e0e24c265466
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-42.wav.ama | 3,424 bytes | b2edb87d0a100364392699d3150e46b69ef3f1b8fecc74cbce5f51412aee9f23
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-43.wav.ama | 5,596 bytes | d629b4b348705bcbfadd48a6c6bd29540e45cb2c8f2edb2a7ec4f8f085d4ec6d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-44.wav.ama | 9,876 bytes | b9d5b99d37844cb47535a399b979e516f9d028f17470225a7e1a83c8d68c1a10
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-45.wav.ama | 3,592 bytes | 89d1af7b832fb256e71dc507a6f6a30f2325105463709897e76ec651bfa9a65c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-46.wav.ama | 3,728 bytes | 115329f6c4f330b88d85793867e5d3413fb8ae9d7e4951f19e7277ac8fb824ee
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-47.wav.ama | 3,972 bytes | 06bed8c43e9442eb72a77fefa923d02254dea914ef6343c1e0d6993943065ade
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-48.wav.ama | 10,076 bytes | 04648d134e83abee87e993ba4bded6dafc22b2507200e7512d32684a70750ffe
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-49.wav.ama | 2,468 bytes | 7c425913d16770c7733a5f324cfd27678c0cbe03761b7a09dfc6fc654ce4ce49
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-5.wav.ama | 2,788 bytes | 5ed6c899ee66e8ac3acda2846b76e917b113f7093aea4d355ef2640d5198a5cd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-50.wav.ama | 3,200 bytes | 7aed930519bb5b2d350cc36fe37ba0411664450833dfd64f5e226791d6b3a967
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-51.wav.ama | 6,232 bytes | f1303fb79798516ce5b42beda849d4b67d7cf6012d91b4a81abc946f6b0d36de
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-52.wav.ama | 11,908 bytes | cb63eace3ef2e761ee597f9aeda73c8d62d4706e1496c2850f1c230baa0fdc50
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-53.wav.ama | 6,828 bytes | fc606286d691b82a9a5bd4cc5553c86c2a6fdb348e6fdff1ee93b874733e2c69
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-54.wav.ama | 2,956 bytes | 57f652ca4fec1c7a0a12c7af77275375c0bee2295ebb87d9c7d7d059f6b6991c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-55.wav.ama | 2,792 bytes | 1a1023280f875665fcb18028cb76dcf0a9c43158427ce73b638d8e60dbff6abb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-56.wav.ama | 3,456 bytes | df53356e329905be91dfa7b34b96aa1b548b6f0c5d0543ecab6a43ea26c99396
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-57.wav.ama | 8,192 bytes | 962d3d145b86749fe21e4590113e4af1486076dbd572d9d41a17aa3cf26af9f9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-58.wav.ama | 17,192 bytes | c0d021793bc584fbd69d73bbf6674b9e7ba8fa676238e7445c603333a201657e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-59.wav.ama | 3,628 bytes | 5d9dc737afd2d6fc2354f79ac08c5fb60405969bdf606214df9b4c653e9d60d6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-6.wav.ama | 2,956 bytes | ae03cb90e57238a09beec239cadb18e921d6bec66761c13bc1b8dca3d94537a0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-60.wav.ama | 2,492 bytes | 268ae70616dc40b3709b86ce768ff9d6b2d62898190a36be520439e67f8210f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-61.wav.ama | 6,864 bytes | 73b0b3cc9827ae1e573c0475da2439e9975ed6bc9701f16629a94dbf100d7320
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-62.wav.ama | 2,408 bytes | 8468f02eea8bf5c270cc411e28a21c545df128fad7eaf44bd074aa2146b5809f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-63.wav.ama | 1,504 bytes | 24d259a6debc426c847409e9f147bab395592594fc5429027b0575fdc4a73859
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-64.wav.ama | 5,948 bytes | 7542e4d39c40aaa0b7669331ddc7890ae3e7615ca652e750071dc8fca8a48d2e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-65.wav.ama | 3,424 bytes | b1ffc5115eccc83aa331dc5356eb696a858e04f78e3c8047bcd8de12a06c0ccb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-66.wav.ama | 4,192 bytes | bf4f0a8c5dfa03d6815a6c56e3c858b401680a93c6be32c1a6142fcf9fe899dd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-67.wav.ama | 4,604 bytes | 6b2b9ef1bd6995cd1471c62d1c334282828ab60ff56ffd314ea4a7aed8d0852f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-68.wav.ama | 5,592 bytes | e62a7fc5f0511ca61655af0376715b49cb813ef63b387cc01f1e31b477f4d565
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-69.wav.ama | 9,408 bytes | c040dcf6b0d06d7439e78b95b62cc6b80ed0379ddd483ca003f379f1b37e943c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-70.wav.ama | 4,844 bytes | cdb5a4607420019a707a682894b6ad6880d93a9c41eed18e3486ed750ed91ad7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-71.wav.ama | 8,244 bytes | 84a6aa947888e1b6a88835ba5d6865b684e4747165c08ebd3e3a9dff165063c2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-8.wav.ama | 2,604 bytes | 06585e02c2c2e041caade214ceef9e701fb75da3c27d7b4b0ab74323cb04a577
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-86.wav.ama | 7,688 bytes | 5c35f88775ccd151a09bfe1508cd0ed449fccc96a390a1a1b8dd4dbc10edc5de
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-87.wav.ama | 5,296 bytes | f91b1678fbd945a0d7ce0f00ed803d5b45be26e3409245b763ae0fbd3cda7be1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-88.wav.ama | 18,932 bytes | a88f472fb00635c0b3fa53e182bcefdc11eda9711b6aedd5e19caeef9d537e5b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-89.wav.ama | 9,448 bytes | d53f2e88789bf0148008765b49b97243ac66287f469b9cf1826ea94460ae4db7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-9.wav.ama | 3,436 bytes | 7dc0e7cf27efaedb1f0115f34c19f671bbc5df7c30e3ce992a3431c995bc7406
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-90.wav.ama | 10,056 bytes | 31ef653fb29a18aecc43f6d9a880ff43798626d6a202c855832a529838fd845a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-91.wav.ama | 7,092 bytes | 9d306f68aa2b9e42fda08c39d94e8dbf8a5e6d5fab1dea0b8c0c021e90ec4ded
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-92.wav.ama | 4,636 bytes | 15d0253cfcf312b17b581fb44792dce725d06fe2f5b07efc92630f8cc767c0bf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-93.wav.ama | 2,496 bytes | 5a0ae4dc0439cd55272247b36cb7118bdee72ee1529fec3da79e1189dfa7f241
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-94.wav.ama | 4,700 bytes | 1e6ac1f3317291d657cfed85b212c82716a9d0c076b4210a4c6950aa2cd059cb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-95.wav.ama | 2,212 bytes | cddf993aef9ab814ddbaff39968461880c2b9e2f4bcd615daffa9562bb33b568
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-96.wav.ama | 3,132 bytes | 212557fc434e9211c293cf2374b4967dd728875a071464bb6c4b90bf36d1a8a8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-97.wav.ama | 1,280 bytes | 9588e5843fc646facec2ad31f0f2bb48c419d83a6d6a5ad8f17fedb2768f3837
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-98.wav.ama | 5,828 bytes | 423790e7566b24c75f6f824d3dd8623823f402341b249cad8af3e769e01bd424
+- net.apex_designs.payback2.apk!/assets/Data/Speech/00-99.wav.ama | 4,872 bytes | 989aece2d535dcc4a2981be926897493c49fbf381d896078dc931d55f533cd04
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-0.wav.ama | 2,952 bytes | f96f1b92c2c20300bc67157d523bbed8647647de10e7ab6bb59b5c8dfd177b71
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-1.wav.ama | 2,388 bytes | efdfc1aba31c4587fce4f20bff5dc4a91af6b041c0b5b48180a70134db0c1d90
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-10.wav.ama | 3,108 bytes | 47d37ad0c20d77815798a5bc4db6bbf7884b522f2727cae44eace943665a9359
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-12.wav.ama | 6,216 bytes | 39b04e12beb7c2e850586c68409c78f2d183a655bfa43fd2febf43a05b547ef7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-13.wav.ama | 5,776 bytes | 49ee23cbbdc97a82ad1edcd58479fb1b806ebaecbb62f1f36032bd43f04ab765
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-15.wav.ama | 4,636 bytes | 8f9e44fde3083a46c240150ba22428b1f6234dd27d11ddca6440d8dc8986b4cb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-16.wav.ama | 2,928 bytes | 9b2900fe705655d489d94856d52406f414ff9006fac55c1943a878f22f356c38
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-17.wav.ama | 3,048 bytes | 1b91576394e6e424410da50696652b9ae4c5a0e3842d9d85b9f3e428fd013dae
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-18.wav.ama | 2,816 bytes | ec37e7231928160b95625e91c0d5ae5c04355007f8d29e90c0584fcd7609e09e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-19.wav.ama | 5,244 bytes | 792e6c6c0e89445eae3745c7ce508634665f990384459b550146259c19afa9e3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-20.wav.ama | 2,124 bytes | 4cb0117c483508d2d7629ed9012c1e24bce022abdd4c89f5755e4331b1c20a75
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-21.wav.ama | 6,224 bytes | 7ee7f3a56bc56f98e9ada8fc06b6de9103329ad502c3929579ee12aa3bda062f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2150.wav.ama | 4,232 bytes | 1d23cbf6e9e291fead142d2ba9b856340391a7a51b36ad70f27bb935f5a47126
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2151.wav.ama | 4,560 bytes | 9b53e152cbef5f53c014f7c0b8d07849476ab345d463fb653d1506907a18565e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2152.wav.ama | 3,312 bytes | a631501f63c63a045fbf9f644bc9b5a7c45b756887b0c411912be236944f1a65
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2153.wav.ama | 2,804 bytes | e0bc6670aae28d8e6e005057ce912270592703cce33a3411b58916fa8df957f7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2154.wav.ama | 3,792 bytes | 53748ee44b553d5eca0d6014bf5345b8cabeb72527df3f48c9af404a12a4f884
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2155.wav.ama | 3,504 bytes | a903c1acdb63b2640c22293ec45e812f8d2ff229e529979dce8aba4e1fd646c8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2156.wav.ama | 2,532 bytes | cd416ef60eb621474beab233742fc34b4397eac5ab0ad8a6b5b15ceb25bcf75d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2157.wav.ama | 3,564 bytes | 221becc00e5436d055ac3148b0c76c725baca07e5d9ff6f543468492d7265cb5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-2158.wav.ama | 3,632 bytes | 7eca1a8526de7216298886faa7f79d9acb746923584566bd778ee47c46ffe58c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-22.wav.ama | 2,728 bytes | 780ab5d50dee0877e37f592e0fe388d9620f608f6d37a8b0a1fdc3d3fd42ba2d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-23.wav.ama | 2,664 bytes | 1f3dbac52bf3eceb74bc685be370d6c906b846e560623de9616357793185be09
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-24.wav.ama | 2,436 bytes | b614f3f70234521b86cf5c67bce7481c6d489ca10f506875bd89881bd3536825
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-25.wav.ama | 7,928 bytes | e4fdff85170d642d7e1b448913e46f78419701a7cdde4bf143a5c941c82ca5d0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-26.wav.ama | 6,240 bytes | c7747d27b5f7acc75af7ba22102999ac32a242d4ed3a12d3b6517de8f15f6b8e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-27.wav.ama | 2,460 bytes | 6b75ad25a8700147b6eabb2412e6c283a399358f0b61e8fdf5e9a7e060b19da9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-28.wav.ama | 2,248 bytes | be9d7e7cc960bb47139d94c372e9585dab0c6dcbae982e86000791e54ea69956
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-29.wav.ama | 2,424 bytes | a8de93a590d3c378b31597cecc6decd424c68c04840b7182d970e1e043e39d99
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-3.wav.ama | 6,532 bytes | 06bf506330944789898c1213a357b179b68cb4eb95bef93884db1c05a0d2ea69
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-30.wav.ama | 2,940 bytes | 72cdd1b17473b3ec7e143f2649f3a08de59845588723d87cd27e5aed0eda9510
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-31.wav.ama | 4,896 bytes | 6d707b9667dd20e9db390fcd8a4b284ebb42d44e1604730e8507fb654faa2cee
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-32f.wav.ama | 2,672 bytes | fffed4346ff9a0c67bac17bc6d18e4cbab6a3930cc89b4da4945e33adc6925d9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-32m.wav.ama | 3,024 bytes | 19a707ed76fedc6f6a1e6a54adcb3de2746570cb1678f2373596bd30fc022d15
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-33.wav.ama | 3,000 bytes | d052ed1f7156949e45519464e841c226d0224acb07457c1b74c96fe49289c806
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-34.wav.ama | 1,536 bytes | 25814cadf15132762cd5b5349b71a2ebd525aed80bef96ff013baef8b2157e2d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-35.wav.ama | 4,304 bytes | db3af689a356c0554232485a1e174fbe0715f1b8df0f1008ccb0cbe9f5d5c887
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-36.wav.ama | 5,516 bytes | 3fa1b1e3df9dae370cc85dbe5b8e65c7304aa1e73a8bd03be22af964e98fe72d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-37.wav.ama | 2,600 bytes | d039a6144d8b2e981b40e272546d98712af849734ac9ec959371557ee0d8f541
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-38.wav.ama | 2,200 bytes | 24ade1989190401b9c88280b34af004b897de1955f5a1f6f44225da81f7b484e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-39.wav.ama | 5,256 bytes | efcf989ca6c9af38798d821c88de2d35bff8e9defe4d45a11470848dfa958b5f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-4.wav.ama | 4,188 bytes | 8b092b64dd097700989a4e5a50f1025280987552775a3b45670fe28e226426de
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-40.wav.ama | 2,020 bytes | 0906ed3e3193b07e517180ce083bcb3cdcdc9d006cbc08d737b8cb7501fe4148
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-41.wav.ama | 2,156 bytes | 8f8aa8ef45b35447ee2ea5196263be3edf47dcd71a594f133de3ea01dcb9ef55
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-43.wav.ama | 7,368 bytes | 6dd8aed374f482037d8e65ab4e4c588d236d0357b54950d182532bc15bd3b30e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-44.wav.ama | 3,316 bytes | f3b95f70cdb73ba9c2c1f7795d81358edc90cf96c4b6edc040f9f0f61adcccbe
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-45.wav.ama | 5,352 bytes | aa7a21cb5e38d18f565439cfe1d8e10e8d13f200da5bc7551bb39672ce19df0f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-46.wav.ama | 7,732 bytes | 9f43c7e455ea174eb5a506c5eb4158fbf373dc4adf4c2cb8ca5611e6ed63a3b4
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-47.wav.ama | 9,388 bytes | 70cd7f20ef8108b823543cd9f6fbd828f885454e72765585e041772b52dfefcc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-48.wav.ama | 1,284 bytes | b08d21311d771d48394a9cb1b55fab0e868bd1df277c74c40e8201f2c6209fa9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-49.wav.ama | 2,440 bytes | 12d8b3f75050b7d0bea4773c1ea7b3753bc2ac9fe9f54e955d21623dac2345bb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-5.wav.ama | 2,912 bytes | 016fa98fb99fe46869b4e132e50a2910b10a224d422f59997e205830ea57980d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-50.wav.ama | 2,444 bytes | c49ba032e7778bb7e027d5c5c8b52545a8598ef89db2cb60d3d446caed5324b7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-52.wav.ama | 7,832 bytes | 5a5b44eba7beade3431a763b7663af31a335ad6cac0289ef6df7a8a07284f839
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-53.wav.ama | 2,972 bytes | 7a9e7fe3e04b92f917e8dcb2e6157159d8e77f40ac96ac2a0283dc9000863a35
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-54.wav.ama | 4,308 bytes | 86a50ca2c11417505a8097a2cb0be7505e3ccde1c20c0eb6dbc1c2e6e0ce509b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-55.wav.ama | 2,088 bytes | 9d5c9d110111a829d059eb07766a1b39e72e47ee6d2a85551b2650356cd397ad
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-56.wav.ama | 1,616 bytes | 9ab1d9cc627f8dc3bdc571023b42b424b0682d4f0c5a1c28f69f79fb7edba6a9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-57.wav.ama | 2,756 bytes | cc26fc854a1cf2b093d420db64d51f6d46578c1b5e2b908349acaa71733cb126
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-58.wav.ama | 14,268 bytes | 662900a7121862cf9a00654b32c3632cf6f79e2cc70774410ad265d5fedb8532
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-6.wav.ama | 10,104 bytes | 2e84cda724a3e874583791419b52867cb1ccae97ffeb498bf3a027dcf54d6900
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-69.wav.ama | 6,468 bytes | de137160714e79b82394e04887cb66195123025af68505bbf26694f9d36da06f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-7.wav.ama | 1,940 bytes | 8a41d17570507918327ccab4d729203cc9c28b9c8009736e093473a0b1ef27c2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-70.wav.ama | 1,308 bytes | 9540940d16b0ba5b1c6c4efbe19e51cbfedb57f0b841bba0ff828a45a4723d84
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-71.wav.ama | 2,992 bytes | 050dfbf2efb8133548bbab54151f18bc9e6acbcbe4187ee5ca3df0e1c5acd667
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-72.wav.ama | 5,808 bytes | 46539b634257e3bdf134562a4fa607cbb1191c8204bd099ebf75035c8c3cf9c5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-73.wav.ama | 3,724 bytes | 2f4cd1581305802d9ce31863dad02279fceee6a0abcf460bd1620e9cd534c9be
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-74.wav.ama | 4,756 bytes | 74bca8a253c45bcea7ec2e1946b3fca2d8b1f13c95899bf75fd632f2851548e7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-75.wav.ama | 4,472 bytes | 89703cd7c59a2f8b0c8fec0349963a56eb918328bb445070fc281654d7098d02
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-76.wav.ama | 3,312 bytes | 5e162ce576c9ceaa837439730d506889ba04dd3be252a9773e885c768cad4ee2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-77.wav.ama | 3,324 bytes | 00bdaac9fbac482e64f2fbc97d7d02c3a5e7999b454ba76f81fdba7e28786183
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-78.wav.ama | 7,176 bytes | bd1b402720088787553b48ab4afd5705844153d5bb66f151744baef328b55819
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-79.wav.ama | 3,748 bytes | 9ac35a8b69c2be31100470e0e4c4e045f3411a3499f98b017e1b6f3b08ad6558
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-8.wav.ama | 2,384 bytes | 88eaa0e40504d7e4c370caad03eeb1448c9cd3362821aac4e567d69c78f8adcc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-80.wav.ama | 6,424 bytes | 8b1945adf2192f7c4c837ae8b3ba552c6f68bbce908d12299b67ce4123550dc1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-81.wav.ama | 5,472 bytes | ec793f16ef7c8c7700ea4371f81bc24b04fd47a72b4d27b65fc10c0d137c8a32
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-82.wav.ama | 8,012 bytes | 8e60f65587925d7e0936bc2b3fb77108c1050bf455a0007c86bf0101f88f5dfe
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-83.wav.ama | 8,104 bytes | 6e594c69a972bd220e3aa438d42a3ac0147b0bb918a0b19b0450c98c2da5d0ec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-84.wav.ama | 7,176 bytes | 5a98e24a370c845e3c6e30b744918c0eade0de8182a50d46b7cc95e77c76bcbd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-85.wav.ama | 9,960 bytes | f3e82d335c5117a01e108699f8cb2d2599b8d817a6ea2641290d4581bbebb836
+- net.apex_designs.payback2.apk!/assets/Data/Speech/01-9.wav.ama | 3,940 bytes | 5cbf0480507a83a86d6e384ca3430c133b946a7f8a00cc2aee4278cdb3d80701
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-0.wav.ama | 12,268 bytes | 9a5284cfc52a8987f714fdc9e92b125679e1a894eaa91c3d322214cb6a3f03c6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-10.wav.ama | 7,852 bytes | a87de2edc63bc86c6d1899750c3dc94c7b45fef01f80aee5881f0a65f6ad8bd9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-11.wav.ama | 2,648 bytes | c4084376afdea610aba87b6cea0d6b6b9b9de4d83c6a88bdb64cce820a322811
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-12.wav.ama | 7,972 bytes | 56179694d545826bb4d9f8f13a1a460c5751001b43b9946ae85017ff5bd83ead
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-13.wav.ama | 3,012 bytes | b1864c4dc8ca54f926acb133614a4015d3566973a3dc9327b4293320262d1a27
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-14.wav.ama | 12,044 bytes | 23c50339021178ed746463c0756e6386bbcd8edee9746d15bffe0bbc20d48557
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-15.wav.ama | 10,380 bytes | f6d3711dd7de2a1cea2ecaaf778aa94dd16389e5b245c8dfd7dece178d7d302b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-16.wav.ama | 3,428 bytes | ed4291ab121ad195068e761da6cb044ccc84a649d9d5ca8ea4f668211d121f4e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-17.wav.ama | 8,920 bytes | c1288fa2411d6d5dc4e86aa6e2bf3eca1dd1c46bbf8ca5f41a937c9afadb2428
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-18.wav.ama | 5,840 bytes | 3292f88f8ebbca829d4c859d91c6c352cd1cacdd724aebb0c236f8bd91e90e01
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-19.wav.ama | 4,868 bytes | 67f349b398c7e1c11f655eee7b26036b043217e172e44dd84484152427a344e7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-2.wav.ama | 18,116 bytes | 45c9ecee344bf4e195c55a7533cb19409a6b73680f91207d4c3cb4459e7d3565
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-20.wav.ama | 1,368 bytes | cab584a190f4b1c84ec816360173bf2934070d43e3e372d508ccbeb9a62420c0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-21.wav.ama | 3,676 bytes | 3934bd6787a98d387891ae922ed13cfeb02b42b78e7f003e459d15a4eb2119b0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-22.wav.ama | 6,512 bytes | e43ddb76afc5b5d64581b027c3f997daa09fead9eee813761c31c84416cdda47
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-23.wav.ama | 6,072 bytes | e3f6e43b7498138885b56413f45c7c180c4b38f2a1310f82a065bdea0d524c1c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-24.wav.ama | 4,504 bytes | 4511e01c12f32f7762540d259283cd5ef7f0be915a82facdc86c47132f6f2e81
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-25.wav.ama | 4,496 bytes | 21767e0b298c617610668cba23faaa200182e7bbacc8afce532bc6a57467e9fe
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-26.wav.ama | 2,532 bytes | fa26ef5106f153244d270cbd7432bc55684785c9c991bde2f7d4dfe7525d46fb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-27.wav.ama | 12,028 bytes | 1eebb359b45dc88080d6ebcefa084bf7b1c0529a37504372b905afe741056404
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-28.wav.ama | 5,996 bytes | 8f41784edaf5579c85bb123e51a0052ea2c18a4c238cfcae6bb5f13037ebab55
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-29.wav.ama | 6,120 bytes | 15ee6531e1b2097abd81a72f52500ca386d9385abc635fc2379ebbf678187996
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-3.wav.ama | 7,828 bytes | abd8a339febcbe0d04fe088c77db0f749e5abfb72309376579684c77c39bc17d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-30.wav.ama | 4,216 bytes | 45eced12bef49492e32803e44cfbb59aa8022e9aa4939d70da58137bdab50dec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-31.wav.ama | 2,056 bytes | 76f8ea46f887cbf3c4699a9d6fb89f79cd770e07a7f8aaf304b9da8cac878ab5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-32.wav.ama | 2,684 bytes | 88796fc3a1fb16110a8cfb44322dad6cd7d13cdc6543fef4809cdd5a67fa7a45
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-33.wav.ama | 2,912 bytes | b57e063e00726b6ce16122430d8a60d25e02da059c718e0f418f1d60ef8795dc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-34.wav.ama | 2,792 bytes | 032baaff61365c672c822d3718ac03aa66a5e4b2ed34308efdd3532d6312fc80
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-35.wav.ama | 3,468 bytes | 5473acdf73cf8c378712463d96640f3988547217e512d96e59134baec7e1d462
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-36.wav.ama | 6,480 bytes | 28cec06b8591aa55b5699ed4825d9d35fb3bf2089b2cc4fc358ccff0b787f8c2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-37.wav.ama | 2,368 bytes | ccd7c4e05617f0860f35a3df449fb3e6db0e209a26f657c22ba7ce8f1455c169
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-38.wav.ama | 4,120 bytes | 29a1714d21d11e6fdbda2f4ecb1ada63feb99804206182d880a27375bf4199a8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-39.wav.ama | 2,948 bytes | dc2bebb2e0e68e1508559d60756f3bb1eca980cbd551e547080df3f2f13eed35
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-4.wav.ama | 1,820 bytes | 675776c04b1db16b1667186739d2a2020f1edd11cdc052817636589dc5fcd858
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-40.wav.ama | 3,252 bytes | f96883b62e8f266ce68fe80d87278f2ddb152958ea305ddaa39c1a02754b0e9d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-41.wav.ama | 3,684 bytes | 5ffa380efda11559426cb8551fcabe0bb753a9890cb48272e88c1b9145ac5f01
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-42.wav.ama | 5,356 bytes | 49ee110508415b384fec39d68e8eb73870f3f6bdac92853254687c34cf4e286f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-43.wav.ama | 3,696 bytes | 787e4e9d3b23b5a48a2a0a8df8c66075d07e3adecc9f5c3de9398427a11d7723
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-44.wav.ama | 3,100 bytes | 4212acea992a5f8f495cac5c4c4fda707d572bff58517adaa18401d098d5b017
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-45.wav.ama | 2,904 bytes | 528b3e2b0c69a934d828c52837e91141b2566f8115b4aba03eae1b20ff40365e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-46.wav.ama | 4,880 bytes | af5a19f55c5dfe4b851ff8a1b702005c2d9110b220445b7ee5d092c32354220b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-47.wav.ama | 3,400 bytes | 1deffd2e2b84d422e4ae9d4ad68bc95fe200aaaabf7e177f133f66c107fdbd75
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-48.wav.ama | 4,836 bytes | 7eafd7a08ced7af7a0b59efb30cbc39818fde938c6d40ce08ef5e8ff5a286812
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-49.wav.ama | 10,844 bytes | 690fface2bdd038f2a27575af0ed04d6dd6a15587b459c74799089bcc7a2732f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-5.wav.ama | 6,220 bytes | c61c7d2ace19dd71241c7fae4eba82edcc12b0c7ec114d20618f68c50b9f5c66
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-50.wav.ama | 1,736 bytes | f26e75e09a38c217b5dccec3662e1b3148518bff5eaff2ae2e628ccd65827825
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-51.wav.ama | 4,156 bytes | 96bd9b2c20c9863dde4ba1e59af01b79eb26c61c900c24102e2d4c835d237d31
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-52.wav.ama | 3,476 bytes | f8ed36a7731bff0d1df663412a23d6303adebe1c1d335471119322a730707353
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-53.wav.ama | 4,600 bytes | fe1e3270cf71191cccb12b16dba2100e0b99931417d71173bc4fe2c5e8774d18
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-54.wav.ama | 11,632 bytes | 82bf2022b0ab6a5774c0abbb74c31268831ce043648377f99bc8be0205a89705
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-55.wav.ama | 5,244 bytes | e7c3fe8fa9c20cfcc4b8a07ecdb0b21a186d728e77c8724de27d4e0ae9090880
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-56.wav.ama | 1,336 bytes | 60abc623e4e83666b5381ed4f86adb0519887750d1389bb28d0ae9c9490197b5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-57.wav.ama | 12,032 bytes | 645fbca9745010050b01cad72a922c9c0f537fddb7c2bc0da22247e4c95d12b9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-58.wav.ama | 4,564 bytes | fa838097d9297a789054c3fedfb733f829711debdb7573c940d3be787c692764
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-59.wav.ama | 2,988 bytes | d9a53df2cae0ed30fa5c4731898cfdf141a21c1c06ba3287cde9f74fb9157842
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-6.wav.ama | 7,692 bytes | 32f5b69485bab492f1471dd3365bd8b46ec4455570eccd9ee543a5ee8d4b6459
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-60.wav.ama | 26,864 bytes | d32282b2181161be615d43cee241ad7a7ceb500d5b15832a20bf40d1de5b0518
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-61.wav.ama | 3,000 bytes | 3509d066c9720182097e39e53555727797bf9c5d16a1373d375fb33d2349d504
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-62.wav.ama | 6,252 bytes | 65c0110006d6ad632f1d17f2c5918fb41d21c76c44b251b9b7377c76399ee027
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-63.wav.ama | 2,596 bytes | be4cba73cc691693436d8654d2d32030bd5cb7dbab1d7e603fd2f122470e6dea
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-64.wav.ama | 1,764 bytes | 641adb56f3ec2ff2679332db33e7ac6550314090d9f42a0d1343de60f0235f58
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-65.wav.ama | 5,464 bytes | 31a54f01f8b2d4cd820d5bd8176ecc91ac58d363996f824baf053c836aad0f7a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-66.wav.ama | 5,044 bytes | 4ff23928f1acefee0c118d56c255d821f0d8512947a23f0f3e027e591c4d80c9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-67.wav.ama | 3,028 bytes | 553790535bf1ce87215f3af30f00a3913ec48736430077196bdd5ddf500c3554
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-68.wav.ama | 3,312 bytes | c54d21efed65afa70a83b996042022000fdaae4aee5e32d78615c5a8ec2bc4af
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-7.wav.ama | 6,384 bytes | b2562fd01557de5866f0bed3034120f2a2c7f757f1e0b2e86a3d8ae29ec8fc97
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-8.wav.ama | 3,856 bytes | 2520f925ef6ccc6d2efd09459799f2426b2cb3ab28e6ba63143de41ad8caa716
+- net.apex_designs.payback2.apk!/assets/Data/Speech/10-9.wav.ama | 6,688 bytes | 4225a105549e25e87d24487642a7b48ee5fdd5dcd35d9d820a58f4209974cb73
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-1.wav.ama | 3,160 bytes | 89dff7fd71f575d92bcf069888fad6b8a6abe3755d13830382e0764a80bb222d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-10.wav.ama | 30,524 bytes | 2a92ab7949e0b97d10140ce3e55e8eab024c86dff8f8b37d3fd4bf8ce07b27e2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-11.wav.ama | 5,236 bytes | fa767b130e5c5adc2a4ee24e2d59571d918541531e68ecc0a69e2020c478b2c8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-12.wav.ama | 7,892 bytes | 8e33d3f2a71bd60f35f590a3eaaa9fa2f41dab398f62a3caca6fd94658f59557
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-13.wav.ama | 3,476 bytes | 304b0a582b55153b97528ec8f7fe9697acbd23d7a7c338cdf84dcf5843199705
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-14.wav.ama | 20,204 bytes | 0a2437d976833e62bab66eda5e0eb2d58b5d7aa8ef27b0f9109d1bed345b17a1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-15.wav.ama | 7,268 bytes | b37fb5dca241be573b61987ff643a3fa531a4f18952398d717f561fd7338129b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-16.wav.ama | 6,272 bytes | 72164b77fefffe70e3b128649c78ac0dcde6125cb38ad4a2e4d872897b974fa9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-17.wav.ama | 4,144 bytes | 8c0569744fb828c22c14fbceb331adc05bbe126bf5c1f68ad9dc630eaa25d292
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-18.wav.ama | 5,348 bytes | dbb0667a4b39f1e9e312d2023385ab4514cf85c0128c1f4b7ccd347f0a7dcd62
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-19f.wav.ama | 2,636 bytes | 84f74f042c725a72f0798a7f64b00541943446b0235cac1a5dfee0a97cc3432a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-19m.wav.ama | 3,400 bytes | 4cd9cb4b8faa3b43f787cd7bc44e7eebfd13252862f7591c17f474e3050ceec2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2.wav.ama | 23,492 bytes | 15b60fb4f109e79c93787ea9781f65b0a948844e89206913c9e020fd54f3d919
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-20.wav.ama | 3,476 bytes | 08e34bb6d6f8c70d5a071dba86ac9499e4c5237752762c3a5d03f1803c440d6c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-21.wav.ama | 5,216 bytes | 424cfa1510f6b7650285ee22647c03531f1438b32475284472ab33acff43ddc6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2150.wav.ama | 5,248 bytes | 324d27122ce6fdcd9b2cd303622aed53a5924d78d0a9386510e1ea2cbf9254ec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2151.wav.ama | 4,852 bytes | 31439b1b788e54e2b356779d1158b5925b0d05f0b2f9fe4966b45a8d9c2019e5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2152.wav.ama | 3,860 bytes | e079b722607b2bec11ecb6930ee547e37c43173d1c433607a59d9e325750e785
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2153.wav.ama | 3,476 bytes | 32f4cf116e2effa962b09d769999f5d54f050a55e34076aedba65a3966322b15
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2154.wav.ama | 4,160 bytes | dddcaeef8c5efdf4be4eab4bc34dc4326ccfed0c44c849405dc6e0597ac09d39
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2155.wav.ama | 3,520 bytes | ab2bb73c6fe836f0042f5c5737cada1ef5750fc301e68a05f4ed194c5edec1b3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2156.wav.ama | 2,984 bytes | bdb6f21570b951dde085ed4153d96345ce5a8059daf10696b41907c6f63dd214
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2157.wav.ama | 3,716 bytes | 6b36f003d3bd611d8dd45399f6e12685433c57d173193a45fa93115f3e15a183
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-2158.wav.ama | 3,608 bytes | fa2d60783d306dcd9e0c04baf618dd2eee55a35dc97671d14b6d2904ce0fdaaf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-22.wav.ama | 6,460 bytes | 87c18b9738e154b2819dc7d0d38ffe231aff7a63d4cea0bb699fad4b6ab40995
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-23.wav.ama | 3,732 bytes | 33765d05b95dd61b993f25f9e10dee31da1b983c80dcfd84ec97357d5f1e22c2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-24.wav.ama | 4,608 bytes | b5cfbe9e949501b4d8beae1a984f85b198af09f47bc64998fc8ee03e861b4f10
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-25.wav.ama | 3,528 bytes | ec1451a2eaa7e9435158508fcd4bf35119261f2c14895d49b8435fd7e9a7646a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-26.wav.ama | 2,140 bytes | 727bf205e2476bb7ab1e14c6cdce1afd31c1d9e351a64f7d75d4e3bbef38cd02
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-27.wav.ama | 6,880 bytes | da18154796256903437be53d744a22bbedcb344d3503f1022be54b7cafe51032
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-28.wav.ama | 2,852 bytes | a151dabbae0e7417b46c006bc7de6c9f0e0bf0abbcb8bbca0e768af5bb5d4a7f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-29.wav.ama | 2,412 bytes | 7d1686398e8039a02df56a709a6979d2d145a6ad9f82ee5a0a1279fd2f27ff2e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-3.wav.ama | 4,616 bytes | ecbfa863e72fcb07c515c691fa685781a5979225d08ffc7a8ca320eedda814d4
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-30.wav.ama | 11,844 bytes | fc93fc6df97f92fa8d483e455d71c806e1b62def666881199007023459a969dd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-31.wav.ama | 29,948 bytes | 658eb8f2672fe9f978e0357339b06325f385b4d515132ac3b10dbda4468add34
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-32.wav.ama | 3,684 bytes | 8fb852b37939396ae0b16bd58dc4a08cf3aa658e31ef0c3e893a06ff0d23a2b5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-33.wav.ama | 9,288 bytes | f62745f5a2ee247c18c2b14622b5d02cbeca2cc0c844dbf53198120890dc150c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-34.wav.ama | 6,368 bytes | 958d7d282d8d2b9cf2e23b840baeee0471543fce5132579b441ad542bfa30915
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-35.wav.ama | 1,616 bytes | 1a577d4d9b052ed7f5d60dede4889e51dffc83a146cecfa9403b3791b1cc0720
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-36.wav.ama | 2,472 bytes | 3a6a86d178e301a796f737027f9a3f716307936df474eb6fe883d660c9eb7044
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-37.wav.ama | 2,036 bytes | 101f122aac20b074f1f19e7bb2cc4b4f0b988ebb5b823e0bd86997e993ada1f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-38.wav.ama | 3,160 bytes | 80ee2cb01d713b15fd51b29abd19084b73dc9b1500fb38d8b9032baab695432a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-39.wav.ama | 3,952 bytes | 19361f830625d1db1b10f059ec56ac60d4be8aff8ed760e65bd34a2ddff60e2f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-4.wav.ama | 2,924 bytes | a03df7d05fec4bcce1214897a66f1b5e20c2657ec0331db57ea3feb2719e9ede
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-40.wav.ama | 7,272 bytes | 1c7fad7128d105b880561d2376b1703ec99c209f9dfef9ff8ebe1f95828abfe4
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-41.wav.ama | 2,440 bytes | 7d760c0a85d60eac81d74d3fa7dfddec7652e6c72ce35b464f403d2328c9b790
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-42.wav.ama | 5,112 bytes | 24ddf7632196887e993e74c80abb8ed78bfd53ab33e23f0574f987f34e0a7f1a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-43.wav.ama | 3,876 bytes | 55518d67ded2be8f18bdd0186e19671722c028ae67c8316be75f78dcbd6722f6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-44.wav.ama | 4,548 bytes | 2f2b236d8629340eb1a1fc77e3278c774804fa863d07e7d17480ca525d3f1f01
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-45.wav.ama | 2,352 bytes | b812d7d298561b6919f0b1b044b41bb0e5a3d0343eb3a8f63eff38d0ccce0789
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-46.wav.ama | 6,040 bytes | 189a6e210f0db01d567b0506c160b8037cc039bb9e33a70b84b009efdfe769da
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-47.wav.ama | 4,944 bytes | 9dbe933a50a83bac9ed3390ead10e4bbc8c22f335ed904bb8293b2a924d5c668
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-48.wav.ama | 4,940 bytes | edf64b8926013b9a417cf3b377c6b7cbbca1f5fd43087591baa379ec3877d2cb
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-49.wav.ama | 2,580 bytes | 596e5c56bca30da4c7337f1ea620cffdbdb803ef0e322e2b26c9c7ccaf51c8f5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-5.wav.ama | 5,256 bytes | a39b071ef8dc53fbe1195e45f1c169f5ea8264ae20cbbd8923bbde176ec89136
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-50.wav.ama | 5,524 bytes | 2cfc72688d55309895ed376e3336f0ca073aa5b7eb350266c59bc11e4b5e2f4c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-51.wav.ama | 4,048 bytes | e8d999d8b9c2ac9ee1f6bc8e8acc4064479f528eca0c77c4b6d168b45acb4f66
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-52.wav.ama | 2,188 bytes | 19c82aa09f7baffb9dcbdd483de49ae80d987b9dd57ae1e027252b32980baec2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-53.wav.ama | 4,028 bytes | 8e1c1cdce95211a5b3d75fe4c022c158dccdcfab737ca78eaa9f5d3ca70ec4d3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-54.wav.ama | 4,076 bytes | ce82f1598728497791d963877ec9a5072b7e944981f8300e574ebafa2c7336ce
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-55.wav.ama | 9,688 bytes | bb40bff6dd9d97cb7396a64b3200faf75a2ca3d77f07a6eaca575b097113e346
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-56.wav.ama | 7,036 bytes | 818b61c659478a83b39354b23ffbc6af2ba7391a03ee4d54ca37aab7c3c53921
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-57.wav.ama | 3,800 bytes | 218ad9a6cf214918b319f0cffd8887de4d2a8a4cb5befd794f06655fed98056b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-58.wav.ama | 4,836 bytes | 8e537e0256bdd3c9e6afe16e3aa1e3442cd6539797bb9bc62ee5c9f3ae5bed21
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-59.wav.ama | 3,944 bytes | ab072236438cd5452d55b0e5ce05c505d64bd255d8e39e45242d75baabf8be93
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-6.wav.ama | 2,092 bytes | 15c6ae5cf4ea875982d79d08b63d2a4f024e2c4bad06b73760463b27599c2430
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-60.wav.ama | 4,012 bytes | 09bcec69488bbe5d2fdc04fdb7bfd214b7ff40ab6e72226c194079932a39de38
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-61.wav.ama | 9,876 bytes | 180c68e10d614f8896b4fad7c9f2a15ae4768974c90840bafcadb1054f7861a2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-62.wav.ama | 4,248 bytes | be2794a926331196ab8d5e5e32b7739592cfe47ce9572e209689f32914282341
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-63.wav.ama | 5,524 bytes | e2e9fa81f1fa6188200bbdfb39d7dd0245be565ba5cae526bf55b45da48223ec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-64.wav.ama | 3,892 bytes | 9637669231c48dfcc368a6acaa60c79be08736cae4f8be6b76f6af005317c1ac
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-65.wav.ama | 4,040 bytes | 8e51e11c937a9b76c5fdf7990f4c07ff875b96a59b657b0daefdcc02b8b31666
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-66.wav.ama | 3,440 bytes | a1428f00b880d72311fc4220b9b4e4358c6c782f4e1edd9187158a64bd2bb82d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-67.wav.ama | 9,036 bytes | 585e6235b0fabfa2785faf375f9c11a6ab22d10f274fe30ce4707374a9d912f6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-68.wav.ama | 3,288 bytes | 96b7fdceae181df6f398fba477a4a537758ed97f97d68ba34f910b64e5a7c048
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-69.wav.ama | 3,168 bytes | 243e1027250b53354b16535b7bbffb9a35d6ad03c9d00b58b3a72f961b59bf62
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-7.wav.ama | 72 bytes | c94000af1c423e0fe14a847aa6c4c9bf8a522a2f98aebdbb7827ec22e911e378
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-70.wav.ama | 3,768 bytes | 5fc008f71a1e96dc8c4eae018e91844927914c3abe8f98bc7f904b8e5763ad55
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-71.wav.ama | 3,744 bytes | 9f0b05c3ef95c6e7fb286a5f95455e6dfaea834fc5e24b9623c46aa4ac401e4f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-72.wav.ama | 8,732 bytes | 6062ee10dbef107a1dfe0206646c0a602399709a13bfbfe77cea75334b122019
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-73.wav.ama | 2,696 bytes | 82062b080432f660d9689b3fc5242ea0c2b8c0daee82315b5f0c001807b0c580
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-74.wav.ama | 12,300 bytes | 3ef53c13e5b1d5d31aa4b601351187bbace1b1b496354ff70f7a6a733c50bbf8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-75.wav.ama | 5,740 bytes | 7c371eb2d85ae7dca9a3703780b0f37779bc5273a1c66a00dd4446d51499c111
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-76.wav.ama | 4,696 bytes | 2b91ce183af4376ede3c1e954d097ca556733bcd0f9372c40bdbb0813232af52
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-77.wav.ama | 6,032 bytes | 8e37222e32ba53070d2adf289200720a7db70e48fbc0d4ff22e485941236abc5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-78.wav.ama | 4,096 bytes | 60d8c441d3020494bcffe132aef073e6a773f1ff3dba76d664ca691cc823ab61
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-79.wav.ama | 3,832 bytes | 6bf9537202af412da25c39977e65b0ed0005cfe7736de9c273b1cedb942337fe
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-8.wav.ama | 7,868 bytes | 2dc68a0b8b65ddb61953523da85695aaf3bc432b7e0c41446699b33e652d9ea6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-80.wav.ama | 3,328 bytes | 5bd03e0a0557cf61e2d26ff3cfb303e76f9b1fe319afc847add231474c8e4aac
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-81.wav.ama | 2,704 bytes | 97f1e2c62bd6ecd906229e3585b285f46c4493ae16958e6f83ca105187a958db
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-82.wav.ama | 7,548 bytes | 85e66b7378db084394555529f05ed97515a546e063c09cca79a5e8c991a6ccd9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-83.wav.ama | 20,200 bytes | 32f790d9516771a6d20607b1099f289a46faaffb8c10f0c5be29f979d9c05d9a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-84.wav.ama | 7,144 bytes | 8da7575100ff43c462a6f5fabff9710ee6a7c1e7499e4e117d91054f58c4ce86
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-85.wav.ama | 15,444 bytes | be8c5e5874fa9ef857a3089d30a44aa5b6b157036b43e1b022607d432e193477
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-86.wav.ama | 72 bytes | c94000af1c423e0fe14a847aa6c4c9bf8a522a2f98aebdbb7827ec22e911e378
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-87.wav.ama | 5,744 bytes | 411469b73c381809ef17281c45bb10ddb2a7caa84d86f052ebd9ee710ff6705a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-88.wav.ama | 3,176 bytes | fdad9e2eec95ee128aabbf65b136f379b0e10e94e8a347f4342344c883c0c4d3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-89.wav.ama | 3,456 bytes | 043938eae7ea38840f4258a3ab003a40acbab17e42b0111a0283a0adb0052705
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-9.wav.ama | 4,028 bytes | 44d4eddadda4023c83203035eba5e7c291cebe41433ffec803452f1f4a1656cf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/11-90.wav.ama | 4,252 bytes | 44cf00578006f2400194495273b803c146572ef1cc557246271745ee1696ecad
+- net.apex_designs.payback2.apk!/assets/Data/Speech/19-55.wav.ama | 9,688 bytes | bb40bff6dd9d97cb7396a64b3200faf75a2ca3d77f07a6eaca575b097113e346
+- net.apex_designs.payback2.apk!/assets/Data/Speech/19-61.wav.ama | 9,876 bytes | 180c68e10d614f8896b4fad7c9f2a15ae4768974c90840bafcadb1054f7861a2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-1.wav.ama | 19,508 bytes | 2c26de41f8084d144ed9d2e89db1792921f48d12bac3bea0b87e8c18a90b8fbc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-10f.wav.ama | 5,264 bytes | 1186618a198c9837c535d0f1d2fd5d657523e57fc92f417e07dec84f8d23a362
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-10m.wav.ama | 5,260 bytes | e4db8d9f578bc3c4cb55ef7cdd01826a5b3e03fbaaac842be41a3773f229aa23
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-11f.wav.ama | 4,384 bytes | 1b185227a2c184aa9e5e364cdaee847f2e713deee7cdcfdfb62e5dc78728c205
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-11m.wav.ama | 4,796 bytes | b92611e22bbdcb525fe5a4f7aa287530ebd4d6ffd83c85ef51ec28d5e7fb46a9
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-12f.wav.ama | 5,976 bytes | 406c6d09bbdff566756875b6d8fe2b5d04bb362ec66ce96d75f6f0feb490f4be
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-12m.wav.ama | 5,516 bytes | 08248ce73a74a5adfef9be664ea3953871f22f4966a4c734fe4173afb1c0cae7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-13f.wav.ama | 6,824 bytes | b39d383176e994d193be1eca03f378758b07ef16edc98b4387aa5a53e8f10715
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-13m.wav.ama | 7,224 bytes | bb5010b254f0f09362bd639d248e840c0ce6b0a69ad5c2e1fb2584c21117c583
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-14.wav.ama | 3,420 bytes | 423beedc771f3d9ab6d6ca38252b9c14770fef4eba80deeae6aec7ab14d6094a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-15.wav.ama | 5,412 bytes | 5ecdab958352f0b11f7ac831f0d52e289fd29743405ab3f19d3693414c5fcf68
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2.wav.ama | 9,148 bytes | 65546633f7a3a63e388c1269726d391c21351775714b56cc5a0700cb4cc4ff84
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2150.wav.ama | 5,248 bytes | 324d27122ce6fdcd9b2cd303622aed53a5924d78d0a9386510e1ea2cbf9254ec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2151.wav.ama | 4,852 bytes | 31439b1b788e54e2b356779d1158b5925b0d05f0b2f9fe4966b45a8d9c2019e5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2152.wav.ama | 3,860 bytes | e079b722607b2bec11ecb6930ee547e37c43173d1c433607a59d9e325750e785
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2153.wav.ama | 3,476 bytes | 32f4cf116e2effa962b09d769999f5d54f050a55e34076aedba65a3966322b15
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2154.wav.ama | 4,160 bytes | dddcaeef8c5efdf4be4eab4bc34dc4326ccfed0c44c849405dc6e0597ac09d39
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2155.wav.ama | 3,520 bytes | ab2bb73c6fe836f0042f5c5737cada1ef5750fc301e68a05f4ed194c5edec1b3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2156.wav.ama | 2,984 bytes | bdb6f21570b951dde085ed4153d96345ce5a8059daf10696b41907c6f63dd214
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2157.wav.ama | 3,716 bytes | 6b36f003d3bd611d8dd45399f6e12685433c57d173193a45fa93115f3e15a183
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-2158.wav.ama | 3,608 bytes | fa2d60783d306dcd9e0c04baf618dd2eee55a35dc97671d14b6d2904ce0fdaaf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-3.wav.ama | 6,148 bytes | de5228bb11a1766c09a72fe2b4d1b15c11bf332444697d258a66418b62e5d471
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-4.wav.ama | 3,444 bytes | e26f09f8dc3f4e1f99b0ce9d086e1d33f723f7805d2c7e0fb7ee5ada5f0a4351
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-5.wav.ama | 7,880 bytes | c64a02172590f1a6176adbe8f77e209f0da534cc1e4b39fbfd0fe0e70220b27a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-6f.wav.ama | 2,004 bytes | 61839a684ff6f8b21401271aebc98c5eab291eb868c49f3565d75a33c4a6e600
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-6m.wav.ama | 3,392 bytes | 219d14df1951f51cbc68c5229679312e9f79840b2f6953d3651570cb907e39b6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-7f.wav.ama | 4,048 bytes | 5be0ca98f65128b15a742d2c94bf3bba256612de85138b5b6f663fa6d282898e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-7m.wav.ama | 4,532 bytes | 6afa7d73cbd00dfd7fa1bc85db882b92689378f7a0a38e3dbc982f971b28bdaf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-8f.wav.ama | 2,372 bytes | 4efce69da42ee3d8dee78e1336f7375cd82d37be8909a8705d5ae3d148c2bcb0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-8m.wav.ama | 3,476 bytes | 867809faad0802647496f87d056c75804bf3fe082f4353f89c5c7ad98ec367ba
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-9f.wav.ama | 2,500 bytes | ee3e8c1ee505032e81530ddd398c923fe58d8cc30639de605d24632e4da13881
+- net.apex_designs.payback2.apk!/assets/Data/Speech/20-9m.wav.ama | 2,508 bytes | 4bad1df8c33ad955307690c30bde2722c87763201e6eec6b80e288f6c41b5112
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-1.wav.ama | 11,212 bytes | bcbc46065b9e04dbb015c32cb0a282b0ba191ae58697062607c2a19b789b28f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-10.wav.ama | 5,180 bytes | ed047a26db9fa7fd97eff354373ebe20b12c2af8e1c5d78ee530c5786f36950f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-11.wav.ama | 6,560 bytes | d8cc25984f7979472c80c571268ea4a0c0946daef5508c7306f9eeffaab72283
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-12.wav.ama | 8,408 bytes | ac87ad4122fc42ce26e5e11932f804c1d897221a27c65a76338fd2e9d1e7cc75
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-13f.wav.ama | 6,336 bytes | 1d8da317db2d92249639b861227c40bc90b7190ac6d752002c2645d41aee2e0b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-13m.wav.ama | 6,552 bytes | 8171128070fa437985a72def23960d15dc8b0e9ad797c5ef8000badde62ae449
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-14.wav.ama | 5,684 bytes | 885a1d32accc48ff71fccc0c2907450f17b8d61c0a696b368ed923954d5dcddc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-15.wav.ama | 3,020 bytes | 7cf86d73fdd5d47f938beade561c7aa3ab439ba0a36ac8ea8ccfbe9b332db0f8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-16.wav.ama | 2,836 bytes | 9846f3476a65eb393021caf7c7aa93990661d1465da7792520702d7e911e36d2
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-17.wav.ama | 12,932 bytes | faf138f6edf3fe634343475fe6eee6406a79af5cd1def6e08d1c866acfa7b2c8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-18.wav.ama | 4,864 bytes | cb566f5f86bd119b0b8c8d9b78b0101b0eeda0df197280219ee1789195191d25
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-19.wav.ama | 9,944 bytes | a92f6cc136058341204a7f797a74c09b5a405a015211a3cd73fc41f564ecfa1f
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2.wav.ama | 17,484 bytes | ca0f1dddfdc0adcfadc42916157da4a8bd3e057d0db62729cf9ae17e86146c10
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-20.wav.ama | 8,012 bytes | b0788e484d97f9501c86dc3387a0c3df57525615f02031d2d5111cd832144864
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2150.wav.ama | 5,248 bytes | 324d27122ce6fdcd9b2cd303622aed53a5924d78d0a9386510e1ea2cbf9254ec
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2151.wav.ama | 4,852 bytes | 31439b1b788e54e2b356779d1158b5925b0d05f0b2f9fe4966b45a8d9c2019e5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2152.wav.ama | 3,860 bytes | e079b722607b2bec11ecb6930ee547e37c43173d1c433607a59d9e325750e785
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2153.wav.ama | 3,476 bytes | 32f4cf116e2effa962b09d769999f5d54f050a55e34076aedba65a3966322b15
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2154.wav.ama | 4,160 bytes | dddcaeef8c5efdf4be4eab4bc34dc4326ccfed0c44c849405dc6e0597ac09d39
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2155.wav.ama | 3,520 bytes | ab2bb73c6fe836f0042f5c5737cada1ef5750fc301e68a05f4ed194c5edec1b3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2156.wav.ama | 2,984 bytes | bdb6f21570b951dde085ed4153d96345ce5a8059daf10696b41907c6f63dd214
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2157.wav.ama | 3,716 bytes | 6b36f003d3bd611d8dd45399f6e12685433c57d173193a45fa93115f3e15a183
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-2158.wav.ama | 3,608 bytes | fa2d60783d306dcd9e0c04baf618dd2eee55a35dc97671d14b6d2904ce0fdaaf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-21f.wav.ama | 2,112 bytes | 65653ebf2a7ac8ea1e22ca7ed7b4f9b1014944e1f8a54d093144369b642b0fae
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-21m.wav.ama | 2,020 bytes | e16b0b08e69a506cbcc3d8b6fddd20c04bf1bea82de9d00330b950d4de038560
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-22.wav.ama | 2,592 bytes | 70cee8a952a8ce2acd782dc2033cad7dee015cfa1d8130e124c54541c7b26363
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-23.wav.ama | 4,648 bytes | b6289c684888654f3b0e71859b464fc0908ce7c0b8ceefd292344aba3f2a5538
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-24.wav.ama | 4,404 bytes | 8e610f5063741e1407d1c3bf035d3f256808e1463dcf2d8a828132bad5434b80
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-25.wav.ama | 4,020 bytes | 8d5d3d0eb6280eb17dfd23cb0cd7695634f54cb737b7e5df3325080d9da56433
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-26.wav.ama | 5,776 bytes | 5ca4bc02681870393cc4ab9ba5aedeb6c7bbec0abb6485f926e5730253dd168a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-27.wav.ama | 15,964 bytes | 70a4b3836b9f60de5df6d11929408e9881d720ec2d432cb383ccac3431838fca
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-28.wav.ama | 12,036 bytes | 6e44edcd4bda250901e4f81097d09831afa07dd1041a1f3337933e081c7cbd1a
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-29.wav.ama | 2,888 bytes | e870e45e66f4230aeeb17d2693600ccf5930ad2d128b4ee1dcfe1a98034e9f01
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-3.wav.ama | 72 bytes | c94000af1c423e0fe14a847aa6c4c9bf8a522a2f98aebdbb7827ec22e911e378
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-30.wav.ama | 864 bytes | a0f9c1b24eda5a3b62f63106fc26ddad37adc84e4df093601ad0ed65255a8b85
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-31.wav.ama | 5,004 bytes | 38241106ebbd54528a751b89c569cd98c52ccdc53329acb8f163cf0ce06fbc0d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-32.wav.ama | 3,672 bytes | 9c0004128d1ab3989630a1505fb32b3e5b5e458e73dcab61720d8c26a0ff2258
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-33.wav.ama | 5,944 bytes | 92f099fab0842509da9ca5d54e7746690654375bc6918bf9dcf3f2dd9db39c38
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-34.wav.ama | 4,944 bytes | d99cdf73c4059a9c4dc17c29a061cb186012b852a974c8eefab28b1a053faa22
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-35.wav.ama | 8,116 bytes | a2783ec199e44592487502977a2f4a9dcc391a6f9cad1b78754137321bf975e0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-36.wav.ama | 4,196 bytes | fde6629b1708149efe9379173bbd8ee31bbd2819797a4dd95044602d35f153f5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-37.wav.ama | 3,024 bytes | f4bc2f21cc2f89ff80a511592c7f462f645d772ed463535ffa3cb22391fa2652
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-38.wav.ama | 2,308 bytes | 5c00879c4780261328e8cf5f325d6df28f77e295dc020c71e70b1c90476376c0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-39.wav.ama | 3,368 bytes | 99940c14afb720fcff51701e9386e52180040029f5bfae3f8097e02e065dfed8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-4.wav.ama | 3,792 bytes | d55353bd99b4e96a947800b348677d0956d09696e5e2c7a5464737856b745890
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-40.wav.ama | 5,616 bytes | e899bbacd4d2c025ba175cda1fd9e8c8ca7fba1d9f08fd104eb5d990b6154433
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-41.wav.ama | 3,260 bytes | 25e7079e73e27f10356291fd373d52443cd5eddd9543865cb25fce1a19757693
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-42.wav.ama | 5,300 bytes | bab3f1e53d638bf4917250f6f7b7de1d569a2ec0e2992f9711c10ad56d5532bd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-43.wav.ama | 5,288 bytes | 99fe08560e8e4e07c858e44f571786cd9713fb82e6b7a719e3f151c78ef831f4
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-44.wav.ama | 2,524 bytes | 550e730fe133d3dfcf4e2b31633117b636844bdc2efc7e551720a88e9940df24
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-45.wav.ama | 2,716 bytes | d40744e2080fef29f6720cea70b941bf224fe790ef5c7e9b92c7045cd5f8f21c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-46.wav.ama | 23,576 bytes | 364e1264a58c33621267d787eb8c24ecf3cc1903c4fa3bc67db838b87fa94794
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-47.wav.ama | 4,944 bytes | a9dcfbd9b096ed4e4bc1de982a766f392ed970b41ac9de6b00ef8a659ca80175
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-48.wav.ama | 5,580 bytes | 7b1eb4f5d5b9dcb9eda4fca951e36b25127502d97ed87de2b8b499fa73d6912b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-49.wav.ama | 20,848 bytes | ae1db04e718b8acf89ac820d17878ce31125d98f787c5a08884e0de31dad8a42
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-5.wav.ama | 4,692 bytes | e37037d8795fe6c1495196e64a988f2231e447ca10ac9a0bb2851c7b66337d1e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-50.wav.ama | 2,064 bytes | f4563538225a6199190a65501ccd16f40d19ad37d2d5a0cc523629c5caa665f3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-51.wav.ama | 3,792 bytes | 396f79ad15316801e305f4f68df11628dfad1190f56f10de0ba04ab1c6fbc523
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-52.wav.ama | 2,732 bytes | 42242f9197ecac691f191a0d0c05f6f217ae08f4e7300ad55bc2861fdf3cf809
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-53.wav.ama | 4,632 bytes | c17b5c7bfc929146db388cc389777617acceab73b86ec7294fcf2f69f8892fe0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-54.wav.ama | 2,372 bytes | fa490809f5c1fd3050971f0ee67ea532a801c0f9d6b4118e03d11c44b0953a75
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-55.wav.ama | 2,816 bytes | 1f51f3041e0a5a4ea0f4897393fa4c2aca5e279fb253c51a59eeaebef5864912
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-56.wav.ama | 3,928 bytes | fd49f04059f722f8fc422506cff0b6303432abd9253c7009993cdbb829b78f3b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-57.wav.ama | 8,724 bytes | cc77eb10e713e7bd81309a8537f420e43600859b3281e7c87b6fc9a763801622
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-58f.wav.ama | 2,424 bytes | 40acafba2eb55491b4b9952ff2521f4c2f1ab8e6418be59146c2a19b9def3bd7
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-58m.wav.ama | 3,260 bytes | 31485f79be4887f820317728da3ffd14e07ff6775ca76b9ac4f678ab4ccb65cd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-59.wav.ama | 2,188 bytes | 63ef5a300fa3a9bc71af365ae7b5e44e07287efaf18fc4fcd659509524e110e0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-6.wav.ama | 18,236 bytes | 9b5beea903f8a2d6a1a7a9686c1ecbb5c7bb03afb75fa1b77532434b504e7165
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-60.wav.ama | 3,292 bytes | b3a02bb7a0069f26e9505d50ffc3c1033b3a42aab236e99a3db6b440b60f6f46
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-61.wav.ama | 7,040 bytes | d054bd1a6cde77422ef3f999cac819af7c8c82630e7c8f205619f6e6b4e7e98e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-62.wav.ama | 4,408 bytes | 640225deb02283c224d87c30659900e5e43cbf5456e9f5fd829d7ff392ac1578
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-63.wav.ama | 2,664 bytes | 16b41cd195824c9cfa8c01447c04cd7a3d5ecf5e959f74c4e0f61a0ba7e72bf6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-64.wav.ama | 7,108 bytes | 5b130f3ff7f8103577e4751edf9644e349512e4a91c590a73ed3f04c0d25e032
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-65.wav.ama | 2,428 bytes | 2c882f50957fbaaa6050fc86c4086ab3333a7a9c8ec9870ff83b7dfddf74dce0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-66.wav.ama | 11,476 bytes | c2e857a751756e4b65f4ba147a4758b7261a45688398ef482c2f209e8ebcd2cd
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-67.wav.ama | 2,868 bytes | 7106ed47dee566b13f76877ed8583c68d3f067641b73c8c9d2e6518dd2d57495
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-68.wav.ama | 3,752 bytes | 549c2b5bdc56086ab32d2e0ef4d0ffa9fdac3c1e404015a8a17da996fa86ecd3
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-69.wav.ama | 12,700 bytes | f83089425a482912ba0340e077a6618ff4feed2d51c2a5924383fc31ae3d3552
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-7.wav.ama | 2,396 bytes | 064b0192b8f83765bd6c27bfda6010d14abf906f1bafb52294cb61700edaec91
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-70.wav.ama | 4,380 bytes | 7144225cecbd54d30627e559c9a483f0e698ae23a882f985e8b4e3362b0a96f5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-71.wav.ama | 3,520 bytes | 65f311ece95eaf07e3af204571c71a9e7616ad695ed0b575e3c21e9736c91156
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-72.wav.ama | 5,108 bytes | a5e2fee073fd065e3f7e0c99f4f53c1db086c7c862fbfcefec4d0e6ec9bcc002
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-73.wav.ama | 5,276 bytes | fa78d91f5a70df1515a48faa50ded970baa01de55237458731c7e3dda285982c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-74.wav.ama | 3,272 bytes | edd248162a57d27deb16e67725d80cbfe3f42d3b99484bb2f176145301946f7c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-75.wav.ama | 4,116 bytes | cce36576ed88bb2895504b53566c893e66642dc3c98765011c3d114d5eb47a5b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-76.wav.ama | 7,956 bytes | 4903e056cea1b91d39ffc23186ed0b98825844f30040da75a5e921228a8cb8d1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-77.wav.ama | 16,240 bytes | 0ec1c6cd58472a35625cd9f7b3be4115c79d938e1b4d4297a1645cab37555035
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-78.wav.ama | 4,880 bytes | 09a0299e681049b07ee17e06fb75c371377f53aaa246e3e35007c794ab59428d
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-79.wav.ama | 1,516 bytes | 8dfaedc1068b109d1e321ec7b953e5e63d6dbfdabad2849de9f17d04a90669f5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-8.wav.ama | 5,572 bytes | 40f487492003e9d1248f2f93b6d0059208652398312de0d7f5fe91d36f574dae
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-80.wav.ama | 15,044 bytes | 05d1ae1667b5ebcbc9d5dec2517cb4e976cf26807b61c1953c04c62b54f22540
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-81.wav.ama | 2,112 bytes | 224f12f6077848f94f3272654131967c968f2e9bc21dc825ae085683cc03040c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-82.wav.ama | 2,732 bytes | 152cd2b97d260f1e5ccbaf7c03f8be0b4aedd801a2fe58043ff426e549da22c6
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-83.wav.ama | 3,604 bytes | 45cc9f6477f16987204fc51b85d41e057962ff1a108dd297b959de1aab6b5d82
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-84.wav.ama | 11,524 bytes | 7dedd3099c4e3dbeae8bece33fa1b3042b58eb98b1c7cc117e91462d84abeccf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/21-9.wav.ama | 9,392 bytes | 9e175900465dd90415e97668a9f674eaecd6c285c17ccff2374bf1f3781d50d5
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack0f.wav.ama | 1,320 bytes | cbb80232095080dc14147364fdf5934b3efc5100fa863ad3fc4d3385adbcfabc
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack0m.wav.ama | 1,544 bytes | ceddfbbc5c54023a89d53c938267a87b5ea8d1844f4fa919ee022a4fbe3d0d2c
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack1f.wav.ama | 2,000 bytes | bc5d895f69aa6e79a1fc486a1bb2297b5c34ce0d535f0f131e2fdacca8bc327e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack1m.wav.ama | 1,512 bytes | 03f019fba32fcb1d250c92b2ede3abd5306c7a55da9f572911ecfae4a11fa798
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack2f.wav.ama | 1,260 bytes | 0151f7fd0c7d643eef5929232e2070ef07727ce4ad65c276f71b86ffae319e68
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack2m.wav.ama | 1,084 bytes | 59dd3cac591cc5ff5481ebbb138e64c3c5410e1a1449fad36d590cb803070eb1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack3f.wav.ama | 1,476 bytes | df73d216a23f581a32e56c194741e5357e08ff7776a526987794633202c13655
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack3m.wav.ama | 1,308 bytes | 6daf171dc2f270d901418275b1f464cf9b67577594c46fe4210181ecd88506cf
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack4f.wav.ama | 2,852 bytes | 1a2262d890a3bedf1a9a4e5fa7f8acf4e8f82e3f8b1e5354823c685645ec66e8
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack4m.wav.ama | 2,548 bytes | 88e4edd7988e7c4112864bf9b09e0c42b069254dd7cfeb4a98422a9d6a149c19
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack5f.wav.ama | 1,804 bytes | 99334ac436499d3e2a0babc42a94014ee0ec62734010230658170e3c61a42b89
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack5m.wav.ama | 2,712 bytes | e8b7fd31d1bbebbf40054ab905ecccae6b5be27dee97e17466b60a302f750f71
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack6f.wav.ama | 972 bytes | e36eb4199cf54016ac552887f96d5b0797d063d9260b5a467a1ac922275df472
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack6m.wav.ama | 952 bytes | 6d1436d69a60e21dab499820ca83b21847d7d912b3d5e847ee7d867845f53ce0
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack7f.wav.ama | 2,380 bytes | 73570f881c29a09aabfcb95a95563158b8a5a66ae21af42a60998f015b73c86e
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack7m.wav.ama | 2,620 bytes | 1cee1278b31989cbde7fdc41ff9def9abcf7c32feaa8e62313d4c6334607382b
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack8f.wav.ama | 1,548 bytes | dbcae4376ab8d1f3429309d8225ab3570eb52c92da9eafd1bf0cbd4b280075a1
+- net.apex_designs.payback2.apk!/assets/Data/Speech/hijack8m.wav.ama | 1,964 bytes | b11191ce77cfe6f985add2fe98bb838f9d47b107026871f4283094f78a0916b1
+- net.apex_designs.payback2.apk!/assets/GpUEx2YyMaedrcA3 | 175,057 bytes | 80004007d5964e7e2f91373736894a01154513ff52a491331dd7e6d0b5bf93a3
+- net.apex_designs.payback2.apk!/assets/KKXmJoNUhroMuk6t | 260,072 bytes | 10fea5a5db9bc13667b409bad73b6ed8ccbb06d2dc8255817e0b0c6536781ca9
+- net.apex_designs.payback2.apk!/assets/KlJ25nIyYkkbIVYZ | 162,373 bytes | b0911714b3c887ab73c7552c19c9709e0fd6e7a9f8a1193753182346ac7f2d6a
+- net.apex_designs.payback2.apk!/assets/OVHLqVeQ2RvDZdno | 175,811 bytes | 4d31f7ff68569ee450ffda37741fae568f34101bc350f72d4f050e697c3b2f65
+- net.apex_designs.payback2.apk!/assets/OagzYayjE0er49xg | 158,809 bytes | 35a3084ba65de00adde238c69095dc360b3660047f7d72895ef14444b35deab0
+- net.apex_designs.payback2.apk!/assets/PubMatic_Logo.svg | 3,515 bytes | f987a1dc502c59939fb77904d5117835c3ecdcc3bc58406caac5b942ae966b46
+- net.apex_designs.payback2.apk!/assets/RLaPHLKUjvN1KkFo | 164,669 bytes | a8439fa870613c98c1a4d96eca5b187c7b42a4dc8d9fe9a172d3f8afd8926583
+- net.apex_designs.payback2.apk!/assets/SAhjSPa1IoCYwGze | 167,100 bytes | 5cc2adc56b0f74350b8ed0ae3becad2577d351c98fac4b89eb47f0ca2ec62347
+- net.apex_designs.payback2.apk!/assets/T5wpohj6DsK35CM6 | 260,501 bytes | 49fe3a196efca26fd418fd29efe81ad59c350f0e14feae4fade719285efe3dce
+- net.apex_designs.payback2.apk!/assets/V9k7OnzfYkikDz7Y | 165,561 bytes | 1bbde65875a05987d26f95d5c7cd933f65e057f81e2281373fd20ef7c4c9b768
+- net.apex_designs.payback2.apk!/assets/WFB9J8gsxFjc7Ian | 159,461 bytes | 220b114c090315a48c8fdddf5ca5309db6f6aab0f9b9621acef4023445cfdf0d
+- net.apex_designs.payback2.apk!/assets/aJvfrrMs35jGqAvQ | 124,111 bytes | 2ea484f49740c221852ad2f4c990ac91f0453ef315906c85dac2caa1a793696b
+- net.apex_designs.payback2.apk!/assets/ad-viewer/omid-session-client-v1.js | 68,100 bytes | f15e5ce012c87bd32c15d71d2fd0b954b9b2fd9d5818d817b3820af3d93d5a35
+- net.apex_designs.payback2.apk!/assets/ad-viewer/omsdk-v1.js | 43,924 bytes | 896cf905b2b562818da58e19e25b525083f18638f6b9b0d7c6aea411a9907585
+- net.apex_designs.payback2.apk!/assets/akoLDPSL3g7YTmcP | 165,112 bytes | 032f1b4b42218a37ee8eca4f10e21e5d99f6ee2d69d04e2c24266e69de800333
+- net.apex_designs.payback2.apk!/assets/cxQY6TavEPm5Ybjo | 169,371 bytes | 3dfdd9fe7f3e78d3c2b8c54d1f1dbd8145eaebe0ffecd6a1ae824e71b2eee13e
+- net.apex_designs.payback2.apk!/assets/dGAJU2b0o8vApg7g | 384,167 bytes | 17efc48f1744366ce9510021eadcd0b877ce8c91c7c78fd604e7feaa46e4e278
+- net.apex_designs.payback2.apk!/assets/dexopt/baseline.prof | 2,070 bytes | d1292ba1be4d90ffdceeadfe0ab6349a79e8d5e62a2b6ac85289b862ffee0a30
+- net.apex_designs.payback2.apk!/assets/dexopt/baseline.profm | 347 bytes | 8993ea927e3031887b82b2787c33d447715c0c93c64f13751252672bcb8d48cc
+- net.apex_designs.payback2.apk!/assets/dic | 4,016 bytes | 08a598423c6747c3c23fffb2fb12c2c3cf611986436a367d99b5acca3e6590c7
+- net.apex_designs.payback2.apk!/assets/dsa_page.html | 13,200 bytes | 08f5f333e6f43af847243c14f15895d09fe210e2212b8cd6fb31ee26fe457866
+- net.apex_designs.payback2.apk!/assets/eDRMh2uKStiX7spe | 165,639 bytes | 77cdad238316542ee4606ae41ac9093f8aead42550c8bf4a210dc01cde310172
+- net.apex_designs.payback2.apk!/assets/g8fBmddrdYQvhbEY | 168,952 bytes | 76ff8a181136d03d09058044c4f5f29f0cbc2256252655a1ecc7b730abbf4b04
+- net.apex_designs.payback2.apk!/assets/iH83G536MOYGJFsh | 164,778 bytes | 826d20e1501e6c9a0d24293be86744c51312125dac3893851ef816271e35f4c2
+- net.apex_designs.payback2.apk!/assets/iads/controllerVersion | 4 bytes | 90e855751509be9e52994273c9fcd5326bb2588d3fe93e9c2e45ae542124ff2b
+- net.apex_designs.payback2.apk!/assets/iads/index.css | 22,373 bytes | 3718103d1ff40e2aed9f6f81325b1498c1e827b46784d3eb5bc7bba1b40db525
+- net.apex_designs.payback2.apk!/assets/iads/index.html | 599 bytes | e513631c4c38eb9b41dc775b773954f1a0bc2524b4609bc1f5b29a3b3c1583de
+- net.apex_designs.payback2.apk!/assets/iads/index.js | 861,122 bytes | 40407a81055c1901152e7ca35360e9fa439031f68fc87a815eead64a8706b24d
+- net.apex_designs.payback2.apk!/assets/iads/mobileController.html | 37,282 bytes | 2c2693229d5df4d4bd0136049c64d84969ebf6f94a32c00e1d1b4cc43b9c07e6
+- net.apex_designs.payback2.apk!/assets/iads/mobileController.min.css | 8,108 bytes | 900c64fe65c24f082c1f0c31f76cd456a83a92b7ffccd07e0597278dcc864ac3
+- net.apex_designs.payback2.apk!/assets/iads/sdk_controller.min.gz.js | 566,126 bytes | 4bdb1cb2b25dc6f413f141267d14f7619c14679f8f1439e041d2b389b02dd39a
+- net.apex_designs.payback2.apk!/assets/oauth_consumer.properties | 1,150 bytes | ef7706bee77406a43eb1e7aca7d742a12cea41c98c58d1cf35d95821dd8efe88
+- net.apex_designs.payback2.apk!/assets/omsdk-v1.js | 49,723 bytes | 94e74613868bed3cdd027039bcfea4d90402a2f54227e19725451b61196cf895
+- net.apex_designs.payback2.apk!/assets/openwrapsdk.js | 6,119 bytes | 4b8fca1fd07a48bb2e9b96dcdfb4f3d5b631b9d03a08ca4009de11bd3cbc3680
+- net.apex_designs.payback2.apk!/assets/pob_info_button.svg | 334 bytes | 98cbfb91602d783f26aa549a25202aa28241e77102e5f1954bd25d97fe7ac6a2
+- net.apex_designs.payback2.apk!/assets/pob_mraid.js | 30,449 bytes | d5cd369bddf7443540af107429e2db192eae84cf6ad7cb35337a193b1b26a103
+- net.apex_designs.payback2.apk!/assets/pob_person_button.svg | 643 bytes | e26ffd2b28e64b05a697c0d1ce7266947786c54674659c8cb26fa1c061c933eb
+- net.apex_designs.payback2.apk!/assets/rQGkfKXU7A04xDiY | 179,303 bytes | 4b3b7a0847623e78fd8b9f0332813bb230cdc7ed5026dcc21bb67ad68101a14c
+- net.apex_designs.payback2.apk!/assets/sRRYPUPTNpsDingG | 165,358 bytes | 8346f6d59dcdc8563d1bd8956c1e5064e163232881d237eeaa9030e0e6fdab4f
+- net.apex_designs.payback2.apk!/billing.properties | 50 bytes | 889731fed6ed2cf88896be49cb8d153cef6e45b28ab4c8dcb63126e7e0e9cf1c
+- net.apex_designs.payback2.apk!/classes.dex | 7,560,920 bytes | d3c957f659b13299aa9fd7dde0f38db6caee75b9a9ff605ed9b433091af3a181
+- net.apex_designs.payback2.apk!/classes2.dex | 3,248,452 bytes | 5762e9e5ee0f4bbb0cacd53491317bbc24c96a83d7cc3c422f036c86db247a52
+- net.apex_designs.payback2.apk!/classes3.dex | 8,065,264 bytes | e0dd391a8daf7cf187edf9b14c66d7f616a1f96cd6abfc2aef13f97608caddc7
+- net.apex_designs.payback2.apk!/classes4.dex | 1,994,932 bytes | 7fd8c2739133d7527366aa31746be2198a4668a370d02a0cee8addb815d17a02
+- net.apex_designs.payback2.apk!/classes5.dex | 160,020 bytes | fe7ab28fa35b1b0dea712c3a9dc6ad958fa0628ae5f4ded73afcd63f3bd3d644
+- net.apex_designs.payback2.apk!/com/applovin/shadow/okhttp3/internal/publicsuffix/NOTICE | 218 bytes | 8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a
+- net.apex_designs.payback2.apk!/com/applovin/shadow/okhttp3/internal/publicsuffix/publicsuffixes.gz | 41,394 bytes | 9af43e9995ec749e7a30eec4e5a87770d7e2027847084a07cca82060eff0c791
+- net.apex_designs.payback2.apk!/core-common.properties | 58 bytes | b5153b8b6a843b0124253522a2eaba79840c92803d67cda1ccdff6b86e9a2eb7
+- net.apex_designs.payback2.apk!/cronet-api.properties | 60 bytes | 7b19acbf7bb42553776e2f261fef995f9e522f51b7bccc155591dc7606f80c92
+- net.apex_designs.payback2.apk!/cronet-common.properties | 66 bytes | 82fc2d6afb86143603c692f1af97b96def52efa4dc0ad63fb6b007fb9c1b42f9
+- net.apex_designs.payback2.apk!/cronet-fallback.properties | 70 bytes | 9329f636488fdc98c07fe0f474d78cad3a29426894638e5abc0193a25ec3d5c1
+- net.apex_designs.payback2.apk!/cronet-shared.properties | 66 bytes | 79ef11ecdb932986d3f83965f3092c32a1f53a29d7b3ec65c046c0079abfc94b
+- net.apex_designs.payback2.apk!/cronet.properties | 52 bytes | a488e54b7610d08ef9fe9b6b8227870b82967ebdc4644faa7a273b1ff24dbd80
+- net.apex_designs.payback2.apk!/firebase-encoders-json.properties | 82 bytes | 354e4def95204eb991b805e8f8e2319651e0ed590d1ad6ffe8a5cd4b9ec65db7
+- net.apex_designs.payback2.apk!/firebase-encoders-proto.properties | 84 bytes | eba792be6ea03f3b6d68eccfd25f3f53a0767657ec12b1b90996b5d5b34a9688
+- net.apex_designs.payback2.apk!/firebase-encoders.properties | 72 bytes | 527438e526e7befb6c04dc394f4e36824a11019c7d6d687c2772a435d22c0e9f
+- net.apex_designs.payback2.apk!/google/protobuf/any.proto | 6,154 bytes | bcf5de6ce463b1a38ff76b77955aa7e580b4ec12af34a927b1d45c9efb0faf66
+- net.apex_designs.payback2.apk!/google/protobuf/api.proto | 7,728 bytes | e1745f7d6e9953f624b027b37da29ffc6521c45bce9aa96f39666748879fc915
+- net.apex_designs.payback2.apk!/google/protobuf/duration.proto | 4,892 bytes | a3f7301ff2956ec2e30c2241ece07197e4a86c752348d5607224819d4921c9fe
+- net.apex_designs.payback2.apk!/google/protobuf/empty.proto | 2,363 bytes | ecef3d54cc9e079673b9816c67bac770f7f3bf6dada2d4596ba69d71daa971e6
+- net.apex_designs.payback2.apk!/google/protobuf/field_mask.proto | 8,185 bytes | 17b0f342cc3a262e317d56884f3f575afbfac512ad0579349cc7450e41f26891
+- net.apex_designs.payback2.apk!/google/protobuf/source_context.proto | 2,341 bytes | 37d3401de89af1d1496fc949924a5f2011bd2fadfbeb0da1caa277159a96776d
+- net.apex_designs.payback2.apk!/google/protobuf/struct.proto | 3,778 bytes | 1bf07ba8b9a24e3a0390dddac3ad0db41c63287d252788b02398220b9abc900f
+- net.apex_designs.payback2.apk!/google/protobuf/timestamp.proto | 6,449 bytes | 14052c6042c1dd2d0b50245f2812eaab6eaf82db0b6e8ce483eae527f73b6ee8
+- net.apex_designs.payback2.apk!/google/protobuf/type.proto | 6,367 bytes | e230e0e4aeb87c95e9f1c6acbfc0c713db3f88094f149b154717a51d020f750b
+- net.apex_designs.payback2.apk!/google/protobuf/wrappers.proto | 4,044 bytes | a26c1d6ec73a592ac31796289a61ceffe2db2453ff427dfdd7697aac50844280
+- net.apex_designs.payback2.apk!/hsdp.properties | 44 bytes | edb8415c08386ff0f8fc7443abc36684a6cd3559477b2d7ddf7811ee6d8fe9ab
+- net.apex_designs.payback2.apk!/httpengine-native-provider.properties | 92 bytes | 92c5e3e97fd0dac93aa56e52ce98e596de5037df15735c0e9da168f9b3832b4a
+- net.apex_designs.payback2.apk!/kotlin/annotation/annotation.kotlin_builtins | 1,006 bytes | 5f75d4352e432664b2a235c472b991cf88365c73f5fcb5e1f9cc2cbe4b410abe
+- net.apex_designs.payback2.apk!/kotlin/collections/collections.kotlin_builtins | 8,308 bytes | 0e654e03a38e119de0f4d11633711bd57e1e8b1a876eda74a90100a2a6e7daa4
+- net.apex_designs.payback2.apk!/kotlin/concurrent/atomics/atomics.kotlin_builtins | 2,674 bytes | 955035527393d165a22da4cb9d992f42b4a30b6f070918f3e2b1f2678f83cc9d
+- net.apex_designs.payback2.apk!/kotlin/coroutines/coroutines.kotlin_builtins | 137 bytes | 98ab3a3c18fcb237528dd63fa489815c583e1d6c13debd2a27ac6d74ccf8717b
+- net.apex_designs.payback2.apk!/kotlin/internal/internal.kotlin_builtins | 590 bytes | 64712f94840e6b3f8123f522f32d08c46f083d87c312a74901f7c00224de775e
+- net.apex_designs.payback2.apk!/kotlin/kotlin.kotlin_builtins | 29,399 bytes | c4240215bc20e71b01cc62b43edebd02749b3249d7daa8e7f1dc1514f064c274
+- net.apex_designs.payback2.apk!/kotlin/ranges/ranges.kotlin_builtins | 4,184 bytes | f9d35b836ccb5380803aab5e6c76d708b1536fc6c82f27185e8cff5913824e1c
+- net.apex_designs.payback2.apk!/kotlin/reflect/reflect.kotlin_builtins | 4,827 bytes | 23ecbc7cbb354f31ba37a1be1793d3bb53c00c92cdcf3867759d09d938a1d7c3
+- net.apex_designs.payback2.apk!/okhttp3/internal/publicsuffix/NOTICE | 218 bytes | 8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a
+- net.apex_designs.payback2.apk!/okhttp3/internal/publicsuffix/publicsuffixes.gz | 41,394 bytes | 9af43e9995ec749e7a30eec4e5a87770d7e2027847084a07cca82060eff0c791
+- net.apex_designs.payback2.apk!/play-services-ads-identifier.properties | 94 bytes | bacaf6149bdc30c0c2227e29957b33ec9a2b3c40cdc4c5e887e715da11fac22f
+- net.apex_designs.payback2.apk!/play-services-appset.properties | 78 bytes | 195c8fe12d8026f36f2baecebd8fe1722b0a85fdedd5bb59c9352f2ee18eaa8d
+- net.apex_designs.payback2.apk!/play-services-base.properties | 74 bytes | 8d3f6754abfac37a2cd34b08b4c528baa8754ec9ff59878ef3d4ac6b01f4d58f
+- net.apex_designs.payback2.apk!/play-services-basement.properties | 82 bytes | f104c265304c046ad9ba4807df8a0537204caf35dae11cc090cd8a34be6ee1da
+- net.apex_designs.payback2.apk!/play-services-cronet.properties | 78 bytes | b9a56ed44fbcff953fbe59e6cf18acd1a17f4b7dcfc5556e91d2c31d5b400d7a
+- net.apex_designs.payback2.apk!/play-services-games-v2.properties | 82 bytes | 7fb940df54ac43122de4846ee7f7f29ec2106a4b9b1b559d3b070aafb1b929c4
+- net.apex_designs.payback2.apk!/play-services-location.properties | 82 bytes | 5a9000798ebe4c56312d24ca3a15ea4f59868b4b77eee126b666d6b7991d5acf
+- net.apex_designs.payback2.apk!/play-services-tasks.properties | 76 bytes | e82b1e7f5fbe3788895488f92aee879f1c431fc100fc7f337d429f213971dd88
+- net.apex_designs.payback2.apk!/res/anim/abc_fade_in.xml | 388 bytes | 3067b94eebe8ac9e3a45599822f99d807d712f424494e9fc9cdd28cfb6bdae6a
+- net.apex_designs.payback2.apk!/res/anim/abc_fade_out.xml | 388 bytes | bbb0848d98a57a7d05ccddd0311383eef9842d3b1a8c361c429fa060de6f05b2
+- net.apex_designs.payback2.apk!/res/anim/abc_grow_fade_in_from_bottom.xml | 852 bytes | 6617150e65368e03ae9b705f29c3fb6c04ed6e978825ed2aafe2bc27d5efe28c
+- net.apex_designs.payback2.apk!/res/anim/abc_popup_enter.xml | 508 bytes | a2941ba3c10cfb81f9c557be7eb07ff2bc2773b6203fe66a1641023bce9831cb
+- net.apex_designs.payback2.apk!/res/anim/abc_popup_exit.xml | 508 bytes | f25d4b975aa08551a2dffb0973bc62feb636ddfe13a5a5aa4558e425d6c14489
+- net.apex_designs.payback2.apk!/res/anim/abc_shrink_fade_out_from_bottom.xml | 852 bytes | f56413261b7d8538a0519cb45b797eeb096c2901475644b62ef2c2e8333cb50d
+- net.apex_designs.payback2.apk!/res/anim/abc_slide_in_bottom.xml | 396 bytes | 486ad705ae37ff41dfabc952fe5f288e5c7bad1d8ddccd37ab09f26d355415a1
+- net.apex_designs.payback2.apk!/res/anim/abc_slide_in_top.xml | 396 bytes | d60b273289d358f2b3eea13fa097b1cf2198eb37517f7dc9c312ed3e2b465256
+- net.apex_designs.payback2.apk!/res/anim/abc_slide_out_bottom.xml | 396 bytes | e0259df82b318cd7d095daae2cb3d4ee6565adefd6def8c11675649f63717ee5
+- net.apex_designs.payback2.apk!/res/anim/abc_slide_out_top.xml | 396 bytes | 0a61ab9fb3d5a2256eb81bd9e63340da925695b00ed53030abfb31d35bd384df
+- net.apex_designs.payback2.apk!/res/anim/abc_tooltip_enter.xml | 388 bytes | e9712c59488d61f80986569852d2c6403dc19ccb8f245599383d614e251e5fde
+- net.apex_designs.payback2.apk!/res/anim/abc_tooltip_exit.xml | 388 bytes | 60a57d5a332e59929fb2de7299ec2c6ec0a57e305c5131c947daa5ae6125c36b
+- net.apex_designs.payback2.apk!/res/anim/applovin_slide_down_animation.xml | 464 bytes | 3c28995c72eecdbe2efebf365569c2e40d07949b9005647694b200b6f24e3caa
+- net.apex_designs.payback2.apk!/res/anim/applovin_slide_up_animation.xml | 464 bytes | 1ebe980ee33ede0db9187eac289b15a3b76a4ff44a21a633ddb3fbfafe4be7fc
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml | 2,124 bytes | 2d27fd6517f1de6cf34e19cba2917fb28750a3c6bd5ad365267c416aa13489d6
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml | 2,780 bytes | 9ab7efb5c7f05c543c384e9f2f04686298dbe1586d469c86ca258e7074947527
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_checked_icon_null_animation.xml | 1,196 bytes | 6bd6c250d723381fc0d9928593d86103e7c2bf09c786349566d935d2327278b5
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml | 2,360 bytes | c87557437f158ce5f53183874674d2571a99e85dcb13ed46d6d203975b3dcbff
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml | 2,520 bytes | b880f31abaed0e63e6501ae40b408503f16050ada7033ed2d51de3078b603733
+- net.apex_designs.payback2.apk!/res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml | 1,196 bytes | 991d00a5e4ee0175396e37be6d4382e6552f502f4113cd8c420969b6725ebe69
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml | 1,656 bytes | 89ec2b3c9369e347bd6d77d4ff1be743ecbd955193cc00b368744f58e9e2e626
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml | 1,656 bytes | 395187ec66f1a9eb1c045bcfb5b0a07feb549315570423d4f3c4c93a997bad66
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml | 1,028 bytes | 61511d9fd55b6ccae13b40372adda829d4055fae6f5f5ee1746151f2c9d4208d
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml | 1,656 bytes | 65c5564899708a0935601cfeceed1ab2d7f300e9872ccaf663cede054cfba298
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml | 1,656 bytes | 1cea1db278d3e121887fc8c12e14c0453d03880c3ab5f75b355964ad4ca36b37
+- net.apex_designs.payback2.apk!/res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml | 1,028 bytes | 88c140c333248314fd4ba90147908d8c6408cf56cbc029e7f0f55d5ef89d4473
+- net.apex_designs.payback2.apk!/res/anim/tt_dislike_animation_dismiss.xml | 352 bytes | 021809ffe9992272156e2d9c7a52ad8f1ca55fa2f406f3fb9956e3cf9d471bb1
+- net.apex_designs.payback2.apk!/res/anim/tt_dislike_animation_show.xml | 396 bytes | ba6f3ca6c26be969bbfe6b4592e16d954db973e6e089713872373b62c92a870a
+- net.apex_designs.payback2.apk!/res/anim/tt_fade_out.xml | 344 bytes | c4ed3269401816611675ea07b0f6007601d2f63ea639a88e04e19e01e7b799b5
+- net.apex_designs.payback2.apk!/res/anim/tt_loading_two_icon_scale.xml | 696 bytes | 439a065d7eb1f5a5807644f6934f36390f0b706259fc3b207aa8e6afe81115de
+- net.apex_designs.payback2.apk!/res/anim/tt_text_animation_x_in.xml | 684 bytes | 95eb29c089b8a133130e57f4b7db3fb5167f993f57e44296c4249522e9fa502c
+- net.apex_designs.payback2.apk!/res/anim/tt_text_animation_y_in.xml | 420 bytes | ced5cb3f460ef0ad5be4e6acb7152c6baf386d94564d9365cf18eae71ce2a9d4
+- net.apex_designs.payback2.apk!/res/anim/tt_text_animation_y_out.xml | 420 bytes | 4f225bf600d2b46bfe0536842a9c63829cdbe84cefb862563f3d89775de0719b
+- net.apex_designs.payback2.apk!/res/anim-v21/fragment_fast_out_extra_slow_in.xml | 364 bytes | 650c54c5eff734092ee09354ffa1d833931b7706f2797e801f825604c47c2dd3
+- net.apex_designs.payback2.apk!/res/animator/fragment_close_enter.xml | 1,128 bytes | c34665f78a114a43cf44eb755d3af6407a53ba290a762fb228501445776a00a1
+- net.apex_designs.payback2.apk!/res/animator/fragment_close_exit.xml | 1,128 bytes | dd7067040c6d85f6c983c3d8b22f5d106426269c0a4c2106151fdbc67114714f
+- net.apex_designs.payback2.apk!/res/animator/fragment_fade_enter.xml | 452 bytes | 0b51013fc0f5e916a727b75512c1ee9206178bd134509b7b4be6a397fa4d9a6b
+- net.apex_designs.payback2.apk!/res/animator/fragment_fade_exit.xml | 452 bytes | 440c234ca8a09188ec558b13771cb29c2da228956bfb58bdade5c1770384acbe
+- net.apex_designs.payback2.apk!/res/animator/fragment_open_enter.xml | 1,128 bytes | 10bd42d08854791270166ed17bce9f84bd88b8a3966a394f5253989baf1e99ea
+- net.apex_designs.payback2.apk!/res/animator/fragment_open_exit.xml | 1,128 bytes | 2f4322aea6d058a70b45eb06d79173c35992131c07557254c30a9ddd97f429e9
+- net.apex_designs.payback2.apk!/res/animator/pob_progress_animator.xml | 496 bytes | e226912eeffb3982b1346d71991f06e28d0753333dc4fedd0aaeb6775c982069
+- net.apex_designs.payback2.apk!/res/color/abc_background_cache_hint_selector_material_dark.xml | 468 bytes | 157a79fc69cc99d0c8e0b5abb83675136dbd12fd1b38a98ed542aa17cad19b7d
+- net.apex_designs.payback2.apk!/res/color/abc_background_cache_hint_selector_material_light.xml | 468 bytes | 9a32bc7b6dc9fe51010152b4bfcecc3aaf328632f7788391a85a72e2e1383d41
+- net.apex_designs.payback2.apk!/res/color/abc_hint_foreground_material_dark.xml | 564 bytes | 44fa556d9f7dabc6ca75eb12f0b0b78a79d25d0ac576470fcf60224220fb7325
+- net.apex_designs.payback2.apk!/res/color/abc_hint_foreground_material_light.xml | 564 bytes | 15885d4ea69e9df14787589dda4181339b6f38995bb5f6af243f48447c5754cf
+- net.apex_designs.payback2.apk!/res/color/abc_primary_text_disable_only_material_dark.xml | 464 bytes | f44f833978edd555bea7b96ee800182eac5525f788299a73135961ead1c7003f
+- net.apex_designs.payback2.apk!/res/color/abc_primary_text_disable_only_material_light.xml | 464 bytes | 9ea794fb12e8c7fb3025ca6c91841c3d3b03443b5f67fce0117572c3a4519104
+- net.apex_designs.payback2.apk!/res/color/abc_primary_text_material_dark.xml | 464 bytes | 25fd2ff44db8a487165bdeaaa0c80b3c7e143dba23b4cd39a0a650954068460b
+- net.apex_designs.payback2.apk!/res/color/abc_primary_text_material_light.xml | 464 bytes | fdd614c111b976c6af07673d8385055a0bc9295b901b9cde3b31deacbbb30b95
+- net.apex_designs.payback2.apk!/res/color/abc_search_url_text.xml | 588 bytes | d43763ad211972aa21c3bda4bad44ef2ae9916183919a8a952aca618aa2a4143
+- net.apex_designs.payback2.apk!/res/color/abc_secondary_text_material_dark.xml | 464 bytes | 0fd1cd2480072eb6f83cd9c0ca9ed306dbb1287a26da4f9203cb62f2a62be289
+- net.apex_designs.payback2.apk!/res/color/abc_secondary_text_material_light.xml | 464 bytes | 04004f2562ecfba8370131d998bba1fee91c38a33a8b7f8e19f9980941e9dca8
+- net.apex_designs.payback2.apk!/res/color/common_google_signin_btn_text_dark.xml | 712 bytes | fe348f7f485ecd84af373f27c3007cde9f81c7d967082e9675f484ff57367e87
+- net.apex_designs.payback2.apk!/res/color/common_google_signin_btn_text_light.xml | 712 bytes | dff939e89b57606a52022dbae4df39f79a1ca49ca571c25d3e323cae8fcb72c8
+- net.apex_designs.payback2.apk!/res/color/common_google_signin_btn_tint.xml | 464 bytes | c230db3d543d322c35c60b744c12b0aa7526f1ccfffbb570caee6f47c99f9626
+- net.apex_designs.payback2.apk!/res/color/switch_thumb_material_dark.xml | 464 bytes | 2bf5e7058d6cecf6ef90a550a5a90e91d6421642a50809adb77d4805afc53aac
+- net.apex_designs.payback2.apk!/res/color/switch_thumb_material_light.xml | 464 bytes | f308ec917a9144115f8094ea9785ea3f9349802e8a7c2506043653d346bd43b9
+- net.apex_designs.payback2.apk!/res/color-v23/abc_btn_colored_borderless_text_material.xml | 500 bytes | 20de2cbdca4d71b6fb9380fc48559c392e67b32d6c04c4e2b68792506e8aa04d
+- net.apex_designs.payback2.apk!/res/color-v23/abc_btn_colored_text_material.xml | 500 bytes | 35f8dd73e67887c32be74aae11f9a67d779b33f72ea61312d4c439b8f73d5ca3
+- net.apex_designs.payback2.apk!/res/color-v23/abc_color_highlight_material.xml | 544 bytes | f4fc32482d9ac48cae681cd3e2a49cd06ca5b20ea9f274c6abde6044b015f5ae
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_btn_checkable.xml | 624 bytes | ba841d157387ec95161416624a168d666652da8ddabcbcc2e44e8cb251ebf85e
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_default.xml | 1,120 bytes | 1e56a4e8635a266a2c44b7d560aa28d822bf80d7e468d02610ab1d0fbb91c6a5
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_edittext.xml | 668 bytes | 2e2db65b75f5de1f1bdef19c86792dc46a1afb61cf4ea05f83eec2d7bf74fd33
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_seek_thumb.xml | 500 bytes | 74450bb693d3f4e4c32fc9317d230b82fef4a846932cdd4bfad78778457332c5
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_spinner.xml | 668 bytes | 2e2db65b75f5de1f1bdef19c86792dc46a1afb61cf4ea05f83eec2d7bf74fd33
+- net.apex_designs.payback2.apk!/res/color-v23/abc_tint_switch_track.xml | 664 bytes | f396879d27f40717e2b964cec2d2e7e2bfb30ead4be2727fc616113166490580
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_mute_to_unmute__0.xml | 1,904 bytes | 27cc9d28b21ab36da41d6848db9c2ced7d630f3d9574389615862d7b27d9b767
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_mute_to_unmute__1.xml | 684 bytes | b1a091f2c6782bac36066f0f8862e5c75d026d9bc65d24c755ce735097668e5a
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_mute_to_unmute__2.xml | 768 bytes | 532fc93352fd7505a396ef2c69664042f5d29d3c6be55b334cc7177c889bc753
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_mute_to_unmute__3.xml | 736 bytes | ecdaf0924f9a178dd7da7a92f59c8524da09147de527f8e664fd4534fd99c434
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_mute_to_unmute__4.xml | 748 bytes | 8dbb45decc6def4dcaf1b6174d6d07612482dc2c2b8d192db75e4966f25a2b19
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_unmute_to_mute__0.xml | 1,856 bytes | 15a69a62909c85d98ce8dbd2f61f8401010eb50a36a69674c1dc44dc16557d6f
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_unmute_to_mute__1.xml | 684 bytes | 7a7929be1a46d1f44d96fb89b4e843b725a53d42d0b23a7fbd4f4eb4f190fd09
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_unmute_to_mute__2.xml | 768 bytes | b9ef2fd03c49692eff474b21f32c311f429b107e1655a57ccfd5f8a8c4f80e74
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_unmute_to_mute__3.xml | 736 bytes | 2bc2aa3e10bc67cac241608112bf04ee2ba1c01491df6ae12bf29e56d71fe580
+- net.apex_designs.payback2.apk!/res/drawable/$applovin_ic_unmute_to_mute__4.xml | 748 bytes | 4951993d3c04e8a76516d0c0f7436c47597bc04a9b961ea052c758ff631a79b1
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_borderless_material.xml | 588 bytes | a57d579dccc11a8172becf70e5511678325605cad203f4998efb520c6e8e8ade
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_check_material.xml | 464 bytes | 7c1a13ce00e490af2d5928d30bdf8c51860432c31c168b635cc25cd4be229c48
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_check_material_anim.xml | 816 bytes | 68231e3f474b9d07d782216fca85e783020635e8b9601262e46627274d1ce5bc
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_default_mtrl_shape.xml | 932 bytes | 1d01514fa0d0288a479df7de733e970e0e0debdc997e8d4670fcf474219553a0
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_radio_material.xml | 464 bytes | 25da0b256b0db9bd8fc964b753f24586c1b2cbd610a9f8ef3b057c6257baf6f1
+- net.apex_designs.payback2.apk!/res/drawable/abc_btn_radio_material_anim.xml | 816 bytes | d5adc769a0942f1239095d6a48dc5690465f0059991309cf8a7e0243e68dae6d
+- net.apex_designs.payback2.apk!/res/drawable/abc_cab_background_internal_bg.xml | 372 bytes | cb486473bc0f7d6c90dea564fd61bb612496371b6b0bcab82b95a10cf70db41e
+- net.apex_designs.payback2.apk!/res/drawable/abc_cab_background_top_material.xml | 336 bytes | 1d6d789501f02c91bc839ae4397789fa88b2570d6a3250ac48ce3d7b6669b5eb
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_ab_back_material.xml | 692 bytes | 188358a8883654344b109c7383542eb6f2ff941df05e11503b69ee0d62e8ea93
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_arrow_drop_right_black_24dp.xml | 1,000 bytes | e4219aaa2e815c9ab88c1917e38adc7dc057e4e24e0551b325a662c1527ac447
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_clear_material.xml | 684 bytes | 17394b8363740978243d1d6a782cb48eb853b13044f5baedc575efd60cd4c1e4
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_go_search_api_material.xml | 640 bytes | 9f53f0cda8df61794ea6b7c77ed0bc66c110c1a2f295cfa079f57c28c4751ccf
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_copy_mtrl_am_alpha.xml | 756 bytes | 84dbdf78ad99472866fd7f9f40447fcae377c02e0780935987a960bdb6d69ecc
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_cut_mtrl_alpha.xml | 1,096 bytes | 30d56de8667e6cdeefb48d9a2a004b40520bcdbc65a7c0c843679022e17169fb
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_overflow_material.xml | 792 bytes | a852583bf7baf5acec24cbeed5733cc5a2df2b3753c56e9ef307a019a2ecc375
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_paste_mtrl_am_alpha.xml | 796 bytes | a3dbfe4e5cb06788f6d57bde7b908ec285643261bd21abf1ae7318d2aca1bc39
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_selectall_mtrl_alpha.xml | 920 bytes | 3816c83d42d23c0dc86b97f887b3152009180c452cf3bbe51abd6990d44529a5
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_menu_share_mtrl_alpha.xml | 980 bytes | 909f4468b73823cb500570ab47067a41b3730aac73729afdb73ea325d3dda04b
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_search_api_material.xml | 812 bytes | 77a5e9465d3e340ecc6783ba3eb92651f401b381ef71b87e0e79d8f1fe1074bf
+- net.apex_designs.payback2.apk!/res/drawable/abc_ic_voice_search_api_material.xml | 828 bytes | 05ee867eba04de5764abdcbf84f5b2abf53aee2c4e4cd5a0410412c96953ca1d
+- net.apex_designs.payback2.apk!/res/drawable/abc_item_background_holo_dark.xml | 1,012 bytes | 7fd593b9e002bc003329792b16e2849a33d1feb3fda2ef10dbb94ececd92aa96
+- net.apex_designs.payback2.apk!/res/drawable/abc_item_background_holo_light.xml | 1,012 bytes | 2f9e209b28b02e1389aa8b4c011404a446da10491c8b3d67a47eb74473aa82df
+- net.apex_designs.payback2.apk!/res/drawable/abc_list_selector_background_transition_holo_dark.xml | 424 bytes | 5012a3fad1d179003510b422d397952bee3476fab1dade6a722d0a7e13c0f7cb
+- net.apex_designs.payback2.apk!/res/drawable/abc_list_selector_background_transition_holo_light.xml | 424 bytes | 45ebbf82707897560ff04221b254215dafade4ce6216988305368cb334bb8ac2
+- net.apex_designs.payback2.apk!/res/drawable/abc_list_selector_holo_dark.xml | 1,064 bytes | d216d28bfdb77699ed0ca802572e49445fe845c3c88d3469353c45c0bba9c292
+- net.apex_designs.payback2.apk!/res/drawable/abc_list_selector_holo_light.xml | 1,064 bytes | 55733f09d7d9d4f0b3d796ea84031ade6ba182eba98364920d450b4145e0f44e
+- net.apex_designs.payback2.apk!/res/drawable/abc_ratingbar_indicator_material.xml | 124 bytes | 9b0ac791a3fa953e28b526e020fd2e629b40812ee1bc4693ff5fdfef15044202
+- net.apex_designs.payback2.apk!/res/drawable/abc_ratingbar_material.xml | 124 bytes | 9b0ac791a3fa953e28b526e020fd2e629b40812ee1bc4693ff5fdfef15044202
+- net.apex_designs.payback2.apk!/res/drawable/abc_ratingbar_small_material.xml | 124 bytes | 9b0ac791a3fa953e28b526e020fd2e629b40812ee1bc4693ff5fdfef15044202
+- net.apex_designs.payback2.apk!/res/drawable/abc_seekbar_thumb_material.xml | 1,100 bytes | 2fad151a00f891d650b888c6a2861eb3b4a5bf82f2755a9ab902565b5cc9c8d0
+- net.apex_designs.payback2.apk!/res/drawable/abc_seekbar_tick_mark_material.xml | 516 bytes | 965abe54fd42db2ee2e854b428b0ba1780d1d63425743c64ea7fc5cfa60d7ce0
+- net.apex_designs.payback2.apk!/res/drawable/abc_seekbar_track_material.xml | 1,408 bytes | bf5511f6d89586eae20fb81aab938cf3521719abb8083a0597675283a39e892d
+- net.apex_designs.payback2.apk!/res/drawable/abc_spinner_textfield_background_material.xml | 1,160 bytes | 204423d06819a819d12d0b8f5db352953a215fe4ffacb905a95e4e06731ffed8
+- net.apex_designs.payback2.apk!/res/drawable/abc_star_black_48dp.xml | 640 bytes | 74f13910c634a6b4730de4fa99c5a595cd4939df021fbe79a5a4f73f6094565a
+- net.apex_designs.payback2.apk!/res/drawable/abc_star_half_black_48dp.xml | 600 bytes | 05b5baedcd58fd995fb013f2067c87dbb5f9489d7935723829a8df803d507609
+- net.apex_designs.payback2.apk!/res/drawable/abc_switch_thumb_material.xml | 464 bytes | 357638b4bb9837a0b624c759a1fd00aaaec8268c813df5bedba3f4282a59654e
+- net.apex_designs.payback2.apk!/res/drawable/abc_tab_indicator_material.xml | 468 bytes | 0774a7e609941b8a3bc6a7daa009cea6266db51c052c88b8fafdc51fd328ad95
+- net.apex_designs.payback2.apk!/res/drawable/abc_text_cursor_material.xml | 516 bytes | e49a3d6549f8ffce9ef6716a1dce006f64797eaae60bc091b16c560e20ee59bd
+- net.apex_designs.payback2.apk!/res/drawable/abc_textfield_search_material.xml | 756 bytes | beffe587fc5c28bab667b5ef05a4a63e6e35dc2dfd9156bb875d36bc233aeeb7
+- net.apex_designs.payback2.apk!/res/drawable/abc_vector_test.xml | 612 bytes | b2b8eab570357610a73322e777914936a1eb6399ade30906783eae1a0d632564
+- net.apex_designs.payback2.apk!/res/drawable/admob_close_button_black_circle_white_cross.xml | 988 bytes | 429ffd1080df63da492852c5294efcc08e51906c3d57831eb05decdf3612d022
+- net.apex_designs.payback2.apk!/res/drawable/admob_close_button_white_circle_black_cross.xml | 988 bytes | 2f45007a027aaf6e12020aeafcccca3c26923445d54cb876c3397daa2f7de7c3
+- net.apex_designs.payback2.apk!/res/drawable/admob_close_button_white_cross.xml | 704 bytes | 532760d72a199c0736671bb9fc003cd305cdc874e4d67b2167fda5dc058251bd
+- net.apex_designs.payback2.apk!/res/drawable/applovin_creative_debugger_report_ad_rounded_button.xml | 1,316 bytes | 93cfef38e4f0916c13eca0a40f5e34b5625d8b14cb3e660264603e08e4f1ea76
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_baseline_add_circle_outline.xml | 724 bytes | ebf731fafe349383c8781131fed373af73c3e5c5fc8456fba4e421f9841b6e8d
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_check_mark_bordered.xml | 816 bytes | 8734147361cdde9fbf48e206a5b74e6b4232363f7816b1ddf8f7459a074ef47c
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_check_mark_borderless.xml | 700 bytes | 9a8c12f9b34a938246ae4d3dcbe11c6ccc0e87459bc702ca171a908a7e0ba819
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_disclosure_arrow.xml | 620 bytes | d38b9aa4851f22e62affecf9fa88deb8e2e848293ebbdb9a78ef767427bca8a5
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_adjoe.xml | 2,196 bytes | 3b7fe9294febf1ff7c196b72f8a25a2504eea7ac89209460ba6dd78eef0b1c23
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_admob.xml | 1,284 bytes | ba33d822f137b920b6cd31a518d69d91f90d0d8ac1312078f970ba062d87084c
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_amazon_marketplace.xml | 1,528 bytes | 22320efb35448341ed8429edb17c61c6e3632cef4254d8c1a5c4a89a8bd97240
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_applovin.xml | 1,568 bytes | 85de362c9ca30fe11bf2a376857eef7618162681d2ff6b947af4d43bec60dd35
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_bidmachine.xml | 1,184 bytes | 6dbd89fdff443ee360c3c953edd684422d4c001a1b103fbadb7f0da720adf11b
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_bigo.xml | 2,116 bytes | fea078a760350b0a982d700f75b8c11aa74d62f1767ce89d2136776505a7a1d9
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_chartboost.xml | 980 bytes | 6d089d6cd49ab65aa15f6c1aa910b98a32c3da184c9b99f96ffa8a5ea603a1b1
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_facebook.xml | 744 bytes | b92300e7281d8ddcb879931b65342c2139c187ef4b5aa72e8a94ce6319e0eefe
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_fyber.xml | 6,728 bytes | 4eb4dd41464438107528c4ade541ee20d15502c6ee1d1a2b05db3a0f71f8a504
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_google_ad_manager.xml | 1,824 bytes | 725de253f92b84a6a518faef9990e09d18d3ce22264ba6ee3e052b73d748705f
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_inmobi.xml | 1,260 bytes | 2ea2eead8c074cd8d89c824fd1721c046703fe4e728a12317f4ad5d0ca59e270
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_ironsource.xml | 1,264 bytes | b69d06cf27f6f0454e9ca663e487b63c0d289795879fb548d4e55c1f8ef95b08
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_line.xml | 1,604 bytes | b619a9afc7b1e8cb99e569a2f6b8e04daaa0c136ce0addbbe69db38a389679a6
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_mintegral.xml | 3,404 bytes | 3766a38005f4a4bb4e026a480d46f2608de638ee578e6fa5c51595d53196d9c4
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_mobilefuse.xml | 8,464 bytes | 0b8b594e722144ab60aa6dabe946678bcad4cf884381cb4eee901b0d9d05a372
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_moloco.xml | 1,188 bytes | f87132ecf0ac2844f0b0ec400d70b6133812b1d9587b522da6cf99fa0dd8803d
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_ogury_presage.xml | 1,564 bytes | 750d007c6e3d686cfc097f0917fc3cb7c826536cd245f59397a12af5b7697c94
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_pangle.xml | 19,972 bytes | c084925b6ec595dfd45c0ada33919f10ab645c329fc83983683a2d80e07a4342
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_placeholder.xml | 628 bytes | 8a3611d7135a9ab231c272b02709145db3c06a227d8013020e5917d443ebf9e2
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_pubmatic.xml | 1,996 bytes | 1052d0342dc93e3a131320356a8dadf6d65bc23709abb4297a8b710660ecc358
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_smaato.xml | 1,312 bytes | 56c037c933cec97513607f8a86a8ff6a92c649f83dc0125777172b67178ebcbb
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_tiktok.xml | 2,376 bytes | 80a4fd828ad58f7ba3c5a6ea893fa5895c08875f1684a3b14432f9f8c7855868
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_unity.xml | 1,020 bytes | aaf6ef5569df43ae3ffb73f4eaf666833631d9f31a996c45a22c056397b8eb91
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_verve.xml | 904 bytes | c1074f93c462e8ef9fabb1af7d578416b51a231a53b944b4ebaa76ea8541e8c3
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_vungle.xml | 2,312 bytes | 4bc63fdbd0f2946cc9005a304fc67f003643c260a5ee9937c79df38e70dde467
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_yandex.xml | 672 bytes | 06be892757e15050cc9bd7db3ea63d376fd3857b6d77062a1dda9a53061f2c37
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mediation_yso.xml | 3,368 bytes | 92df4723c6c5d35a5946ab5395c23bccfa4db4e679e19e7c1b11ee3b97b27bb5
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_mute_to_unmute.xml | 916 bytes | f86ecd775d2fe2fedd8b7e8efe78d297927aebb07a0b716c2b432f6cde42f9af
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_pause_icon.xml | 856 bytes | ca9c7eafd191147194aadac1bc3cf6b3ce13894aa7a3e2c04ec89041ce62c3f8
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_play_icon.xml | 760 bytes | b60f6efb718739d77939b7b431311b9a7d1c196640d0b7d2bbd7c6d3ef3911b1
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_privacy_icon.png | 498 bytes | e148718c28d1a198d70b449f58285eedd6f3f46f2b0a56288ce2cd4acf780a79
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_privacy_icon_layered_list.xml | 760 bytes | 66c7703a1e646f61ab1e392bf4cc9a8a8a1ec95d1c0185613b03b3d2364d59af
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_replay_icon.xml | 688 bytes | 7372e1c3714927910a769244c5ac522e51de7af8b592408a39e0c79d6a4f93c5
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_unmute_to_mute.xml | 916 bytes | 5ef64246b7c8cad6d3a6ffc27b68e6b982fcadb6f6300add088a1d355f06f58f
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_warning.xml | 600 bytes | aaef1bb34cabb80fa6c526a45220390ff4c04b1e4f381035ed485b5f4d6f23df
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_warning_outline.xml | 1,128 bytes | ca69a50f281b680999fb11bb60090ccbd9aae32ca3e398d4240e17173c2a7338
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_white_small.png | 1,909 bytes | 1392d34132f25b0cc7d134822a736f4c533fefdfe56e50649750c6b67400a29e
+- net.apex_designs.payback2.apk!/res/drawable/applovin_ic_x_mark.xml | 940 bytes | b7fd94737273950e20ec2e70a980fdff2e7f1b7681b25da1d793e01aa195a9cb
+- net.apex_designs.payback2.apk!/res/drawable/applovin_mediation_debugger_switch_thumb.xml | 1,260 bytes | 35e7d77c25d1c1cca8755e0c25d6038abfbe76288cb177f1357bc86f359a92fa
+- net.apex_designs.payback2.apk!/res/drawable/applovin_mediation_debugger_switch_track.xml | 1,236 bytes | 88f298ee003b0182c747f7261c5db7789d70df216d3010e2e893c54cdda7a237
+- net.apex_designs.payback2.apk!/res/drawable/applovin_rounded_black_background.xml | 448 bytes | ef661379ac351583ddc392ee44747e26b13252edf9de8302502643298329343a
+- net.apex_designs.payback2.apk!/res/drawable/applovin_rounded_button.xml | 1,316 bytes | 14f6800fa10aadbbeeccf3f1f2cd94023f8ece60cad23f2940e528ebdd458d1f
+- net.apex_designs.payback2.apk!/res/drawable/applovin_rounded_text_view_border.xml | 612 bytes | cc1f64fc27ffc7ef19185f3ba98948d94f3d3bbd3452af10c2d8755d6fcf2062
+- net.apex_designs.payback2.apk!/res/drawable/btn_checkbox_checked_mtrl.xml | 2,688 bytes | c2d4585b382ece8a545149e2677f041f1131e6739dc7545088aa030723693ead
+- net.apex_designs.payback2.apk!/res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml | 688 bytes | d6713c716fef678ec0e1508d7364b21bbe600367181dab0a055031e3deb7e0f6
+- net.apex_designs.payback2.apk!/res/drawable/btn_checkbox_unchecked_mtrl.xml | 2,660 bytes | e618d2ffe965ae475f462281a349c0177b76bc95c1d0bac219325873a2b51ad7
+- net.apex_designs.payback2.apk!/res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml | 688 bytes | 10fa64abbc4bc8b0d661712e647dd0815b2d36ec6c4808cf3693148bf2e78f29
+- net.apex_designs.payback2.apk!/res/drawable/btn_radio_off_mtrl.xml | 1,728 bytes | 2a12a29193791d349bb512452f54e3d67755ded679c47b4b8e1540e88695e72f
+- net.apex_designs.payback2.apk!/res/drawable/btn_radio_off_to_on_mtrl_animation.xml | 680 bytes | 3830a5ab48f0e948ab9bd277860b3050daad83d193256a681482d089d323fbc1
+- net.apex_designs.payback2.apk!/res/drawable/btn_radio_on_mtrl.xml | 1,656 bytes | f2c4cdf65caa5981c52511bca1f3e5413695f82445183d6a95d0dd8120dd6a14
+- net.apex_designs.payback2.apk!/res/drawable/btn_radio_on_to_off_mtrl_animation.xml | 680 bytes | b856da11418944607c95fd6641533e615b0fc359e882b39ab5b38ad32da65f30
+- net.apex_designs.payback2.apk!/res/drawable/challenge_128x128.png | 25,200 bytes | 878c90a1e15bfb660806ce80f8a7dd00ad31d49422f5776324ccb0ca2652c0e1
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_dark.xml | 588 bytes | e76ff968c01c5334a57976bc3fcc1bbc9c22ab7906841abc1721e0f2589a1c30
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_dark_focused.xml | 892 bytes | 8e11bfdfdc7708c241de23fbb18de3d57ee2f3cd9c3253abbece2e23e2a3dc1a
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_dark_normal.xml | 548 bytes | 336c9581e0a1d23cea92fcb31a64bc40cc31ad4256c73a6970c62c82ae932da7
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_disabled.xml | 1,132 bytes | 662f30f391cc168aa312fa11e15911fa85b8c11e76d6c4ac15a7b3d32773d152
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_light.xml | 588 bytes | 8e75e359d30c31569406784dc4c64ec987229f2fbf6465e16fbe1fba327165e6
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_light_focused.xml | 892 bytes | 14365ab1d9bd3eb5cda1eed7843a9370a56c8595c81e242da3af9c2116f73dc9
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_icon_light_normal.xml | 548 bytes | e57e8fdafc6efe61c200f5801b9f7d58d425a40a4fd0488ff84bbc808b4d459b
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_dark.xml | 588 bytes | 83de33d3217cfdc7d47903c30809cf2345322521a4efa158c62258bcc7c42d11
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_dark_focused.xml | 892 bytes | d840dd798594948b11949278c2e9f9a60f9beeec7bfa9af54bc2909532982495
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_dark_normal.xml | 584 bytes | 6f1dea23c84b7c0d17937cda4f0ad93f307d64f8e560c2366c88db05960a8dcb
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_disabled.xml | 1,152 bytes | 70f26c146fc4c0cd5bbbac2e1cf1851103f14277b14e6427f0026a54c6eb76f3
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_light.xml | 588 bytes | 3e40a42d802a933fbe83c063171d9c175e7e07bcb01c04740e300c1896a1f130
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_light_focused.xml | 892 bytes | df2bc2369f70ab894dd8957b80653bd06be1173e2d632b4b9a370170c82f20c4
+- net.apex_designs.payback2.apk!/res/drawable/common_google_signin_btn_text_light_normal.xml | 584 bytes | e2c39b1c319c8acd498271616b12a92971cde998f7a76d49f7a339ab940ae016
+- net.apex_designs.payback2.apk!/res/drawable/given_coins_128x128.png | 22,339 bytes | cd349d605cf639dc23022aa3eb39fbce029c0b9b8825b73dca3c8c20f01d53b3
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_answer.xml | 1,356 bytes | 5f6376dfe199d8a6e40033d3e623989d052c9b2f974d00c824fbb8b76fc6fde8
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_answer_low.xml | 1,320 bytes | 8f9acacabaf2dfb4bb53dab7ce7bec9c1451ce0a0219ffaa41760ea82da3d2d6
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_answer_video.xml | 772 bytes | 5d4cdaae5838ad9442c085f951b766b2808bff13b8c85a14e0bcf8571514492c
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_answer_video_low.xml | 736 bytes | 4a959580080ebb1d822a2459a4234d2abf0dd0b65d9c28bda8c258dafc888c51
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_decline.xml | 1,528 bytes | 2d825b79cce60203492ff09a04826db0ac8d9eb9bc0fb9fb139ae1aa5cde0f67
+- net.apex_designs.payback2.apk!/res/drawable/ic_call_decline_low.xml | 1,492 bytes | c8321364802409baf4d76e2a84e303871585bdc95b0395040c5ecea0e2051105
+- net.apex_designs.payback2.apk!/res/drawable/ic_launcher_background.xml | 5,696 bytes | d906c2c5604373a67d34c4c08965e694172f673e632f02561de84c4057d9b020
+- net.apex_designs.payback2.apk!/res/drawable/liftoff_icon_mute.xml | 1,512 bytes | 34a5d7e43e64c8fbd093e721e334a725128666b7d73b56e56c0c4d8c3038e263
+- net.apex_designs.payback2.apk!/res/drawable/liftoff_icon_unmute.xml | 1,556 bytes | 3788ff9a2bf6a45a287b2600362703105dd7821f8fa94253bec5776e257588bd
+- net.apex_designs.payback2.apk!/res/drawable/logo_play_prism_24dp.xml | 1,160 bytes | a30558c6abca81d2e2e51d2c45098d59d7279facfe555dc4bab48d49590c5988
+- net.apex_designs.payback2.apk!/res/drawable/notification_bg.xml | 532 bytes | 9d1e98c92be0f843f88c14f3e6fe5af2c794ccb95349840bb4dbb2a934d9e6c6
+- net.apex_designs.payback2.apk!/res/drawable/notification_bg_low.xml | 532 bytes | 342e6e769fc5de2ed098320cf202675ac80ab40819c43bb33795a4747de41662
+- net.apex_designs.payback2.apk!/res/drawable/notification_icon_background.xml | 372 bytes | 5266a064a0bb2755bf69988d35be71d634ff881f7c603bbe23ee26cdd874c807
+- net.apex_designs.payback2.apk!/res/drawable/notification_tile_bg.xml | 304 bytes | ae11c5695362d74b30cca37cc00e5eec996fee9952665746aa9c702a9ee1d41b
+- net.apex_designs.payback2.apk!/res/drawable/pob_circular_progress_drawable.xml | 984 bytes | 03b302e3245f24857b2a17da5bcd9f5cba461a613ebd63e2f0b912aea46bea9f
+- net.apex_designs.payback2.apk!/res/drawable/pob_close_button.png | 1,014 bytes | 7f07661173a35563d9765c85758ff01bda15c7d6afeeff5384f2315846a44e0b
+- net.apex_designs.payback2.apk!/res/drawable/pob_cta_overlay_button_background.xml | 972 bytes | 1abbb2dc0e9b82956d9e330a5d0ce3b7ec3336eb9508e59889cfd06bd805a730
+- net.apex_designs.payback2.apk!/res/drawable/pob_cta_overlay_root_layout_background.xml | 484 bytes | 420e297689d9e5f8ebf106aa597f26382bc0df5d0ca75dc1c836b0d9c95c3dea
+- net.apex_designs.payback2.apk!/res/drawable/pob_cta_overlay_root_mrec_background.xml | 484 bytes | 3894de86cc8dd72b4c68c949814162aefea95675a3c37572cd8a3f812c30ffbe
+- net.apex_designs.payback2.apk!/res/drawable/pob_header_rounded_background.xml | 632 bytes | 86892dcc03f82cfb09f561caaee5545f0035824ed1e3fa20d43e2b7c45586737
+- net.apex_designs.payback2.apk!/res/drawable/pob_ic_action_back.png | 320 bytes | 543a55459b970f6515e6e508e92370a58e183147c8f89473462b202f595bd141
+- net.apex_designs.payback2.apk!/res/drawable/pob_ic_action_cancel.png | 323 bytes | d8ec08fd59e90feba38a7abcd028c6fd325b28c5c5e6c7d68958136a52618b4d
+- net.apex_designs.payback2.apk!/res/drawable/pob_ic_action_forward.png | 333 bytes | e8bbc0882ac715a30aac62686051a85d4730422af647a8d58bb6a05c266f57e7
+- net.apex_designs.payback2.apk!/res/drawable/pob_ic_action_refresh.png | 717 bytes | 17a641c4e27f24372d7281453fbd2bad89e2b61123c99fe4bf41861bfcd08072
+- net.apex_designs.payback2.apk!/res/drawable/pob_ic_action_web_site.png | 1,276 bytes | 591b0dce2d900c33624ff6b4c5046bc63ed4a6d2e2613b8e2f6f25de7ed0dfa9
+- net.apex_designs.payback2.apk!/res/drawable/pob_install_btn_drawable.xml | 612 bytes | 4943b72968996fcbf77fe72764fd7651e4cd6ec95dfae16f0dfedeedab86efee
+- net.apex_designs.payback2.apk!/res/drawable/pob_mute_button_background.xml | 380 bytes | 8abe4ac382df51795b8fe61984cee33c66ca4ea6753f5b7c170688f096d57eca
+- net.apex_designs.payback2.apk!/res/drawable/pob_mute_button_bg_shape.xml | 500 bytes | 4e381b95c11938b630c490a6cf9efc2aae6416c95e2b29fabdee01208cac645c
+- net.apex_designs.payback2.apk!/res/drawable/pob_mute_button_icon_selector_compact.xml | 468 bytes | 6dea5b1bfbaed4610c5ed62458743b0297a29630c44e6e8e90accfe41177cf70
+- net.apex_designs.payback2.apk!/res/drawable/pob_mute_button_icon_selector_default.xml | 468 bytes | 4010e56205b8a23a4b4062824b5e9d2d531046da7de8bb8334ef2f555448b407
+- net.apex_designs.payback2.apk!/res/drawable/pob_open_store_button_background.xml | 612 bytes | 3e163fe968fa6f7d795f7fa5cefa12098591f4a120403412ebc1143857d0d28e
+- net.apex_designs.payback2.apk!/res/drawable/pob_template_button_drawable.xml | 592 bytes | bf60414f3a6527a6293e556981028624138bfdb579e6bf6e5aa9bebad789cee1
+- net.apex_designs.payback2.apk!/res/drawable/pob_webview_rounded_background.xml | 484 bytes | 4a1bc691a8297faed933e4140bf728964a3ad3a035a537d6b67f11b3e156c16e
+- net.apex_designs.payback2.apk!/res/drawable/rounded_image_background.xml | 376 bytes | a45816dc221d81d1c725c2ec1fce0df82ea489b5d0990581edb318b9b69eea6c
+- net.apex_designs.payback2.apk!/res/drawable/seekbar_progress_drawable.xml | 948 bytes | aa4b0dd040dba07d9131cce854d6c9286e0672f56bdd80f2dbc40df5b44b81af
+- net.apex_designs.payback2.apk!/res/drawable/test_level_drawable.xml | 448 bytes | c264209866a7f63104b30da3a5ed6c7e3c8964b51f20e2e61cbd8d2e4b248473
+- net.apex_designs.payback2.apk!/res/drawable/tooltip_frame_dark.xml | 484 bytes | 4b1809afe8d60de691c1d3ba6b76a0c9a39148a970a4ed5d946bf119d8b500bf
+- net.apex_designs.payback2.apk!/res/drawable/tooltip_frame_light.xml | 484 bytes | 110a58d82f3621823c66bbff50713a5aeadc079e25a430605c186fd9d1af314c
+- net.apex_designs.payback2.apk!/res/drawable/tt_app_open_top_bg.xml | 576 bytes | 6661f7f82ff20c53ead8cbcd30f351f93dc8ab4db4b91ff490c31cd39274bee0
+- net.apex_designs.payback2.apk!/res/drawable/tt_button_back.xml | 612 bytes | 955ba438813bce643bba3696efa6f11ee14e245e55bfd4ef53a779842d1a230f
+- net.apex_designs.payback2.apk!/res/drawable/tt_button_blue_back.xml | 612 bytes | c66280c850a81ae7ff0911517bf3a26c978a56a06e64241d5626cc3e284a04de
+- net.apex_designs.payback2.apk!/res/drawable/tt_ugen_rating_star.png | 869 bytes | 9a7e99762b64162a30d4a587c3491e91fea6fca979afc97bfc89584348a346c3
+- net.apex_designs.payback2.apk!/res/drawable/tt_user_info.xml | 484 bytes | 2de22fee3888858f7957997cccf8e65023c2a6021f0f1420fdf307a5fd554bf7
+- net.apex_designs.payback2.apk!/res/drawable/unlocked_128x128.png | 18,932 bytes | 999bd87af5c0bab0f5bafb379ab88275cc600598182cbfe8c6464c940d179fa7
+- net.apex_designs.payback2.apk!/res/drawable-hdpi-v4/notification_oversize_large_icon_bg.png | 909 bytes | aa00088d0d9fd97bd92ed9ffd29b54bb69a48a984aa73448ce553fb9d812be41
+- net.apex_designs.payback2.apk!/res/drawable-night-v8/applovin_ic_baseline_add_circle_outline.xml | 724 bytes | 3443e1ad35651f634b3bb44b28bdb98a3000af5feefa8dc2dccaf00f1e7af591
+- net.apex_designs.payback2.apk!/res/drawable-night-v8/applovin_ic_warning_outline.xml | 1,128 bytes | cd48b60126d09f32e3b4fc03b22e030ea836e71a9a24a5b6cc044d3ff5f25770
+- net.apex_designs.payback2.apk!/res/drawable-v21/abc_action_bar_item_background_material.xml | 264 bytes | 5c4046ca717bff82a55d3d4d3e5ee8635fbadfe64ac358aa396fd4664085ea60
+- net.apex_designs.payback2.apk!/res/drawable-v21/abc_btn_colored_material.xml | 1,716 bytes | a10af62537f859a947100aadf1f55512f74bf6c9cf7b17048f4643f944b27a35
+- net.apex_designs.payback2.apk!/res/drawable-v21/abc_dialog_material_background.xml | 716 bytes | adca9322dc388a63f8a2c15caf3d53c07d5d0950b5a7f067001071b25932348b
+- net.apex_designs.payback2.apk!/res/drawable-v21/abc_edit_text_material.xml | 1,172 bytes | 2d047bbcf4e1dde68669d4131d94723c8711dad893b7e6906ac211a58c04e87e
+- net.apex_designs.payback2.apk!/res/drawable-v21/abc_list_divider_material.xml | 516 bytes | 976c8b16e6a0728e6389e244e8f8e27d2c5dc8b55a4d20e6d4735a49a1058743
+- net.apex_designs.payback2.apk!/res/drawable-v21/ic_arrow_down_24dp.xml | 644 bytes | 7be3ef82378a7afd0a533923ab8000a50ac27a60b395339854c5457a4b726d34
+- net.apex_designs.payback2.apk!/res/drawable-v21/notification_action_background.xml | 1,180 bytes | 9b95fab986c658f1674657616814a01e52839d4a4f581d0b7c7f4dee8df6d1b6
+- net.apex_designs.payback2.apk!/res/drawable-v21/preference_list_divider_material.xml | 516 bytes | 976c8b16e6a0728e6389e244e8f8e27d2c5dc8b55a4d20e6d4735a49a1058743
+- net.apex_designs.payback2.apk!/res/drawable-v21/tt_item_background_material.xml | 536 bytes | e26de0d0d24935565d5cc2d1b3a3511051eab57178fe770bec4f52014ad662e0
+- net.apex_designs.payback2.apk!/res/drawable-v23/abc_control_background_material.xml | 304 bytes | 9d9036f4b59dbdbb45c27d7a7d699fe7b0a3a0f4b37274925715b7c241dc6f76
+- net.apex_designs.payback2.apk!/res/drawable-watch-v20/abc_dialog_material_background.xml | 372 bytes | 49f4ee033a368be6286501a7786bb178320100987f959bc33c98e7da1fc861f1
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/email.png | 5,165 bytes | f38ba11db82b303ae3ed921271b24eb7523e5df9112b6f0bda3dfde77f2c5ea3
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/facebook.png | 1,060 bytes | 0bd6592af0b6ebb0e331a72b086c7813113919be55ee96434696a9647618756e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_arrow_backward.png | 175 bytes | 2bfdabc57c9050392aacb5f8a77e6e0705fd437b1f18f12fa27dda653499ff88
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_arrow_forward.png | 167 bytes | faf203210f241d83b9dc052f705d7edc7dbc7f97e3f1e3bbe175f9f517cfb3db
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_arrow_right.png | 135 bytes | e5182bf9973a52699c607dead13349c4a6e761bf9d450504182ceea76c6e3e0b
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_bg_header_gradient.png | 3,356 bytes | cc51aa1863efe78bb2c054a8b15d8345c6cfe9b514a739d60f10cb6fba945862
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_close_backup.png | 1,103 bytes | 6dd03952f820e7d968358d1396e48d3a12518bb2ef32e81cfbf3358a33105961
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_closed_background_300_250.png | 3,533 bytes | 665a527701a15f0e8b0259380ade7907bc67e381a6bd78d20f8375da5d2e77ba
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_closed_background_320_50.png | 817 bytes | 1bd2b53e1e64b226ad1d05cd771f86b980670d7bc6141845d025cc9dc66fe4c0
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_feedback.png | 581 bytes | 4f7f6a2d7fbdec8dfec27b5fd08a5927609d337229f0cb07e5402038849929e7
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_feedback_new.png | 385 bytes | 87a461f4278499129a95f7aa2bb5aa48d5cf90ad282968198758f3b3af3541b9
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_link.png | 793 bytes | 4ba67647c8757a33e23d4475663aeb61b3815cd25c42248da6ecd2f1c7a5c832
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_logo.png | 323 bytes | 9fd5868844e9ff5c2dbdada25764159739394cf369bd333cd4708434a6cd1db8
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_refresh.png | 595 bytes | 5ae58fc43f30519abf56d366e2b53ba15465fe78df0016e02a56421efdef2dbd
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_threedots.png | 315 bytes | 94b286b958e4a55f552f13e34717681271ba516b734961c031fdcf6607a71aa3
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_xmark.png | 247 bytes | b4a9223d84bbf20d04b556e54e1c829fa45881d5daf96bcea377978bf564fa59
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_zoom_down.png | 218 bytes | c9da1e1716414f5145b2d82389b8e8318811e0db73606d86fe57d4f1c97fbc35
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_ad_zoom_up.png | 195 bytes | e65806cb61c15860d8699ec2dbe7f62e16f14ba5ae4a561a9562186647171e60
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_back.png | 163 bytes | 500de8dce23ac54f32a6ad3afa04b4abc9e0fd328210042718c49be821473642
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_blue_hand.png | 1,626 bytes | 85d9ff4564627619a36c6785c77d38e380771b802979ef8f02be7d4c302f725a
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_close_btn.png | 186 bytes | bbeb759ee00ab71973c71d04b91c1fd78ce85587b1eacd0bc54aa427694f3c84
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_close_move_details_normal.png | 249 bytes | d82f1cb4ba2104257ff6699d39f195e8c671e1f73c8518b4aea358f5ef96d85f
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_close_move_details_pressed.png | 240 bytes | c028134f6abebc9678102d38b755c96239454c4f0247f7d55a4c40e7aafe968e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_dislike_icon.png | 530 bytes | 2fd061dd8e3e10e50d7eeabd76d049558413b9daa69340ab26524f541bca5388
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_dislike_icon2.png | 429 bytes | 05a3d506945be1169e925688b0c37a8a273734ca067d74c13111baaccb387c4b
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_dislike_toast.png | 281 bytes | a12656fe5de60a84f8ed5c905f7dbcf271342843199e89979f80e872373b4b77
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_enlarge_video.png | 159 bytes | ab875040608669bc174bd1f34e29316e1041a82e34e07d5585326936dcdb535a
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_history_empty_icon.png | 1,256 bytes | 14e7891bb04383d1bfcef3e13964e06ca4c0c7abf9ed7531cd6cc6fdf9a5827e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_history_placeholder.png | 913 bytes | 641dd613570e59e12a5a40cdd2f8f856b5f758996673afc28cd03a02eb8ae4fd
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_history_titlebar_delete.png | 230 bytes | ab8db9f12f12e9141a4aeed57410e7745761174dbc664526b632b99ab920a966
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar.png | 154 bytes | e1a5c85da1740cac679698cb187e757d215f7ccd1fb0e6b76802a2dddcbd0a22
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_for_dark.png | 169 bytes | fede7005e9ba8ce39a0861dd860272fe3418a5e04620f75cb61ebd9b4d13a351
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_press.png | 168 bytes | ef0aa79b28645dafb01b8161f2c1f7bd72b708f047e26d1a862047d68366405f
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_lefterbackicon_titlebar_press_for_dark.png | 167 bytes | 6a913b6037b9bb0a1b90b9c8cf3699bab37f62c049b7c368ea77630662fad963
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_loading.png | 222 bytes | f66646468eeff6efa868e12b451e8fadcf6311247db0849819bb8b110aaf4905
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_browser_icon.png | 870 bytes | e996487e5751e8668276780cfba09ff9c26df56e79ba507ab39b8c8e72a122e3
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_copy_icon.png | 652 bytes | 4d63ccfd30711708cd9960b954c19bf84b25c2158f6a32b1c8ece9b56e80639e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_history_icon.png | 769 bytes | 24166eab90822da4d83c22f62021e10af8725506c2c0ba79a46240ff3910e37d
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_privacy_icon.png | 469 bytes | 047163cb33733e6dc19e579aa38ae02e4cc110665cb77712e13392241a26bd1e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_report_icon.png | 476 bytes | d74b54b584dca17e3696ebb6685534f6aa349a3550955deaaa6fd4726b4ed6ef
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_more_retry_icon.png | 652 bytes | c212c64053b8cb90de4fe25bce426ce1fdecab55c2e9d13e16ef47355e25a8a4
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_mute.png | 352 bytes | 5836d44c183c23bf690f78acf9fc91e55fec5b77f08534b06346fef472d176e4
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_new_pause_video.png | 633 bytes | 4a813dc79d5f6bad28c37c3663e056aca48814ca1469b08b5176af6cf54e508c
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_new_pause_video_press.png | 642 bytes | 45b6d270655b6453b7c0d0d9aa8bd356f1f5d89dc3c4fa5c11df58475dbe17d6
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_new_play_video.png | 778 bytes | c974b269cc3a81a26f987be266c621e988e83721c6b0c588001749d3d5f8b1b2
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_normalscreen_loading.png | 868 bytes | f078fa5e95c9395a5df329319f24516a132ab0d01d452c66653510a31d7849be
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_pangle_ad_close_drawable.png | 177 bytes | 11d134a18c8764742c1fb181dca562ce3842ca460c9b4c9ad7a6c5e989175897
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_refreshing_video_textpage_normal.png | 436 bytes | 0e1d4c9c3ceae35b0c31090e336a98f6c02cdd93807c23b2e13e9dd020743b97
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_refreshing_video_textpage_pressed.png | 395 bytes | 57ffa7d10db33e4db6d775656b209f558b0f6842fe8411eef3ccd74c254046fb
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_report_ad_arrow.png | 106 bytes | 5a78cbe87b2e3279558694458073bf8b22054ef3e8110bc7de954343f6db7610
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_reward_full_feedback.png | 293 bytes | 03b0705f011663eacafe4d7df4bcb877be5a554f8eee380d69f8a27a011e81d4
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_reward_full_mute.png | 464 bytes | 8198c745189c20df68f66ccba731fbdafb13dfc700e4fd7ab50991e9fec76851
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_reward_full_unmute.png | 417 bytes | 20a5b7b25994a9c13d539df52046a77cb2923de7547a8816071148eb043733ed
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shadow_fullscreen_top.9.png | 387 bytes | 6db5d815b004abc795c6da3b40302db36d2d28ac84b4a73e42b362dc5a83756b
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar.png | 340 bytes | c9c5d7d8bd0b679aecde87b9d30fc7c5cfad1aa89d1fc6f8656a36dda4d66b29
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_press.png | 258 bytes | d64c588c8ddeeb15959b7fc730426e3698398fe44a0c4738df9e82fea77d9fc7
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_press_withoutnight.png | 258 bytes | d64c588c8ddeeb15959b7fc730426e3698398fe44a0c4738df9e82fea77d9fc7
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shadow_lefterback_titlebar_withoutnight.png | 340 bytes | c9c5d7d8bd0b679aecde87b9d30fc7c5cfad1aa89d1fc6f8656a36dda4d66b29
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shrink_fullscreen.png | 300 bytes | ece0f00d705853dfca73ad9956e52d1c7cd254e8e800bb2db64b75818d9d997c
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_shrink_video.png | 138 bytes | 6ba1b98062c3fbf15b6eb4776393ff1297446f8690df64d5678a2abddfbc7ff4
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_skip_btn.png | 161 bytes | a70ac50fd95d800b7d0651ad9827f9f9af943c99a453557c20074cf54d88693c
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_hand.png | 2,801 bytes | 319fb0002fc26c9d3919b17e2e12703cb095713ea90c89b9872f75ca788a19a7
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_hand2.png | 2,851 bytes | 5084f4ed23b232ef7352942dccd9ec19ccd4eee6ea5cb5dddb2a7594bd700d79
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_rock.png | 1,871 bytes | 96d392a1cc4760f01641e5f3a6d9c7fbb0731bf1aac625c1a4f8dc81d4473a12
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_shake_hand.png | 623 bytes | 12800aa6ae00f01c50fc5e44ace493e2a2f32dc34d2fd5d81c7c09e9dec84b64
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_right_bg.png | 559 bytes | 16e72957517fae89e755e4c8bccb2c2269760643c5cd08dca1bd179628399a1e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_right_circle.png | 1,308 bytes | bf1a4fde141a60417f91f094a5ea4e2cc4c18a41a42ff841dc7d9746eecd16e1
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_up_10.png | 379 bytes | 3b16de10a48e4f6e80a0d1be89f2d7f1db171c9edf09c8603fbd84bae239fb49
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_up_arrow.png | 432 bytes | ed63056beb186b52fb51dc8c489d0f0bd3a8941c2dceb447558d3e548323ac2d
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_up_bg.png | 920 bytes | 31f750ba23250e85d7265d8de637f6f0f21fcd14761f571ca6ac7e53ad22bab1
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_up_circle.png | 1,400 bytes | 56f085f073cac2f780f099335c3c5aa05a977e3e97d0e3b10372727393b2035d
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_slide_up_finger.png | 2,347 bytes | 721b7fe13f77fcbc5dea2f64b86d71a8081a389c15974cacbc741139b390971a
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_twist.png | 455 bytes | de11cc9a36d1a0798045039cba43832ce481766a8190dc77087d6fcb2cadf46c
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_unlock_btn_bg.png | 1,345 bytes | 7b2814acb0bd52e0f49727717c2078701a7acb0160eee9063860e4e4a6cc8984
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_unlock_icon_empty.png | 771 bytes | 6bc7a01664a6ce86a6bf30421d2ac0ab184dadc446706fd6b35a2f2e52f256d3
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_unlock_image_arrow.png | 410 bytes | 4c74f338d0250ee61dfcdcfc0f85a685c86ecc9bf04691fe60c42e20dadd4e9f
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_splash_unlock_image_go.png | 4,561 bytes | 35f1f3e40d85f7e3a455dadb2508ab4942f5bdb24fcd4e8ee2dc1f16311612f6
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_star.png | 278 bytes | 842a15c4e566c6087e22a4b55f318bccd17fe2b94d00c2b218eddc7ac13d71ee
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_star_thick.png | 174 bytes | 83f985badcbf2c15c97b64b4a05ce3a8f8117257455495d721dec98d0a398efe
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_star_thick_dark.png | 366 bytes | 89d3ba109ceaf2fd43398714f6867c16baf37800ef1ef14d46bd8aa75c29d1cc
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_suggestion_logo.png | 257 bytes | 9200d5535b3eda7224a4d1e9e621f27a2f5c0830a053cde2a2279e0f510c6aa7
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_backward.png | 154 bytes | 6d81a547b47573636fdb4d442a17f11eb2acdf6f1891ff588323d3c29457aff9
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_close_drawable.png | 253 bytes | 70ab31dd17a560bb5065c6419b14baec5510db7d10dbb3a4fe27f9e03df5de90
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_close_for_dark.png | 266 bytes | 868bb4d9271aed1d796fb458803c1a8b641b8f84da5026932c8308370b3aa043
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_close_new.png | 299 bytes | a4f55d712c97a6a61fa3a408386119e151e1dde92dd6b39cbc0e7cfb17650a4f
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_close_press.png | 261 bytes | 30feb651cd59d4950f7c7b357d3633509543bc609f860499e2df935a8a405c04
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_close_press_for_dark.png | 260 bytes | 87a853baf297452cb9496f357a0ba3f29a1c00fdb9690d47e757c9c31ccd99c8
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_forward.png | 158 bytes | 1053293d80de9103be7ca1b2a6efc0389c31fe0822ffbef8627869aca3098696
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_titlebar_lock.png | 308 bytes | 3c4d179cc231fee8bd252307e3ca86a37fb225ab38ff27b5c1323157fd75598d
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_unmute.png | 425 bytes | 2cac923e87843fac48fea8122581d34fcc747868a801e92ee4f8cc71da76f540
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_up_slide.png | 367 bytes | 37beebff04c9d948a0ae5723f3e7a32bad8759319d406ffbccf04e640873845e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_user.png | 300 bytes | a1e11fe087224f1e1f3c0cb232946b7847c7a0cd71fb676677ada59f24eebdbb
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_video_close_drawable.png | 177 bytes | 11d134a18c8764742c1fb181dca562ce3842ca460c9b4c9ad7a6c5e989175897
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_white_hand.png | 1,425 bytes | 2b6477502285fe05b58b098af1a9ba08b0ca3427f936065035b6a7ce3e84a829
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_white_lefterbackicon_titlebar.png | 377 bytes | de7e8e2ca029bd567320bbf0e21fd5a6423ca289149ac406922bfe54ebbda0e4
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_white_lefterbackicon_titlebar_press.png | 363 bytes | 48532c59d8e7f5eb6d405766573cebb973e52c9988d6ca8183e59535ebd34d4d
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_white_righterbackicon_titlebar.png | 1,065 bytes | 9828b777e7dbc880f22250d12b327e666a74fedf614518b9ff5b8506cedd93b2
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_white_slide_up.png | 214 bytes | 779fc10815b196c97655309f157bb3ad579600cb01fbeb0dfba21d5989311edb
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_wriggle_union.png | 1,007 bytes | b90430bab76555fbfda0e29f3f9f84f65167e99a07901531ea9768d975be2f58
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/tt_wriggle_union_white.png | 922 bytes | f063d5f7dee0a4c737cf3f72e6750f03e194641d682ba7fb4c15631256b52d3e
+- net.apex_designs.payback2.apk!/res/drawable-xhdpi-v4/web_close.png | 536 bytes | 3fc8e383363e97b49bcde9bdbfca6a1cbad550b3d128862ace33fc348062e033
+- net.apex_designs.payback2.apk!/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml | 316 bytes | 68b7fc0e819c526c7e31c1413b1821bc0ccfcf4ab550c356a7f740a9d84917dc
+- net.apex_designs.payback2.apk!/res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml | 328 bytes | 0ab3bc82b3b9fd8499202cafe3d494a9f66fba248d01e90b90e932c8849947cc
+- net.apex_designs.payback2.apk!/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml | 316 bytes | 68b7fc0e819c526c7e31c1413b1821bc0ccfcf4ab550c356a7f740a9d84917dc
+- net.apex_designs.payback2.apk!/res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml | 328 bytes | 0ab3bc82b3b9fd8499202cafe3d494a9f66fba248d01e90b90e932c8849947cc
+- net.apex_designs.payback2.apk!/res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml | 320 bytes | a8d7341c20d07c9fdab602e7c39187c9abb9caf5fbf9b2832cd6d9f18a2c86c2
+- net.apex_designs.payback2.apk!/res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml | 320 bytes | a8d7341c20d07c9fdab602e7c39187c9abb9caf5fbf9b2832cd6d9f18a2c86c2
+- net.apex_designs.payback2.apk!/res/interpolator/fast_out_slow_in.xml | 400 bytes | 8237d47bafc3bab9098bd9344b12dc6c87fdd879a4e1f01c856400c595f298f0
+- net.apex_designs.payback2.apk!/res/layout/abc_action_bar_title_item.xml | 872 bytes | bcf059a688219ae98354c201a91b6090b7803c52e2698e25b22aa5d5899ebea2
+- net.apex_designs.payback2.apk!/res/layout/abc_action_bar_up_container.xml | 440 bytes | 534d8148fa1f913615e86561bc74f2453d97455790fd250b3e45f8a7a9a91f10
+- net.apex_designs.payback2.apk!/res/layout/abc_action_menu_item_layout.xml | 768 bytes | 2cdb73ef0229857b54f07f05652a062672678de2ecf092f772db1e5540ac3d17
+- net.apex_designs.payback2.apk!/res/layout/abc_action_menu_layout.xml | 576 bytes | 78ac7803de8d69af9e1450ab3482fef378184d6c7d4ceaa56aac08fd20f4bbd3
+- net.apex_designs.payback2.apk!/res/layout/abc_action_mode_bar.xml | 464 bytes | 3376cd54cb58e0e3f53e59bfb2542c0fb80d6c03975a6afb0f85d5b6d9344701
+- net.apex_designs.payback2.apk!/res/layout/abc_action_mode_close_item_material.xml | 840 bytes | 37d69451fd01ceba1e6c64626e04c953790e048c1f924e89d96202cb1d954607
+- net.apex_designs.payback2.apk!/res/layout/abc_activity_chooser_view.xml | 1,684 bytes | 5214c2dbb32a2094a9a22c80f264b0cd52102f7728ad6b90b996e9f9008778d7
+- net.apex_designs.payback2.apk!/res/layout/abc_activity_chooser_view_list_item.xml | 1,304 bytes | 94fb53704dadb52d9438b088e55bf6c61a28b034f6301f14123e4d1c36a178f8
+- net.apex_designs.payback2.apk!/res/layout/abc_alert_dialog_button_bar_material.xml | 1,584 bytes | 30aecf11e7f7567d22748d143227d844a212b3fa748b9901315930108000cd2b
+- net.apex_designs.payback2.apk!/res/layout/abc_alert_dialog_material.xml | 2,648 bytes | 3c737dd2c0f4d4c066af1a4d3724638321fc2b9d9c65230ce77064b689fa3870
+- net.apex_designs.payback2.apk!/res/layout/abc_alert_dialog_title_material.xml | 1,560 bytes | 243260350ba2b74a397def7b08925d80b5245569dcd10de8f94917b0d1093974
+- net.apex_designs.payback2.apk!/res/layout/abc_cascading_menu_item_layout.xml | 1,868 bytes | 39faeb9170816cacc17a718a90c1c5400de67e053d88e53caeadd9473c1523e9
+- net.apex_designs.payback2.apk!/res/layout/abc_dialog_title_material.xml | 1,116 bytes | 65830bbae0313229db21aeb73e5a612de682426d7912615a5c2e8add8b8b819e
+- net.apex_designs.payback2.apk!/res/layout/abc_expanded_menu_layout.xml | 388 bytes | 8648eaebb6f566af88730c34f5c421133afc0baeafe2ec5e3c9e0400cddb79c8
+- net.apex_designs.payback2.apk!/res/layout/abc_list_menu_item_checkbox.xml | 528 bytes | f939eeea97644cd56c930258a30b0dc0a44811af6d5ea887c4c9808dda55b402
+- net.apex_designs.payback2.apk!/res/layout/abc_list_menu_item_icon.xml | 780 bytes | 6036d81a74350e2f0f881f7bb6bbe917d613e6f8e0f592e20bc7784b72408834
+- net.apex_designs.payback2.apk!/res/layout/abc_list_menu_item_layout.xml | 1,396 bytes | 13ba21c2e7edf23062191cf3a5dcad14f71b62f3ff6c2a2eb36b997621f2a38d
+- net.apex_designs.payback2.apk!/res/layout/abc_list_menu_item_radio.xml | 532 bytes | 113e5e4ee19256401f6808b0086134c1bccf5b54d253de0c0beb15771217e397
+- net.apex_designs.payback2.apk!/res/layout/abc_popup_menu_header_item_layout.xml | 848 bytes | 6ae1a9c172ea4d571c229b71764013c68a11507f828fa4c077a863006f5a787a
+- net.apex_designs.payback2.apk!/res/layout/abc_popup_menu_item_layout.xml | 2,072 bytes | 0c7c5f44ac59d2a1e1e1091291f1289f9fe751d94d0db714a79b96a6487434a7
+- net.apex_designs.payback2.apk!/res/layout/abc_screen_content_include.xml | 548 bytes | 1fed2162648de53112bc777628b545b2eb8e5109db08cd831bf4208d8125f44d
+- net.apex_designs.payback2.apk!/res/layout/abc_screen_simple.xml | 832 bytes | 684458fdcb9303cd1cffa6df1143a96c14dd3970e83984d7736e3fcd0c9f3b14
+- net.apex_designs.payback2.apk!/res/layout/abc_screen_simple_overlay_action_mode.xml | 792 bytes | 20c155a0c637f11b2d83cecab1c7c8b543f275bc0bb1233aeef0620ab8b97e95
+- net.apex_designs.payback2.apk!/res/layout/abc_screen_toolbar.xml | 1,504 bytes | 13d46e93e781b96df5186bd2049a75ee5f5c570c971725cc655d41a82d101469
+- net.apex_designs.payback2.apk!/res/layout/abc_search_dropdown_item_icons_2line.xml | 1,916 bytes | 4c3ac4bf4ae28d666dbefadadd343e8fb058735f3bcafcf6a584d637fffb8fd2
+- net.apex_designs.payback2.apk!/res/layout/abc_search_view.xml | 3,472 bytes | 91dec1b6ff8e180d04f4834007da31f4d66826babb40ae2ee967908f57c11962
+- net.apex_designs.payback2.apk!/res/layout/abc_select_dialog_material.xml | 1,020 bytes | b2c3d5e25cf8bf173668355e99f09a4757940b6d4693cee1f1361e762e7a6472
+- net.apex_designs.payback2.apk!/res/layout/abc_tooltip.xml | 1,056 bytes | c5c34fc10a5d616e50ce798f972c3921eaecb8fc4336f10c19505977474a52e0
+- net.apex_designs.payback2.apk!/res/layout/activity_videoplayer.xml | 516 bytes | e1b5e62df200681bc07eb00e9a517e774487bd4ee14944aea5b51a178d85a1f6
+- net.apex_designs.payback2.apk!/res/layout/applovin_debugger_list_item_detail.xml | 2,268 bytes | 1c187f69711c59086754248f176cf22fc1fb504a313c943d0d9290534ab93843
+- net.apex_designs.payback2.apk!/res/layout/applovin_native_ad_media_view.xml | 600 bytes | 5393fcfe4907b76f7a4db6ca433dc5278244cec83e4afe62b12b4f71188aa4bc
+- net.apex_designs.payback2.apk!/res/layout/browser_actions_context_menu_page.xml | 1,660 bytes | b5d254367a10cb55f33f70ebec6c89df3f2deacb6fc5b9beffa0b20b6b4b6844
+- net.apex_designs.payback2.apk!/res/layout/browser_actions_context_menu_row.xml | 1,212 bytes | 29b2c19bafc9f604f56da8105fa00af756db0404eb24713c30b464d656bef6e5
+- net.apex_designs.payback2.apk!/res/layout/button_layout.xml | 1,432 bytes | 80e8a57b4d26a30e3ab63d4501e931d0b645741a246679f0ee9f468e9834e18b
+- net.apex_designs.payback2.apk!/res/layout/creative_debugger_displayed_ad_detail_activity.xml | 1,204 bytes | a678f534bae074096105720fc9e8499cd67e8f2b48a38c2f2a19bc7195828e09
+- net.apex_designs.payback2.apk!/res/layout/custom_dialog.xml | 612 bytes | 67dcb5c8253762d3eb69c92b6c94c4249d5df689f0723a6dfb84597034867071
+- net.apex_designs.payback2.apk!/res/layout/edittext_popup.xml | 824 bytes | 738d09c0c48c043556519ba2f7d7d8a318212c9e5c42672ef888ba93987b414f
+- net.apex_designs.payback2.apk!/res/layout/expand_button.xml | 1,720 bytes | bdb23fb9e52f356aab903c12d8752dec9b0a1c461ea882a9f0e474b60ccc2e73
+- net.apex_designs.payback2.apk!/res/layout/hsdp_service_prism_with_loading_indicator.xml | 1,112 bytes | 5e44c1f193137b517df80dc40b5d3df8175d9bd683f687483a45fa7eaee0947a
+- net.apex_designs.payback2.apk!/res/layout/hsdp_shim_activity.xml | 376 bytes | 377461809251ff91cc3099cbc7b53ea05cdef2d63d7b833f38816b57cec46736
+- net.apex_designs.payback2.apk!/res/layout/image_frame.xml | 1,088 bytes | 9dd91be8b115afaa756bebd3ff1040ae725ae24d36ec1b3a74c0b8a9e7463af0
+- net.apex_designs.payback2.apk!/res/layout/ime_base_split_test_activity.xml | 364 bytes | 37ff040591f96786bfaf9d3d937fedf2f2f97e218c06beb3e7fe8a2442a181a8
+- net.apex_designs.payback2.apk!/res/layout/ime_secondary_split_test_activity.xml | 876 bytes | 8f8d64f33f30180466399c622bac29b5781090d7e221bf69e9afc49b460dfd08
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_banner_icon_and_text_layout.xml | 2,152 bytes | 4f97477664ad3d13ca4f5b7294e94e86f190758aa650db6070eef96da080db55
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_banner_view.xml | 1,000 bytes | 00987b6894db73cc56d2d695c0fe8f0218b58f4629ef222645fedd9636a07b1c
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_leader_view.xml | 2,864 bytes | 74d4cb509bf7dd5954a6573f2b84887df78cd3a1ba81a077e7624256e8a5b7ff
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_media_banner_view.xml | 2,564 bytes | 7cf89a6c9d4f6ffe887ee1decf3afd13205e94864f38ef1cc094256ff6a02e66
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_mrec_view.xml | 1,376 bytes | 3ff8af46ea1bae4c35dad1f59666c7748ea5040a4e7eacff727c9117d45f6799
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_recycler_view_item.xml | 500 bytes | e4fbb849e6d88d30d019a60911f4bcdad527138e835df5ada371a83371d2fba8
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_template_1.xml | 3,392 bytes | c22641650d7c2f3f27b259e9c64d4ec3e137af3e86d136ac4a1b1fe4569a049b
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_vertical_banner_view.xml | 3,228 bytes | 97f9f42bc92a785d3c6226cc9b4340f03ca5e396aa2a85d45a3b9bccdaf03471
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_vertical_leader_view.xml | 2,764 bytes | 0d914bc136cca79c272bf47567d3126840c0dd5458ccac9df8c0ea4f64e7df62
+- net.apex_designs.payback2.apk!/res/layout/max_native_ad_vertical_media_banner_view.xml | 3,328 bytes | 6e06c29b067c33431bd6c0e3ac3d7672e72d9926eb6f61127e27993aa6e89d69
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_ad_unit_detail_activity.xml | 1,412 bytes | d2d69fdedb0f837dd39c896711d8d3cc70d719508c65f8f96c8c2bf5c384335b
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_list_item_right_detail.xml | 2,248 bytes | 32dec920ae2b30eae0f28a6c16135eab7edf8d0ace1715afe0e414c2e2ef3077
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_list_section.xml | 808 bytes | cbc4839a9e9fa7175bbd3a0c36b89c8f182dbaa4165e9bd04461538ee3f045fb
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_list_section_centered.xml | 848 bytes | e16d9b912526d66ea316cfc34bd14b789f4a2e33960d7d55e1a246f21436a049
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_list_view.xml | 656 bytes | 654feb63681d39c315ca5cf9226d197e8399502e633919172e3974f6908ab7f8
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_multi_ad_activity.xml | 6,668 bytes | 10f981348d59b08df13c233b2527b0fc70059c957e293e889abd5f87d62d715b
+- net.apex_designs.payback2.apk!/res/layout/mediation_debugger_text_view_activity.xml | 676 bytes | ea3561d95f8c22f1b0a3c7cfb6e8d9e4f87ae148bbedf366249552b6eae94efd
+- net.apex_designs.payback2.apk!/res/layout/notification_template_part_chronometer.xml | 440 bytes | dd4917b780dcdaed63794154a8d4e21c5d98d9e71c9d824ed14e73d980c09e7e
+- net.apex_designs.payback2.apk!/res/layout/notification_template_part_time.xml | 440 bytes | bffb0e462576cf1ab246f6ad18b117363a85ed7417d9d75cc7d6e2cbfa68a967
+- net.apex_designs.payback2.apk!/res/layout/plus_1_popup.xml | 1,448 bytes | 63f74c0c6c69bee9134acebaf61640b391ff43a75dd08e08fd36648a859faffc
+- net.apex_designs.payback2.apk!/res/layout/pob_app_open_ad_container.xml | 3,476 bytes | 22b0b763ca8cb7839b85554c5c33dc98693956835478e7aa08958a7f1ec73a59
+- net.apex_designs.payback2.apk!/res/layout/pob_custom_product_layout.xml | 1,476 bytes | 1410ea34a8e7d3f89d0fdee13b540fef6d4adbf29df3a544675f7991a77192da
+- net.apex_designs.payback2.apk!/res/layout/pob_layout_rewardedad_skip_alert.xml | 1,380 bytes | 69468aa4e4b6d3e88a0f5aabbb118f32851b4220376f06e734926870836355a8
+- net.apex_designs.payback2.apk!/res/layout/pob_medium_template.xml | 3,212 bytes | efb934aa2e22122488f21ccc06367dbdf535e31f87a1e76962d1eeacac6d6656
+- net.apex_designs.payback2.apk!/res/layout/pob_monitor_view.xml | 1,136 bytes | a0a1c837a9faeac284106ca8f4e7c4396b329f91a4b2ba28f5b96b94f0faa25f
+- net.apex_designs.payback2.apk!/res/layout/pob_open_store_button.xml | 1,172 bytes | c4506273161e5bc43a04fd01461c3aa7544555cd6e0eb76db77f29dd9dc7cfc6
+- net.apex_designs.payback2.apk!/res/layout/pob_small_template.xml | 2,824 bytes | a823d9bbecfac7d8bb2244a69db7dce2889e422cbe3c3b6a70cb09ba02ead995
+- net.apex_designs.payback2.apk!/res/layout/pob_video_mute_button_compact.xml | 816 bytes | 9855782933157d5670625c24203bd2c08841da12dea15616fb80bca93c695ba0
+- net.apex_designs.payback2.apk!/res/layout/pob_video_mute_button_default.xml | 816 bytes | a642ef7c9e495919a8a23758a69d84a364665d325a8189b3f355264a4e81d847
+- net.apex_designs.payback2.apk!/res/layout/preference.xml | 2,352 bytes | c22d4cbc9ea4dfe9aaa16b23eabc7d66b0cea636b7b1a4cec5656b73daecf79e
+- net.apex_designs.payback2.apk!/res/layout/preference_category.xml | 384 bytes | dfc3430f4887e92add9b039fcec5906c5eb36d949d61ec5eac1ca466c2a5a007
+- net.apex_designs.payback2.apk!/res/layout/preference_category_material.xml | 1,768 bytes | e6be91d5966d705666a807929d81c4470abe3ce8c0199edaf82231d7a261cd95
+- net.apex_designs.payback2.apk!/res/layout/preference_dialog_edittext.xml | 1,272 bytes | 88acef0f6b390f7575d7c967a98be3f3ae94857da8ba2bf00fc8f21058083856
+- net.apex_designs.payback2.apk!/res/layout/preference_dropdown.xml | 2,544 bytes | 7dcac43f05dfe3e4517af8d1ad08bd884f38ffdb586d3234c257687cbaeb7b85
+- net.apex_designs.payback2.apk!/res/layout/preference_dropdown_material.xml | 712 bytes | fc86a4179b66db59f02739148454e016a6e625305467a52e18f692c9cda4d21a
+- net.apex_designs.payback2.apk!/res/layout/preference_information.xml | 1,732 bytes | 480535d45e1e5d26dd10bb3f1457eff67cfa80548ba63c68eb5c049fed2f818c
+- net.apex_designs.payback2.apk!/res/layout/preference_information_material.xml | 2,056 bytes | 3c18db0f20236a44e4ac17620b4019ecc27f2e957cdf129db0f04c95206bad8c
+- net.apex_designs.payback2.apk!/res/layout/preference_list_fragment.xml | 812 bytes | c060c274d928ce309d7e4f90ae0120052e310217df10927945a10e347f0e2434
+- net.apex_designs.payback2.apk!/res/layout/preference_material.xml | 2,052 bytes | 84128a1de335c59c428bd1b88d210f7fef000faeda06f16b9dbaebca07b175d3
+- net.apex_designs.payback2.apk!/res/layout/preference_recyclerview.xml | 544 bytes | 59a1985fef68991c1fe5a93a25aef5280067a12f747eb6bc79bccc9946f0baac
+- net.apex_designs.payback2.apk!/res/layout/preference_widget_checkbox.xml | 472 bytes | db8a960c913377f45de018245582ff21a6c0db2f72d00b7185ac495b9777e4d9
+- net.apex_designs.payback2.apk!/res/layout/preference_widget_seekbar.xml | 2,896 bytes | c087cbf51597085cef6e6fa7ca89064d863c463c71dfef75b99fdecbac967d22
+- net.apex_designs.payback2.apk!/res/layout/preference_widget_seekbar_material.xml | 3,056 bytes | 121c1370fa33161dfb2c39a5358250009de11c14732090d70f2f8027b43e076d
+- net.apex_designs.payback2.apk!/res/layout/preference_widget_switch.xml | 472 bytes | f92e3a4e9983fe62bd790ddbff41e27f7b953c2707b9b58bad2b12bfeeca0988
+- net.apex_designs.payback2.apk!/res/layout/preference_widget_switch_compat.xml | 504 bytes | 5c6fae61f90abca051d7c4b1042add4277c609ba51792d093745c79c534eb21b
+- net.apex_designs.payback2.apk!/res/layout/sdk_loading_panel.xml | 1,184 bytes | 007be65affe6a97ec3657dbcc6201b36bc8611614b92d7522001bceecfa7bdc5
+- net.apex_designs.payback2.apk!/res/layout/select_dialog_item_material.xml | 640 bytes | d7df760c84e2b7e8f8e40aae87b32bf7b7f0c6170d7c2e2464f712c977b61432
+- net.apex_designs.payback2.apk!/res/layout/select_dialog_multichoice_material.xml | 864 bytes | 02afca72038bb05116b9aa3b340fde5b2532c6d76e94b522bc83b6206f550fed
+- net.apex_designs.payback2.apk!/res/layout/select_dialog_singlechoice_material.xml | 864 bytes | fe868522951bdfab3800634d6feb1c572e354a4ed53e595e79982276f764be6e
+- net.apex_designs.payback2.apk!/res/layout/support_simple_spinner_dropdown_item.xml | 464 bytes | 8c8973066f54c801d2b81692b6baa43d94af10fcc0a2880b8b5d54fd000169a8
+- net.apex_designs.payback2.apk!/res/layout/webview.xml | 1,368 bytes | 3786aebeeee941aa83ab576e8d9f23d544301180a6ddad4139595a9b70a4b195
+- net.apex_designs.payback2.apk!/res/layout-v21/notification_action.xml | 1,052 bytes | 5ec8cc4311c171d79be686f61cd8fc9d31c567d8b64f5c0f2547d37271a76e7f
+- net.apex_designs.payback2.apk!/res/layout-v21/notification_action_tombstone.xml | 1,228 bytes | b2da9dae7fb3cf805ecd2552c615b469f97854910caf5164f7ed103cd225f576
+- net.apex_designs.payback2.apk!/res/layout-v21/notification_template_custom_big.xml | 2,456 bytes | fa0e775b412571528dbbcb6a4c6bd7dcfdfdae099094ed81259d02d49eafcb42
+- net.apex_designs.payback2.apk!/res/layout-v21/notification_template_icon_group.xml | 988 bytes | a16a417f3c36ca071c52fabb38559871677ddaaf2642a760b133235d296d3507
+- net.apex_designs.payback2.apk!/res/layout-v21/pob_cta_overlay_fullscreen.xml | 3,316 bytes | cc5b9cebe5056ca02e29c1671d5a8820fecfbc96fb6fbfe4328386ea36eae47c
+- net.apex_designs.payback2.apk!/res/layout-v21/pob_cta_overlay_mrec.xml | 2,832 bytes | 294bbab10b472a25ac6a9a8598e765bdc0332bf0fc8669d1c8e5bef6b20a4e80
+- net.apex_designs.payback2.apk!/res/layout-v26/abc_screen_toolbar.xml | 1,560 bytes | 543668530fd4ad061356cf03cef5ee4d270d357d4f96b84d8e5ac9960c5f508f
+- net.apex_designs.payback2.apk!/res/layout-watch-v20/abc_alert_dialog_button_bar_material.xml | 1,208 bytes | cc51f1dd6d23e68afb45a9a075be50e0869c5eca209a0885f8286d0aaf342444
+- net.apex_designs.payback2.apk!/res/layout-watch-v20/abc_alert_dialog_title_material.xml | 1,352 bytes | 09e54be8d6301f1dfc4d080a6766a88c35b6a5b41afff9a40defa612153d0461
+- net.apex_designs.payback2.apk!/res/menu/axon_events_activity_menu.xml | 424 bytes | a5ebd5a21a3eec588a6eb319adda4677a149c29e91d4b6b0e968c72053d2c4ee
+- net.apex_designs.payback2.apk!/res/menu/creative_debugger_displayed_ad_activity_menu.xml | 424 bytes | 995d12236ede255f0af782ee9f5950040c610a8eccf40ee45d2c89f644054efc
+- net.apex_designs.payback2.apk!/res/menu/mediation_debugger_activity_menu.xml | 424 bytes | 995d12236ede255f0af782ee9f5950040c610a8eccf40ee45d2c89f644054efc
+- net.apex_designs.payback2.apk!/res/mipmap-anydpi-v26/ic_launcher.xml | 448 bytes | f7ff74a8d9f921d531b9062acea8125a154bb8f9ef8aff7d466e90e7c5438cfa
+- net.apex_designs.payback2.apk!/res/mipmap-anydpi-v26/ic_launcher_round.xml | 448 bytes | f7ff74a8d9f921d531b9062acea8125a154bb8f9ef8aff7d466e90e7c5438cfa
+- net.apex_designs.payback2.apk!/res/mipmap-hdpi-v4/ic_launcher.png | 7,771 bytes | 77b2d3aa615a12b2e5ba5484bd06fbb4101da12209892cb7341afb8aeb6f5744
+- net.apex_designs.payback2.apk!/res/mipmap-hdpi-v4/ic_launcher_foreground.png | 24,126 bytes | 1a7b62ca4dd867456e4ffd92ce19809ed59abeb57a1891d83a9bc9af5224acc2
+- net.apex_designs.payback2.apk!/res/mipmap-hdpi-v4/ic_launcher_round.png | 9,804 bytes | 382fcf2f1571a1d648e510a4b98ac8699378bd9417f53755b42ca80d4cc68997
+- net.apex_designs.payback2.apk!/res/mipmap-mdpi-v4/ic_launcher.png | 3,980 bytes | 99788960f6a23908b7847690246f666dcdfbdb0fb2a37edca7494c95ae7b2ba8
+- net.apex_designs.payback2.apk!/res/mipmap-mdpi-v4/ic_launcher_foreground.png | 11,385 bytes | 518b2b61ff1e73da1678f4a12c69e671318f963e2f9f794e4ab01a87b6a2644d
+- net.apex_designs.payback2.apk!/res/mipmap-mdpi-v4/ic_launcher_round.png | 5,066 bytes | 5aa38ee3b6aba4fb312f9492546f3c6ce079883a126c88dfdebdb081c7ce149f
+- net.apex_designs.payback2.apk!/res/mipmap-xhdpi-v4/ic_launcher.png | 12,968 bytes | 15fb7c3a2ecea8f0831b142efb011ce4a576e766c0d3d376ae8299b7792516e7
+- net.apex_designs.payback2.apk!/res/mipmap-xhdpi-v4/ic_launcher_foreground.png | 40,895 bytes | cb47d1a895830e124a0e10b57bf3532fb9b69237fef9c0ca2dc1cbc1a236588c
+- net.apex_designs.payback2.apk!/res/mipmap-xhdpi-v4/ic_launcher_round.png | 15,864 bytes | 3862fa4c00f9406159e437bf96c228094886a15fd16d043fb1d2aa0de9c2dc08
+- net.apex_designs.payback2.apk!/res/mipmap-xxhdpi-v4/ic_launcher.png | 26,391 bytes | b1662e76c119bb457dba437fee055e506368702b6f8185eb614981e2e0201504
+- net.apex_designs.payback2.apk!/res/mipmap-xxhdpi-v4/ic_launcher_foreground.png | 86,102 bytes | 2dd8950ae12e702b88ab9ab416a8f0f98c121edbf5287a8656e3ba7749c61a12
+- net.apex_designs.payback2.apk!/res/mipmap-xxhdpi-v4/ic_launcher_round.png | 30,857 bytes | da5f19a3313b19de8dcac0bb8eb735c1f4e5dea75b65f7d8a80d15299cfd50bf
+- net.apex_designs.payback2.apk!/res/mipmap-xxxhdpi-v4/ic_launcher.png | 44,030 bytes | 5591d6d1819669fa8646db97c7fced6aff4ec181200396d9f2fdd099d7887227
+- net.apex_designs.payback2.apk!/res/mipmap-xxxhdpi-v4/ic_launcher_foreground.png | 147,792 bytes | d8d5d6b6b0a0419cfb1d930e6dacead6a1f71b8b151a08b164b99199be9fdd8a
+- net.apex_designs.payback2.apk!/res/mipmap-xxxhdpi-v4/ic_launcher_round.png | 50,528 bytes | b4116403dc1ee840767c3ebdc487597c7cccfd2d7c7f1897cc29f178e90b2d2f
+- net.apex_designs.payback2.apk!/res/raw/applovin_consent_flow_unified_cmp.json | 2,201 bytes | dcc49eeeddef3e7a7838eb0bd82fa7cf3f0bf0f24e339963048547dc2b986f96
+- net.apex_designs.payback2.apk!/res/raw/com_android_billingclient_heterodyne_info | 46 bytes | 8135d178afcd75ea43ac483f808503d5c1f8684e430c0348f747778ce7649ca7
+- net.apex_designs.payback2.apk!/res/raw/com_android_billingclient_registration_info.binarypb | 56 bytes | 49e31804de6a48859bf2cc1658173ef3d6affb885b939c542e991586096b1cad
+- net.apex_designs.payback2.apk!/res/raw/desktop.ini | 46 bytes | 27991cd3e2892702f610fd5262898f1c3dfa37e2a05082fd793bce61e99e2d98
+- net.apex_designs.payback2.apk!/res/raw/intro.mp4 | 3,845,533 bytes | 9d92a00cc347a32feceb1b2efc9745ad8dcbbf14cc856be733958a78b10ea0e4
+- net.apex_designs.payback2.apk!/res/raw/music.m4a | 1,601,847 bytes | b5c8af7abfd74b98f78028e7dc71ed9d532db97b7106dc46ec290a631e650fb8
+- net.apex_designs.payback2.apk!/res/raw/omid_session_client_v1_6_9.js | 75,341 bytes | 17283b9cea9121deabc4124eba4a659b44748e94b281df5bd56ee8fedd1cf7ff
+- net.apex_designs.payback2.apk!/res/raw/omsdk_v1_6_2.js | 48,871 bytes | d8c400b9c2febf5fcc2bd7afff1c9eaec7f7c57d527a6f409746a0b5f455a455
+- net.apex_designs.payback2.apk!/res/raw/omsdk_v1_6_9.js | 49,731 bytes | 379529ebc6b962b33504966d2c7ad7c76824bff78da05d6639c814ff572d63b0
+- net.apex_designs.payback2.apk!/res/xml/com_android_billingclient_phenotype.xml | 704 bytes | f91787dc08b6b43652b8a80b4951265981c6abd234f336211f6f185a81ceace5
+- net.apex_designs.payback2.apk!/res/xml/image_share_filepaths.xml | 308 bytes | f1dd43e7cc35c6405c0dfcd8f9251101e7a2575703da448b88a1dc53c3d02feb
+- net.apex_designs.payback2.apk!/res/xml/play_games_sidekick.xml | 320 bytes | afc5d7270d27636215d9ad139a9fc091ae73d1f2f5f56e725d555fd8d6be6e33
+- net.apex_designs.payback2.apk!/res/xml/splits0.xml | 9,712 bytes | 18f135c77cb314ec86108f2be18032786474f2763e615bb2f521281bc8a37325
+- net.apex_designs.payback2.apk!/resources.arsc | 190,928 bytes | ac8c31fa1cc45092c11ba6efe9e3be512ba20a5ae4dd8549bfd3ae7c4d1f031b
+- net.apex_designs.payback2.apk!/src/google/protobuf/any.proto | 6,154 bytes | bcf5de6ce463b1a38ff76b77955aa7e580b4ec12af34a927b1d45c9efb0faf66
+- net.apex_designs.payback2.apk!/src/google/protobuf/api.proto | 7,728 bytes | e1745f7d6e9953f624b027b37da29ffc6521c45bce9aa96f39666748879fc915
+- net.apex_designs.payback2.apk!/src/google/protobuf/duration.proto | 4,892 bytes | a3f7301ff2956ec2e30c2241ece07197e4a86c752348d5607224819d4921c9fe
+- net.apex_designs.payback2.apk!/src/google/protobuf/empty.proto | 2,363 bytes | ecef3d54cc9e079673b9816c67bac770f7f3bf6dada2d4596ba69d71daa971e6
+- net.apex_designs.payback2.apk!/src/google/protobuf/field_mask.proto | 8,185 bytes | 17b0f342cc3a262e317d56884f3f575afbfac512ad0579349cc7450e41f26891
+- net.apex_designs.payback2.apk!/src/google/protobuf/source_context.proto | 2,341 bytes | 37d3401de89af1d1496fc949924a5f2011bd2fadfbeb0da1caa277159a96776d
+- net.apex_designs.payback2.apk!/src/google/protobuf/struct.proto | 3,778 bytes | 1bf07ba8b9a24e3a0390dddac3ad0db41c63287d252788b02398220b9abc900f
+- net.apex_designs.payback2.apk!/src/google/protobuf/timestamp.proto | 6,449 bytes | 14052c6042c1dd2d0b50245f2812eaab6eaf82db0b6e8ce483eae527f73b6ee8
+- net.apex_designs.payback2.apk!/src/google/protobuf/type.proto | 6,367 bytes | e230e0e4aeb87c95e9f1c6acbfc0c713db3f88094f149b154717a51d020f750b
+- net.apex_designs.payback2.apk!/src/google/protobuf/wrappers.proto | 4,044 bytes | a26c1d6ec73a592ac31796289a61ceffe2db2453ff427dfdd7697aac50844280
+- net.apex_designs.payback2.apk!/transport-api.properties | 62 bytes | e75f0a43308c145c5470418f30b7705738845c39c83bdb694ca5847b56a175bb
+- net.apex_designs.payback2.apk!/transport-backend-cct.properties | 78 bytes | 1ed039ee49f0d7dd101964776aced73dcdf0b2335d24db4ca5330f7ce629b2d6
+- net.apex_designs.payback2.apk!/transport-runtime.properties | 70 bytes | cc9fd0b49140b730b541af9b1fbcecbe714277ac80c207f76bb07f95daa33c19
+- net.apex_designs.payback2.apk!/user-messaging-platform.properties | 82 bytes | 00a56db523c42386524871d9a24ddb9c82fe2d644ad503367ff8aad3e4600a53
+- net.apex_designs.payback2.apk!/stamp-cert-sha256 | 32 bytes | 1d9c2a02a93816ff5c7ae64f9aad02c23de49dc514620db1a7ad624d2a83679c
+- config.arm64_v8a.apk!/AndroidManifest.xml | 1,188 bytes | 3cc67759e30925e632cf396388f0c8479cc9ba411add51bd112a99ef0e375bc6
+- config.arm64_v8a.apk!/lib/arm64-v8a/libapminsighta.so | 102,256 bytes | 4da62be9b09106a077481a376365b861f1ffdc10b03e25362c24bc7c5efafb0c
+- config.arm64_v8a.apk!/lib/arm64-v8a/libapminsightb.so | 124,352 bytes | 229c907fc65dffbf7742ed9a4b83418ac984267da3d81af3c5a5509ef1f3a5c2
+- config.arm64_v8a.apk!/lib/arm64-v8a/libapplovin-native-crash-reporter.so | 843,152 bytes | 24f7f4250f7c6a7f19634633ba2c2f5d40a6ddfea13d454e2018a113979ba911
+- config.arm64_v8a.apk!/lib/arm64-v8a/libbuffer_pgl.so | 9,000 bytes | d416381c202993e4a03fd6ae0c5b407f1531f61fc45f518ad5b7f4620d5a2133
+- config.arm64_v8a.apk!/lib/arm64-v8a/libfile_lock_pgl.so | 6,312 bytes | d14096b150b4b2f21263fdb4f1c61eea3fcd76804c776de2395b13dfbe1d8ca0
+- config.arm64_v8a.apk!/lib/arm64-v8a/libnms.so | 342,232 bytes | 50ecdac40e55fa9012c7b0cd2a7b2e606ae91ac702c6c0e53cf2781a819be9d8
+- config.arm64_v8a.apk!/lib/arm64-v8a/libpairipcore.so | 608,192 bytes | 9c6cc41e79478d9e7abdf049b33ef26d186be8043334c6be9655793d20ff912a
+- config.arm64_v8a.apk!/lib/arm64-v8a/libpayback2.so | 38,439,216 bytes | dc1158bc50e3b25c2580f84f70fa54b1f87251e6adb01c1187c0a6858828f7b4
+- config.arm64_v8a.apk!/lib/arm64-v8a/libpglarmor.so | 68,776 bytes | 69218eb7accd450feb707bfe9fa6533c390a2c0bf63b5c685c5548c18a0fe716
+- config.arm64_v8a.apk!/lib/arm64-v8a/libtt_ugen_layout.so | 440,672 bytes | 6356784adf27dac5d18cd14a052d4ab9c161fb74eb4df3d4107d00f2549edeb2
+- config.arm64_v8a.apk!/lib/arm64-v8a/libunitycoherencenative.so | 514,424 bytes | 2765149c31ef0753ceff4417459b16161cf14bfc925411cd0abcc39aafb5e010
+- config.arm64_v8a.apk!/stamp-cert-sha256 | 32 bytes | 1d9c2a02a93816ff5c7ae64f9aad02c23de49dc514620db1a7ad624d2a83679c
+- config.en.apk!/AndroidManifest.xml | 1,156 bytes | 5b78236e447eb4ec4687cbaa40a29b9d6d5cd6e84744705aa1ebcf71cb8e8ecf
+- config.en.apk!/resources.arsc | 27,356 bytes | e1e1ca8c41d17d3946f1d194dfa03cd7aecaccb0fdad15bb94f847fb4ac4c22a
+- config.en.apk!/stamp-cert-sha256 | 32 bytes | 1d9c2a02a93816ff5c7ae64f9aad02c23de49dc514620db1a7ad624d2a83679c
+- config.hdpi.apk!/AndroidManifest.xml | 1,188 bytes | 5d5123f30f716b3b3360ef4698e29138a6e91cbace9bc2e56e69d3fd9105b4c5
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ad_icon.xml | 1,280 bytes | 5c3df0c50913d2c42ff3febc1c54463ee2ef3b083d767997cecc63d7d21e63cd
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ad_info_icon.xml | 1,208 bytes | 82bafaa57f5cb85ffed59207bd1f359d1bf24f64e02eb4cfe8e2b41adb00c93d
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ad_info_icon_native.xml | 960 bytes | c875f6f6f544e2ec9a057c2e747046efcc81aa5a44e70548d4987a77d264f607
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_close_black_24dp.xml | 684 bytes | c37abd31a2ef9007f634122f09128a1442cefeae4c187f4e43eadd7130575116
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_forward_24.xml | 600 bytes | 358259629adb75aed93bdd56120d0cd2d0a066413fb9f8eedb04e891d3b4a9dc
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_forward_arrow_blue.xml | 596 bytes | 205a140971fde39a864d89e3ba3c0814339218ce63e022b382dec734ec30a03a
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_volume_off_black_16dp.xml | 1,288 bytes | 85674def465b91147779369616f6e2a3636621cf9a983ed81895559306aab782
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_volume_off_black_24dp.xml | 984 bytes | e8f260f5471d832ddcbcbfdb625e79bb32930f47118a150a647a53dc5b71d06d
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_volume_up_black_16dp.xml | 1,228 bytes | 2bf291f26d2192b44aa56c34a0dd7383d0109b8dcebdc878bc0b4cc8d25710b2
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_ic_volume_up_black_24dp.xml | 796 bytes | ce65a499a2181344db5d17bf0efe79ba17d1de773bc99a2690b0669ec13e830f
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_privacy_icon.xml | 2,540 bytes | 98d2caf73e06d9a50e8a8cb2881c825961e7a5ad5318051c5244bf17ee01a110
+- config.hdpi.apk!/res/drawable-anydpi-v21/pob_round_skip_next_24.xml | 780 bytes | f302c63902f9e61bfceace550f70324e081532397c5f9a0a2a7f3974b93babe6
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png | 272 bytes | 991f73be600ad8821a6743db54af513f9b047058e95066e22fcdd1d72032bc58
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png | 227 bytes | 5eca0280bd38a6887b6e41765cf5da573133874625001eb90156eaeb35fbe088
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png | 404 bytes | 5ced2ab774853050255d7309e10b76217813d56f3f8ab8fb73ac3f635d90c676
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png | 464 bytes | 5080b07eb486ba05ede737b567eb2bb89d7b79a3edb5c2ca8141c6eba012b75d
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png | 563 bytes | 7442cda653acbacdf9aef256aa191e5ebb6071a1747312aec45e1db8252a3cfb
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png | 1,096 bytes | 9f849bcd788adceb32f4c1a5aa892749bd1e244a3787bfbfbd30d3b6f5d8e9db
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png | 1,243 bytes | ab94afcb2bb325544c0c1103bf5109b827bf070f441faef909f856ae295a1cf0
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png | 226 bytes | 67e701476927078d89ab0bbb39fff12d69702592a7a428237a21168a21ec1038
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png | 171 bytes | 239d602c9c65f156fe024613207955ac8fbdd395ae6ec3efa51be98e3a4473f4
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png | 167 bytes | 378694706fb7256dd2248e2af854efd71ec7e8885f61da2e16a2bd32fcf3d0a9
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_focused_holo.9.png | 244 bytes | a2f1a37af8e699320a2fadbe54eeaa6112d5a3522d57d682edf04fe97be3b47e
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png | 212 bytes | d5c644b00ee79bd4f1fcb789ebbf89e79c0c6fea878dfbc4a8c64c3be34b5b03
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png | 208 bytes | a7523ccf037f7c31cf87a186feecb9139ef92d87e0702cabb08a31914b2b503e
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png | 208 bytes | 91b8358e22ac1b8554c71a528414acf30088d9ad562bdac3814844771c14c8a9
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png | 228 bytes | 89c28e887b0d60c01b35dcd2be654f416bffb66e8565716dc983e3b0204967e8
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png | 229 bytes | 475f03b3ccff04fce91a7a912142d150a000b1d011da003745dc2c0e3f5fb092
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png | 738 bytes | 8fcf5b9da03c68dff65adfa8713db9ce3b5e423a9f5046f1785ab640c2a647fb
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png | 1,098 bytes | 00a1ac74d8164cb5c4749a0b2e77e2c6da4a90abe873d8604f29841c19357c66
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png | 201 bytes | 0e631dbfe2575dd16d3fd6c59641dfa4abb5e162d60f59049e4459f0af29fbf6
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png | 196 bytes | c131ab0e2eb9879bd063e736ab81313c5a4f47eaa2f4a0ec9eca93a1a150ed79
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png | 272 bytes | dc08af9d14e6b673bf9f31c248236f0457b322464036647473e3a32a23773f0e
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png | 205 bytes | 9a1a48038a8d1dc041035b49cc732db23e008d126c8b2e680749dd29616a37b3
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png | 196 bytes | c86d934a5809f32599e42143e306ed6e066b224fe1fa3f32ade1603074e5b136
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png | 345 bytes | b0b2dc2cae7811c124ae528d714318bb1043b59d82a640f22c47ace64c283fec
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png | 484 bytes | 2e3d70230977af37c6d7739899a73e63937eebdfe6d802f1a957c43c2f2ab131
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png | 190 bytes | aa61229cd70239278109c5ebe725e72484d0252efa4902a17192366942749289
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl.png | 278 bytes | 498b0cbd09b6b4feed8aca9ed77d235f5bb272c53d21b332649a00e942d989da
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl.png | 396 bytes | a475594ae7c771092a3a2718981e2710c737844f44a4401f72d3953753649a7a
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl.png | 262 bytes | 646021cc77e7f4bd68ab59fb32d306f81a2042125e6cdaa16184a062a8183f79
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png | 186 bytes | a933aaebbeae489dea84e78e7fbc4079fdfda576fbdeb339401fda6cdc03e764
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png | 192 bytes | 94fe9824714ad94c002fe6219e723c0d80c7cbe3a6130d7aa493730b67e294d1
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png | 178 bytes | 25f25112cc46b285767de7b5b058cfc0a9efd5f21cfe724af031505d66a9eceb
+- config.hdpi.apk!/res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png | 178 bytes | 1411ae65d8160573c166d2a572106fd1103c12f242f67feec5feaa550197e5f5
+- config.hdpi.apk!/res/drawable-hdpi-v4/common_full_open_on_phone.png | 681 bytes | e8e2fecfbf111cc5ef65dbb6c7395a5ae16a68f7e0922738d0c802b26e866e49
+- config.hdpi.apk!/res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png | 897 bytes | 9865619196624a3cba32a36b0111357afea3148f123221ba8c7265bc681ab8a9
+- config.hdpi.apk!/res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png | 683 bytes | 94a0b6363a09d466a3dc3722379ab367d9ff73a21ba0ff2c5bab6c30aa5f8b38
+- config.hdpi.apk!/res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png | 960 bytes | d66f7061c274b1b6f8524993367af902737ddf9187db0cc8d91a8c64ad9b944a
+- config.hdpi.apk!/res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal_background.9.png | 694 bytes | dc9a0ae125491ccdac95b57b5eee4060efd191294e171c8e369d7d0ec3ab2268
+- config.hdpi.apk!/res/drawable-hdpi-v4/googleg_disabled_color_18.png | 410 bytes | f73508090d3e6bbc3e39ba768e71855aad52ecaaaccda676d43a1860010cc557
+- config.hdpi.apk!/res/drawable-hdpi-v4/googleg_standard_color_18.png | 808 bytes | f221f962a62c954a11b1734e9631fc8531e34bee557665fea864aa4386e25e39
+- config.hdpi.apk!/res/drawable-hdpi-v4/ic_launcher.png | 11,374 bytes | abb46012274a704ebf0170f04cbc2206fb2f7f719021138b3865b09efdded3ba
+- config.hdpi.apk!/res/drawable-hdpi-v4/notification_bg_low_normal.9.png | 212 bytes | 21f0b55280be10b187ceff8edef4a5a7047683e6e9fcf47de410aa3839f41094
+- config.hdpi.apk!/res/drawable-hdpi-v4/notification_bg_low_pressed.9.png | 225 bytes | 42aee0b03883e94df5e543348a397d1302c1b8221895871a83b81899f5a9647b
+- config.hdpi.apk!/res/drawable-hdpi-v4/notification_bg_normal.9.png | 212 bytes | 0c6328c7b2420570a7ec38b3beb3bac9a29d895ac1ab7239315aba7266418593
+- config.hdpi.apk!/res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png | 225 bytes | 18b328d8017e677d5aad3dbd66bae356b5cac978c6f0670938ea648e51d0eb66
+- config.hdpi.apk!/res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png | 107 bytes | 8430ec003e003f3f2ba2f78d48fd150e25407667e530e82e87a7d4841c0fd676
+- config.hdpi.apk!/res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png | 345 bytes | d4d2b0dbb039f1c6395183abe945b39470ad9a8a7b680a40fa790df6c645bb43
+- config.hdpi.apk!/resources.arsc | 9,568 bytes | c0259f157135928f7c6e0b493b28da0cbf21507b4b8b37c5b5819637762402e6
+- config.hdpi.apk!/stamp-cert-sha256 | 32 bytes | 1d9c2a02a93816ff5c7ae64f9aad02c23de49dc514620db1a7ad624d2a83679c
+
+## Engine conclusion
+- Main game binary is lib/arm64-v8a/libpayback2.so, an AArch64 native library. Android Java calls into game logic through JNI.
+- No standard Unity player files (libunity.so, libil2cpp.so, assets/bin/Data, globalgamemanagers) were found, nor standard Unreal/Godot package paths.
+- Unity-related SDK files and strings exist, but these alone do not identify the core game engine; they may belong to ads, analytics, or networking integrations.
+- The embedded source path ending jni/crn/crn_decomp.h points to the Crunch texture decoder, not a game engine name.
+- Best-supported description: Apex Designs' own native C/C++ engine; exact official internal name not exposed. Confidence is high that this is not a standard Unity/Unreal/Godot package, and moderate that the game engine itself is proprietary because native code can hide or statically bundle components.
+- This is static binary analysis, not a source-code recovery; stripped symbols/hidden strings can prevent exact naming.
